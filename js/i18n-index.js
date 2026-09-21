@@ -123,8 +123,6 @@
       ix115: 'financial regulators',
       ix116: 'commercial banks',
       ix117: 'government and corporates',
-      ix118: 'Pause',
-      ix119: 'Play',
       ix120: 'Virtual Courses'
     },
     ar: {
@@ -245,8 +243,6 @@
       ix115: 'الجهات الرقابية المالية',
       ix116: 'البنوك التجارية',
       ix117: 'الجهات الحكومية والشركات',
-      ix118: 'إيقاف مؤقت',
-      ix119: 'تشغيل',
       ix120: 'الدورات الافتراضية'
     }
   });

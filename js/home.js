@@ -239,18 +239,9 @@
     var copy = chips.cloneNode(true);
     copy.setAttribute('aria-hidden', 'true');
     track.appendChild(copy);
-    // Moving content needs a stop: the button ships in the HTML, hidden
-    // until the marquee exists, with both labels as translated spans.
-    var toggle = document.querySelector('.marquee-toggle');
-    if (toggle) {
-      toggle.hidden = false;
-      toggle.addEventListener('click', function () {
-        var paused = marquee.classList.toggle('is-paused');
-        toggle.setAttribute('aria-pressed', String(paused));
-        toggle.children[0].hidden = paused;
-        toggle.children[1].hidden = !paused;
-      });
-    }
+    // The visible pause control was removed at the client's request. What is
+    // left is the pause on hover and on focus-within in css/home.css, plus the
+    // reduced-motion rule that never starts the scroll at all.
   }
   });
   /* Scroll progress -------------------------------------------------------- */

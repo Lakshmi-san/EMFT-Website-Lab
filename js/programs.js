@@ -96,7 +96,13 @@
 
     catalog.textContent = '';
     GROUP_ORDER.forEach(function (key) {
-      var items = filtered.filter(function (p) { return p.g === key; });
+      // Alphabetical inside each group, by the name the reader is actually
+      // seeing — so the Arabic list is in Arabic order, not English order.
+      var items = filtered.filter(function (p) { return p.g === key; })
+        .sort(function (a, b) {
+          var an = (a[state.lang] || a.en).name, bn = (b[state.lang] || b.en).name;
+          try { return an.localeCompare(bn, state.lang); } catch (e) { return an < bn ? -1 : an > bn ? 1 : 0; }
+        });
       if (!items.length) return;           // hide empty groups while filtering
 
       var section = document.createElement('section');

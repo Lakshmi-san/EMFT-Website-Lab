@@ -59,7 +59,10 @@ def write_rows(programs):
     e = lambda t: html.escape(t, quote=False)
     out = []
     for key, title in GROUPS:
-        items = [p for p in programs if p['g'] == key]
+        # Alphabetical inside each group. js/programs.js sorts the same list
+        # the same way when it re-renders, so the two never disagree.
+        items = sorted((p for p in programs if p['g'] == key),
+                       key=lambda p: p['en']['name'].casefold())
         if not items:
             continue
         out.append('        <section class="catalog-group" id="%s">' % key)

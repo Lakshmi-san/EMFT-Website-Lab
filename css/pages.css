@@ -449,6 +449,9 @@ html[dir="rtl"] .session-seats { letter-spacing: 0; text-transform: none; }
 .private-block h2 { margin: 0 0 18px; }
 .private-block p { font-size: 16.5px; line-height: 1.7; color: var(--muted); margin-bottom: 32px; text-wrap: pretty; }
 .private-block .cta-actions { justify-content: flex-start; }
+.private-block .link-underline { color: var(--navy); }
+/* #7a5f16, not the brand gold: the lighter tone falls under 4.5:1 on paper. */
+.private-block .link-underline:hover { color: #7a5f16; }
 
 @media (max-width: 1000px) {
   .session { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
