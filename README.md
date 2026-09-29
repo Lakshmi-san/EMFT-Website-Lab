@@ -83,6 +83,11 @@ the site falls back to the system font stack.
   and the strict Content-Security-Policy needs no exception. Stripe's embedded
   checkout would need `https://js.stripe.com` added to `script-src` and
   `frame-src`, and `https://api.stripe.com` to `connect-src`, on every page.
+- **Rolling back**: `scripts/rollback.sh` puts every file back to a backup
+  branch (the newest `backup/*` by default, or one named on the command line)
+  as a new commit, then pushes. History is kept and nothing is force-pushed.
+  Take a new restore point with `git branch backup/<label> && git push origin
+  backup/<label>`.
 - **Rate limit and a proxy**: the five-sends-per-ten-minutes limit keys on
   `REMOTE_ADDR`. Behind a CDN that terminates connections (Cloudflare and the
   like) every visitor arrives from the same handful of addresses, so the limit
