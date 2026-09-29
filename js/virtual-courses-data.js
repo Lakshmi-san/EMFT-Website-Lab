@@ -45,6 +45,28 @@
 window.EMFT_VIRTUAL_COURSES =
 [
   {
+    "id": "financial-statement-analysis-sep-2026",
+    "start": "2026-09-30",
+    "end": "2026-09-30",
+    "time": "09:00–13:00 Gulf Standard Time",
+    "seats": "open",
+    "fee": {
+      "amount": 690,
+      "currency": "USD"
+    },
+    "pay": "https://buy.stripe.com/PLACEHOLDER-replace-before-launch",
+    "en": {
+      "tag": "Technical",
+      "name": "Financial Statement Analysis",
+      "summary": "One morning on finding the risk and the value hidden in the statements."
+    },
+    "ar": {
+      "tag": "تقني",
+      "name": "تحليل القوائم المالية",
+      "summary": "جلسة صباحية واحدة لاكتشاف المخاطر والقيمة المخفية في القوائم المالية."
+    }
+  },
+  {
     "id": "credit-analysis-nov-2026",
     "start": "2026-11-09",
     "end": "2026-11-12",
