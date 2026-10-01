@@ -14,7 +14,7 @@
 (function () {
   'use strict';
 
-  var CRISP_WEBSITE_ID = '';
+  var CRISP_WEBSITE_ID = '3a3a40c3-6ab6-4401-9f32-f324511f5a9c';
   var STORE = 'emft-chat-consent';
 
   var launch = document.getElementById('chat-launch');
