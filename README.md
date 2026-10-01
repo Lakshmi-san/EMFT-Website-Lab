@@ -83,6 +83,14 @@ the site falls back to the system font stack.
   and the strict Content-Security-Policy needs no exception. Stripe's embedded
   checkout would need `https://js.stripe.com` added to `script-src` and
   `frame-src`, and `https://api.stripe.com` to `connect-src`, on every page.
+- **Live chat**: provided by Crisp, loaded only after the visitor presses the
+  site's own launcher and confirms. Create the account at crisp.chat, copy the
+  Website ID from Settings > Website settings > Setup instructions, and paste
+  it into `CRISP_WEBSITE_ID` at the top of `js/chat.js`. Until it is set the
+  launcher stays hidden. The Content-Security-Policy on every page already
+  allows Crisp's hosts; the privacy policy describes the chat in both
+  languages. Someone has to answer it: install the Crisp app and set office
+  hours in the Crisp dashboard so it falls back to "leave a message".
 - **Rolling back**: `scripts/rollback.sh` puts every file back to a backup
   branch (the newest `backup/*` by default, or one named on the command line)
   as a new commit, then pushes. History is kept and nothing is force-pushed.

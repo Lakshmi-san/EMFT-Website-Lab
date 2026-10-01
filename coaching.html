@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://client.crisp.chat; font-src 'self' https://fonts.gstatic.com https://client.crisp.chat; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://client.crisp.chat wss://client.relay.crisp.chat https://storage.crisp.chat https://image.crisp.chat; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Coaching &amp; Technical Mentoring — EMFT</title>
   <meta name="description" content="Tailored professional development for leaders and senior executives — EMFT executive coaching and practitioner-led technical mentoring, one person at a time.">
@@ -260,11 +260,28 @@
       </div>
     </div>
   </div>
+
+  <!-- Live chat. Only the launcher and this notice ship with the page; the
+       chat itself (Crisp) loads after the visitor presses Start chat. The
+       launcher stays hidden until js/chat.js has a website ID to use. -->
+  <button type="button" class="chat-launch" id="chat-launch" aria-controls="chat-consent" aria-expanded="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.2-4A8 8 0 1 1 21 12z"/></svg>
+    <span data-i18n="chatLaunch">Chat with us</span>
+  </button>
+  <div class="chat-consent" id="chat-consent" role="dialog" aria-labelledby="chat-consent-title" hidden>
+    <h2 id="chat-consent-title" data-i18n="chatTitle">Start a live chat?</h2>
+    <p><span data-i18n="chatBody">Chat is provided by Crisp. Starting it loads Crisp's software and stores a small cookie so the conversation can continue if you move between pages. Nothing loads until you choose to.</span> <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a></p>
+    <div class="chat-consent-actions">
+      <button type="button" id="chat-start" data-i18n="chatStart">Start chat</button>
+      <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
+    </div>
+  </div>
 <!-- /CHROME:FOOTER -->
 
   <script src="js/i18n.js" defer></script>
   <script src="js/i18n-coaching.js" defer></script>
   <script src="js/home.js" defer></script>
   <script src="js/site.js" defer></script>
+  <script src="js/chat.js" defer></script>
 </body>
 </html>

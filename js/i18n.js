@@ -25,7 +25,10 @@
       footPrivacy: 'Privacy Policy', footTerms: 'Terms of Use',
       footBlurb: 'Practitioner-led training, assessment and coaching for financial institutions, government entities and corporates.',
       cookieText: "This site stores your language choice and this notice's dismissal in your browser. Nothing is shared with advertisers.",
-      cookieOk: 'Got it', cookieMore: 'Read more'
+      cookieOk: 'Got it', cookieMore: 'Read more',
+      chatLaunch: 'Chat with us', chatTitle: 'Start a live chat?',
+      chatBody: 'Chat is provided by Crisp. Starting it loads Crisp\u2019s software and stores a small cookie so the conversation can continue if you move between pages. Nothing loads until you choose to.',
+      chatStart: 'Start chat', chatLater: 'Not now'
     },
     ar: {
       dir: 'rtl', lang: 'ar', langLabel: 'English',
@@ -40,7 +43,10 @@
       footPrivacy: 'سياسة الخصوصية', footTerms: 'شروط الاستخدام',
       footBlurb: 'تدريب وتقييم وإرشاد يقدّمه ممارسون للمؤسسات المالية والجهات الحكومية والشركات.',
       cookieText: 'يحفظ هذا الموقع اختيارك للغة وإغلاقك لهذا الإشعار في متصفحك. لا تتم مشاركة أي بيانات مع المعلنين.',
-      cookieOk: 'حسناً', cookieMore: 'اقرأ المزيد'
+      cookieOk: 'حسناً', cookieMore: 'اقرأ المزيد',
+      chatLaunch: 'تحدث معنا', chatTitle: 'هل تريد بدء محادثة مباشرة؟',
+      chatBody: 'تُقدَّم المحادثة عبر خدمة Crisp. وبدؤها يحمّل برنامج Crisp ويخزّن ملف تعريف ارتباط صغيراً لتستمر المحادثة عند تنقّلك بين الصفحات. ولا يُحمَّل أي شيء حتى تختار ذلك.',
+      chatStart: 'ابدأ المحادثة', chatLater: 'ليس الآن'
     }
   };
 

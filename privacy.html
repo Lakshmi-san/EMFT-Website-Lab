@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://client.crisp.chat; font-src 'self' https://fonts.gstatic.com https://client.crisp.chat; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://client.crisp.chat wss://client.relay.crisp.chat https://storage.crisp.chat https://image.crisp.chat; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy Policy — EMFT</title>
   <meta name="description" content="How Emerging Market Financial Training handles enquiry details, what this website stores in your browser, and how to ask for your data to be removed.">
@@ -86,13 +86,16 @@
         <p><span data-i18n="pv22">Emerging Market Financial Training (&ldquo;EMFT&rdquo;, &ldquo;we&rdquo;) is a training and capability-development firm headquartered in London, with offices in Dubai, Abu Dhabi and Riyadh. For any question about this policy, write to</span> <a href="mailto:info@emergingmarketft.com">info@emergingmarketft.com</a></p>
 
         <h2 data-i18n="pv6">What this website stores in your browser</h2>
-        <p data-i18n="pv7">This site sets no advertising or tracking cookies, and runs no third-party analytics. It stores two items in your browser&rsquo;s local storage, both of which stay on your device:</p>
+        <p data-i18n="pv7">This site sets no advertising or tracking cookies, and runs no third-party analytics. Until you start a live chat, which is described below, it stores two items in your browser&rsquo;s local storage, both of which stay on your device:</p>
         <ul>
           <li><strong data-i18n="pv23">Language preference</strong> &mdash; <span data-i18n="pv24">whether you chose English or Arabic, so the choice survives when you move between pages.</span></li>
           <li><strong data-i18n="pv25">Privacy notice acknowledgement</strong> &mdash; <span data-i18n="pv26">a flag recording that you dismissed the notice, so it is not shown again.</span></li>
         </ul>
         <p data-i18n="pv8">Clearing your browser&rsquo;s site data removes both. The site works without either.</p>
         <p data-i18n="pv9">Web fonts are requested from Google Fonts, which means your browser contacts Google&rsquo;s servers and Google receives your IP address as part of that request. The Learning Portal is a separate system with its own sign-in and its own privacy terms.</p>
+
+        <h2 data-i18n="pv30">Live chat</h2>
+        <p data-i18n="pv31">The chat button in the corner of each page is ours and loads nothing by itself. If you choose Start chat, the chat is provided by Crisp IM SAS, a company in France, and from that moment Crisp&rsquo;s software runs in your browser, stores a cookie so the conversation can continue between pages, and holds what you write along with your IP address and browser details on Crisp&rsquo;s servers in the European Union. We see the conversation in order to answer it. Choosing Not now loads nothing, and the choice to start is remembered only in your browser.</p>
 
         <h2 data-i18n="pv10">What we collect when you contact us</h2>
         <p data-i18n="pv11">If you send an enquiry through the contact form, or email or call us directly, we receive what you choose to give us: your name, job title, organization, work email, telephone number, country, area of interest, expected participant numbers, preferred delivery period and your message.</p>
@@ -181,11 +184,28 @@
       </div>
     </div>
   </div>
+
+  <!-- Live chat. Only the launcher and this notice ship with the page; the
+       chat itself (Crisp) loads after the visitor presses Start chat. The
+       launcher stays hidden until js/chat.js has a website ID to use. -->
+  <button type="button" class="chat-launch" id="chat-launch" aria-controls="chat-consent" aria-expanded="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.2-4A8 8 0 1 1 21 12z"/></svg>
+    <span data-i18n="chatLaunch">Chat with us</span>
+  </button>
+  <div class="chat-consent" id="chat-consent" role="dialog" aria-labelledby="chat-consent-title" hidden>
+    <h2 id="chat-consent-title" data-i18n="chatTitle">Start a live chat?</h2>
+    <p><span data-i18n="chatBody">Chat is provided by Crisp. Starting it loads Crisp's software and stores a small cookie so the conversation can continue if you move between pages. Nothing loads until you choose to.</span> <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a></p>
+    <div class="chat-consent-actions">
+      <button type="button" id="chat-start" data-i18n="chatStart">Start chat</button>
+      <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
+    </div>
+  </div>
 <!-- /CHROME:FOOTER -->
 
   <script src="js/i18n.js" defer></script>
   <script src="js/i18n-privacy.js" defer></script>
   <script src="js/home.js" defer></script>
   <script src="js/site.js" defer></script>
+  <script src="js/chat.js" defer></script>
 </body>
 </html>

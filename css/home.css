@@ -1760,3 +1760,61 @@ html[dir="rtl"] .footer-col [dir="ltr"] { text-align: right; }
   html.js[dir="rtl"] .media-frame img { clip-path: inset(0 100% 0 0); }
   html.js .media-frame.is-seen img { clip-path: inset(0); } /* outranks the hidden state above */
 }
+
+/* Live chat launcher and consent --------------------------------------------
+   The launcher is the site's own button; Crisp replaces it with its bubble
+   once loaded. Both sit above the privacy banner's z-index and are hidden
+   while that banner is open, so two things never fight for the corner. */
+.chat-launch {
+  position: fixed;
+  inset-inline-end: 24px;
+  bottom: 24px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px 13px 16px;
+  background: var(--navy);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-2);
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+.chat-launch:hover { background: var(--ink); transform: translateY(-2px); }
+.chat-launch svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.chat-consent {
+  position: fixed;
+  inset-inline-end: 24px;
+  bottom: 84px;
+  z-index: 96;
+  width: min(360px, calc(100vw - 48px));
+  background: var(--paper);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--gold);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-2);
+  padding: 22px 22px 20px;
+}
+.chat-consent h2 { font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--navy); margin: 0 0 10px; }
+html[dir="rtl"] .chat-consent h2 { font-family: 'Source Serif 4', 'Noto Naskh Arabic', Georgia, serif; }
+.chat-consent p { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 0 0 16px; }
+.chat-consent p a { color: var(--navy); border-bottom: 1px solid var(--gold); }
+.chat-consent-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.chat-consent-actions button {
+  font: inherit; font-size: 14px; font-weight: 600; padding: 10px 20px; cursor: pointer;
+  border: 1px solid var(--navy); border-radius: 999px; background: var(--navy); color: #fff;
+}
+.chat-consent-actions button.ghost { background: none; color: var(--navy); border-color: var(--line-sand); }
+.chat-consent-actions button:hover { background: var(--ink); color: #fff; }
+body:has(#cookie-banner:not([hidden])) .chat-launch,
+body:has(#cookie-banner:not([hidden])) .chat-consent { display: none; }
+@media (max-width: 560px) {
+  .chat-launch { inset-inline-end: 16px; bottom: 16px; padding: 12px 16px 12px 14px; }
+  .chat-consent { inset-inline-end: 16px; bottom: 72px; }
+}

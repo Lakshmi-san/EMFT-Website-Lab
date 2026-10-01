@@ -171,6 +171,22 @@ FOOTER = """  <footer class="site-footer">
         <a class="ghost" href="privacy.html" role="button" data-i18n="cookieMore">Read more</a>
       </div>
     </div>
+  </div>
+
+  <!-- Live chat. Only the launcher and this notice ship with the page; the
+       chat itself (Crisp) loads after the visitor presses Start chat. The
+       launcher stays hidden until js/chat.js has a website ID to use. -->
+  <button type="button" class="chat-launch" id="chat-launch" aria-controls="chat-consent" aria-expanded="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.2-4A8 8 0 1 1 21 12z"/></svg>
+    <span data-i18n="chatLaunch">Chat with us</span>
+  </button>
+  <div class="chat-consent" id="chat-consent" role="dialog" aria-labelledby="chat-consent-title" hidden>
+    <h2 id="chat-consent-title" data-i18n="chatTitle">Start a live chat?</h2>
+    <p><span data-i18n="chatBody">Chat is provided by Crisp. Starting it loads Crisp's software and stores a small cookie so the conversation can continue if you move between pages. Nothing loads until you choose to.</span> <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a></p>
+    <div class="chat-consent-actions">
+      <button type="button" id="chat-start" data-i18n="chatStart">Start chat</button>
+      <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
+    </div>
   </div>""".format(email=EMAIL, tel=TEL_DISPLAY, tel_href=TEL_HREF, linkedin=LINKEDIN)
 
 
