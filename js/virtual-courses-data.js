@@ -45,9 +45,9 @@
 window.EMFT_VIRTUAL_COURSES =
 [
   {
-    "id": "financial-statement-analysis-sep-2026",
-    "start": "2026-09-30",
-    "end": "2026-09-30",
+    "id": "financial-statement-analysis-nov-2026",
+    "start": "2026-11-18",
+    "end": "2026-11-18",
     "time": "09:00–13:00 Gulf Standard Time",
     "seats": "open",
     "fee": {
