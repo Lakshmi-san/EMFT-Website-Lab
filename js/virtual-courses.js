@@ -139,7 +139,11 @@
 
     var facts = el('dl', 'session-facts');
     facts.appendChild(factRow(t('vc19'), range(course.start, course.end)));
-    if (course.time) facts.appendChild(factRow(t('vc20'), course.time));
+    // The daily window is written per language inside en/ar, so an Arabic
+    // reader gets "من 09:00 إلى 13:00 بتوقيت الخليج" rather than English.
+    // A top-level `time` is still read, as the fallback for either language.
+    var time = copy.time || course.time;
+    if (time) facts.appendChild(factRow(t('vc20'), time));
     var money = factRow(t('vc21'), fee(course.fee));
     if (course.fee && typeof course.fee.amount === 'number') {
       money.querySelector('dd').appendChild(el('span', 'session-per', t('vc29')));
@@ -167,9 +171,31 @@
     return row;
   }
 
+  /* Today's date in Dubai as YYYY-MM-DD, the time zone the sessions run in.
+     A session is listed only until the day before it starts: once the first
+     day has begun nobody can join it, so it drops off by itself rather than
+     staying on the page with "Places open" after the fact. */
+  function today() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Dubai', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date());
+      var get = function (type) {
+        for (var i = 0; i < parts.length; i++) if (parts[i].type === type) return parts[i].value;
+        return '';
+      };
+      return get('year') + '-' + get('month') + '-' + get('day');
+    } catch (e) {
+      // UTC+4 by hand: Dubai has no daylight saving.
+      return new Date(Date.now() + 4 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+  }
+
   function render() {
+    var now = today();
     var usable = COURSES.filter(function (course) {
-      return course && (course.en || course.ar) && course.start;
+      return course && (course.en || course.ar) && course.start &&
+        String(course.start) > now;
     });
 
     list.textContent = '';

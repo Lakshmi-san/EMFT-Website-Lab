@@ -16,8 +16,8 @@
       vc6: 'Every session is taught in real time, so you can ask questions and work through cases with the trainer rather than watch a video.',
       vc7: 'Practitioner-led',
       vc8: 'The same trainers who deliver our programs inside banks, central banks, sovereign wealth funds and regulators.',
-      vc9: 'Short daily windows',
-      vc10: 'Sessions run in half-day blocks, so a course fits around the working week instead of replacing it.',
+      vc9: 'Short live sessions',
+      vc10: 'Live sessions run in blocks of a few hours, so a course fits around the working week instead of replacing it.',
       vc11: 'Materials and certificate',
       vc12: 'Slides, references and exercises come through the Learning Portal, with a certificate of completion at the end.',
 
@@ -29,7 +29,7 @@
       vc18: 'Ask about dates',
 
       vc19: 'Dates',
-      vc20: 'Daily',
+      vc20: 'Schedule',
       vc21: 'Fee',
       vc22: 'Fee on request',
       vc23: 'Register and pay',
@@ -45,7 +45,7 @@
       vc32: 'Every program we offer is delivered in person, virtually or blended, in English or Arabic. If the course you need has no open date, we will schedule it privately for your team.',
       vc33: 'Browse the catalog',
       vc34: 'Discuss Your Requirements',
-      vc35: 'Payment is handled by Stripe. Card details are entered on Stripe’s own secure page and never reach this website.',
+      vc35: 'Register and pay opens the secure EMFT registration page in a new tab. Card details are never entered on this website.',
 
       vc36: 'Which course does your team need next?',
       vc37: 'Tell us the topic and who it is for, and we will come back with dates, a fee and an outline.',
@@ -63,8 +63,8 @@
       vc6: 'تُقدَّم كل جلسة في وقتها الحقيقي، فتطرح أسئلتك وتعمل على الحالات مع المدرّب بدل أن تشاهد تسجيلاً.',
       vc7: 'يقودها ممارسون',
       vc8: 'المدرّبون أنفسهم الذين ينفّذون برامجنا داخل البنوك والبنوك المركزية وصناديق الثروة السيادية والجهات الرقابية.',
-      vc9: 'فترات يومية قصيرة',
-      vc10: 'تُقدَّم الجلسات في فترات نصف يومية، فتتلاءم الدورة مع أسبوع العمل بدل أن تحلّ محله.',
+      vc9: 'جلسات مباشرة قصيرة',
+      vc10: 'تُعقد الجلسات المباشرة في فترات من بضع ساعات، فتتلاءم الدورة مع أسبوع العمل بدل أن تحلّ محله.',
       vc11: 'مواد وشهادة',
       vc12: 'تصلك الشرائح والمراجع والتمارين عبر منصة التعلّم، مع شهادة إتمام في نهاية الدورة.',
 
@@ -76,7 +76,7 @@
       vc18: 'اسأل عن المواعيد',
 
       vc19: 'المواعيد',
-      vc20: 'يومياً',
+      vc20: 'التوقيت',
       vc21: 'الرسوم',
       vc22: 'الرسوم عند الطلب',
       vc23: 'سجّل وادفع',
@@ -92,7 +92,7 @@
       vc32: 'تُقدَّم جميع برامجنا حضورياً أو افتراضياً أو بشكل مدمج، بالإنجليزية أو العربية. وإن لم يكن للدورة التي تحتاجها موعد مفتوح، جدولناها خصيصاً لفريقك.',
       vc33: 'تصفّح الدليل',
       vc34: 'ناقش متطلباتك',
-      vc35: 'تتم المدفوعات عبر Stripe. وتُدخَل بيانات البطاقة في صفحة Stripe الآمنة ولا تصل إلى هذا الموقع إطلاقاً.',
+      vc35: 'يفتح زر «سجّل وادفع» صفحة التسجيل الآمنة لدى EMFT في نافذة جديدة، ولا تُدخَل بيانات البطاقة في هذا الموقع إطلاقاً.',
 
       vc36: 'ما الدورة التي يحتاجها فريقك بعد ذلك؟',
       vc37: 'أخبرنا بالموضوع وبمن هي موجَّهة إليه، وسنعود إليك بالمواعيد والرسوم والمخطط.',

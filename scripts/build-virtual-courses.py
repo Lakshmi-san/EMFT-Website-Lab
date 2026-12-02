@@ -34,7 +34,7 @@ END = '<!-- SESSIONS:END -->'
 # is what replaces them once JavaScript runs.
 LABEL = {
     'dates': 'Dates',
-    'daily': 'Daily',
+    'daily': 'Schedule',
     'fee': 'Fee',
     'fee_on_request': 'Fee on request',
     'pay': 'Register and pay',
@@ -125,8 +125,9 @@ def row(course):
 
     out.append('            <dl class="session-facts">\n')
     out.append(fact(LABEL['dates'], date_range(course.get('start'), course.get('end'))))
-    if course.get('time'):
-        out.append(fact(LABEL['daily'], str(course['time'])))
+    time = copy.get('time') or course.get('time')
+    if time:
+        out.append(fact(LABEL['daily'], str(time)))
     price = money(course.get('fee'))
     if price:
         out.append(fact(LABEL['fee'], price,
@@ -149,8 +150,19 @@ def row(course):
     return ''.join(out)
 
 
+def today_in_dubai():
+    """The sessions run on Gulf time (UTC+4, no daylight saving)."""
+    return (datetime.datetime.now(datetime.timezone.utc)
+            + datetime.timedelta(hours=4)).date().isoformat()
+
+
 def block(courses):
-    usable = [c for c in courses if c.get('start') and (c.get('en') or c.get('ar'))]
+    # Same rule as js/virtual-courses.js: a session is listed only until the
+    # day before it starts. The browser applies it again on every visit, so a
+    # page built weeks ago still drops sessions as their dates arrive.
+    now = today_in_dubai()
+    usable = [c for c in courses if c.get('start') and (c.get('en') or c.get('ar'))
+              and str(c.get('start')) > now]
     usable.sort(key=lambda c: str(c.get('start')))
     has = bool(usable)
 

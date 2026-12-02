@@ -69,13 +69,9 @@ the site falls back to the system font stack.
   in `js/virtual-courses-data.js`. Add a session by copying the shape written
   out at the top of that file, then run `python3
   scripts/build-virtual-courses.py` followed by `python3
-  scripts/build-chrome.py`. **Three placeholder sessions are in that file
-  right now** so the page can be reviewed with content in it: the course names
-  are real, from `js/programs-data.js`, but the dates, fees, seat counts and
-  payment links are invented. Replace or delete all three before the site goes
-  on the live domain — otherwise it advertises courses that are not running,
-  and the payment buttons lead nowhere. An empty list is a valid state; the
-  page then invites people to ask what is running next.
+  scripts/build-chrome.py`. A session drops off the page by itself from the
+  day it starts (Dubai time), so past dates need no clean-up. An empty list is
+  a valid state; the page then invites people to ask what is running next.
 - **Taking payment**: a session with a `pay` link offers Register and pay,
   which opens a Stripe Payment Link in a new tab; one without it offers
   Request a place, which opens the contact form. Payment Links keep card
