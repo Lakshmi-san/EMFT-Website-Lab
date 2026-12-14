@@ -539,13 +539,12 @@ html[dir="rtl"] .session-seats { letter-spacing: 0; text-transform: none; }
 .faq-list details p { padding: 0 4px 24px; margin: 0; font-size: 15.5px; line-height: 1.7; color: var(--muted); max-width: 64ch; }
 @media (max-width: 860px) { .faq-grid { grid-template-columns: 1fr; gap: 32px; } }
 
-/* "Know more" on each session card. */
-.session-more {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--navy);
-  border-bottom: 1px solid var(--gold);
-  padding-bottom: 2px;
+/* "Know more" on each session card: an outline button the same size as the
+   solid one above it, so the pair reads as primary + secondary. On a wide
+   card they stack at one width; below 1000px they sit side by side. */
+.session-act .btn-solid, .session-act .btn-outline { text-align: center; }
+.session-act .session-more { padding-block: 11px; } /* +2px border = the solid button's 13px */
+@media (min-width: 1001px) {
+  .session-act { justify-items: stretch; }
+  .session-act .session-seats { justify-self: start; }
 }
-.session-more:hover { color: #7a5f16; }
-@media (max-width: 620px) { .session-more { justify-self: start; } }

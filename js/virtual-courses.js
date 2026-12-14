@@ -172,7 +172,7 @@
     act.appendChild(cta);
     // The course's own page on this site, with the full outline.
     if (course.details) {
-      var more = el('a', 'session-more', t('vc41'));
+      var more = el('a', 'btn-outline session-more', t('vc41'));
       more.href = String(course.details);
       act.appendChild(more);
     }

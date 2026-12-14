@@ -149,7 +149,7 @@ def row(course):
         out.append('              <a class="btn-outline" href="%s">%s</a>\n'
                    % (ENQUIRY, html.escape(LABEL['request'])))
     if course.get('details'):
-        out.append('              <a class="session-more" href="%s">%s</a>\n'
+        out.append('              <a class="btn-outline session-more" href="%s">%s</a>\n'
                    % (html.escape(str(course['details']), quote=True), html.escape(LABEL['more'])))
     out.append('            </div>\n')
     out.append('          </article>\n')
