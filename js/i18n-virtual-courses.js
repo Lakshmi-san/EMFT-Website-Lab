@@ -45,13 +45,14 @@
       vc32: 'Every program we offer is delivered in person, virtually or blended, in English or Arabic. If the course you need has no open date, we will schedule it privately for your team.',
       vc33: 'Browse the catalog',
       vc34: 'Discuss Your Requirements',
-      vc35: 'Register and pay opens the secure EMFT registration page in a new tab. Card details are never entered on this website.',
+      vc35: 'Register and pay and Book your place open the secure EMFT registration page in a new tab. Card details are never entered on this website.',
 
       vc36: 'Which course does your team need next?',
       vc37: 'Tell us the topic and who it is for, and we will come back with dates, a fee and an outline.',
       vc38: 'Contact Us',
 
-      vc39: 'Session schedule'
+      vc39: 'Session schedule',
+      vc40: 'Book your place'
     },
     ar: {
       vc1: 'الدورات الافتراضية',
@@ -92,13 +93,14 @@
       vc32: 'تُقدَّم جميع برامجنا حضورياً أو افتراضياً أو بشكل مدمج، بالإنجليزية أو العربية. وإن لم يكن للدورة التي تحتاجها موعد مفتوح، جدولناها خصيصاً لفريقك.',
       vc33: 'تصفّح الدليل',
       vc34: 'ناقش متطلباتك',
-      vc35: 'يفتح زر «سجّل وادفع» صفحة التسجيل الآمنة لدى EMFT في نافذة جديدة، ولا تُدخَل بيانات البطاقة في هذا الموقع إطلاقاً.',
+      vc35: 'يفتح زرّا «سجّل وادفع» و«احجز مقعدك» صفحة التسجيل الآمنة لدى EMFT في نافذة جديدة، ولا تُدخَل بيانات البطاقة في هذا الموقع إطلاقاً.',
 
       vc36: 'ما الدورة التي يحتاجها فريقك بعد ذلك؟',
       vc37: 'أخبرنا بالموضوع وبمن هي موجَّهة إليه، وسنعود إليك بالمواعيد والرسوم والمخطط.',
       vc38: 'تواصل معنا',
 
-      vc39: 'جدول الجلسات'
+      vc39: 'جدول الجلسات',
+      vc40: 'احجز مقعدك'
     }
   });
 })();

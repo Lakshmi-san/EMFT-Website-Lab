@@ -38,6 +38,7 @@ LABEL = {
     'fee': 'Fee',
     'fee_on_request': 'Fee on request',
     'pay': 'Register and pay',
+    'book': 'Book your place',
     'request': 'Request a place',
     'per': 'per participant',
 }
@@ -141,7 +142,8 @@ def row(course):
                % (seats, html.escape(SEATS[seats])))
     if pay and not closed:
         out.append('              <a class="btn-solid" href="%s" target="_blank" rel="noopener">%s</a>\n'
-                   % (html.escape(str(pay), quote=True), html.escape(LABEL['pay'])))
+                   % (html.escape(str(pay), quote=True),
+                      html.escape(LABEL['pay'] if price else LABEL['book'])))
     else:
         out.append('              <a class="btn-outline" href="%s">%s</a>\n'
                    % (ENQUIRY, html.escape(LABEL['request'])))
@@ -157,12 +159,20 @@ def today_in_dubai():
 
 
 def block(courses):
-    # Same rule as js/virtual-courses.js: a session is listed only until the
-    # day before it starts. The browser applies it again on every visit, so a
-    # page built weeks ago still drops sessions as their dates arrive.
+    # Same rule as js/virtual-courses.js: a session is listed until the day
+    # before it starts, or through its `closes` date when it has one. The
+    # browser applies it again on every visit, so a page built weeks ago still
+    # drops sessions as their dates arrive.
     now = today_in_dubai()
-    usable = [c for c in courses if c.get('start') and (c.get('en') or c.get('ar'))
-              and str(c.get('start')) > now]
+
+    def listed(c):
+        if not (c.get('start') and (c.get('en') or c.get('ar'))):
+            return False
+        if c.get('closes'):
+            return str(c['closes']) >= now
+        return str(c['start']) > now
+
+    usable = [c for c in courses if listed(c)]
     usable.sort(key=lambda c: str(c.get('start')))
     has = bool(usable)
 

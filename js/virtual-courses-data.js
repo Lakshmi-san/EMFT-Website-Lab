@@ -15,6 +15,9 @@
              be linked to directly.
      start   first day, as YYYY-MM-DD. The page formats it for each language.
      end     last day. Use the same value as start for a one-day session.
+     closes  optional. The last day the session is listed, YYYY-MM-DD: a
+             registration deadline, or the last day late joiners are taken.
+             Without it, a session is listed until the day before it starts.
      time    the daily window, written out, including the time zone. Put it
              inside en and ar (see below) so each language gets its own; a
              top-level `time` is only a fallback and shows as-is in both.
@@ -23,9 +26,10 @@
              enquiry form, whatever `pay` says.
      fee     {"amount": <number>, "currency": "USD"} — or null, which shows
              "Fee on request" instead of a price.
-     pay     a Stripe Payment Link for this session, or null. With a link the
-             row offers Register and pay; without one it offers Request a
-             place, which opens the contact form. Create the link in the
+     pay     a registration or payment page for this session, or null. With a
+             link the row offers Register and pay (Book your place when the fee
+             is on request); without one it offers Request a place, which opens
+             the contact form. For a Stripe Payment Link, create it in the
              Stripe dashboard under Payment links, one per session, and set
              its quantity limit to the seats you are willing to sell.
      en/ar   tag, name, a one-line summary and the daily time in each
@@ -36,8 +40,9 @@
              The Arabic uses words rather than a dash, because a dash between
              two times flips the range when it sits in right-to-left text.
 
-   Sessions drop off the page by themselves from the day they start (Dubai
-   time), so past dates never need deleting just to hide them.
+   Sessions drop off the page by themselves (Dubai time) from the day they
+   start, or after their `closes` date, so past dates never need deleting
+   just to hide them.
 
    AFTER EDITING, re-render the page so the schedule works without JavaScript:
 
@@ -50,6 +55,7 @@ window.EMFT_VIRTUAL_COURSES =
     "id": "intro-fintech-dec-2026",
     "start": "2026-12-09",
     "end": "2027-01-20",
+    "closes": "2027-01-20",
     "seats": "open",
     "fee": {
       "amount": 1250,
@@ -67,6 +73,27 @@ window.EMFT_VIRTUAL_COURSES =
       "name": "برنامج شهادة مقدمة في التقنية المالية",
       "summary": "سبعة أسابيع مع جامعة هونغ كونغ: تعلّم إلكتروني وجلسة مباشرة أسبوعية عبر Zoom، تُختتم بعرض حل تقني مالي من تصميمك. يُقدَّم باللغة الإنجليزية، والرسوم لا تشمل ضريبة القيمة المضافة.",
       "time": "مساء يوم واحد أسبوعياً، من 18:00 إلى 21:00 بتوقيت السعودية (مجموعة الثلاثاء أو الأربعاء)"
+    }
+  },
+  {
+    "id": "strategic-talent-leadership-jan-2027",
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "closes": "2026-12-18",
+    "seats": "open",
+    "fee": null,
+    "pay": "https://emergingmarketft.com/virtual_training/register-now-5days/",
+    "en": {
+      "tag": "Leadership",
+      "name": "Strategic Talent Leadership",
+      "summary": "Five days for talent and HR leaders on designing, leading and measuring graduate and early-careers programs in financial institutions. Registration closes 18 December.",
+      "time": "In person in London, five days (Monday to Friday)"
+    },
+    "ar": {
+      "tag": "القيادة",
+      "name": "القيادة الاستراتيجية للمواهب",
+      "summary": "خمسة أيام لقادة المواهب والموارد البشرية حول تصميم برامج الخريجين وبدايات المسار المهني في المؤسسات المالية وقيادتها وقياس أثرها. يُغلق التسجيل في 18 ديسمبر.",
+      "time": "حضورياً في لندن، خمسة أيام (من الاثنين إلى الجمعة)"
     }
   }
 ]

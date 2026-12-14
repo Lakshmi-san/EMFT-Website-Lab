@@ -158,7 +158,10 @@
     if (course.pay && !closed) {
       // A Stripe payment link is another origin, so it opens in its own tab and
       // is told nothing about this one.
-      cta = el('a', 'btn-solid', t('vc23'));
+      // "Register and pay" only when there is a price to pay; a fee-on-request
+      // session links to its booking page as "Book your place".
+      var priced = course.fee && typeof course.fee.amount === 'number';
+      cta = el('a', 'btn-solid', t(priced ? 'vc23' : 'vc40'));
       cta.href = String(course.pay);
       cta.target = '_blank';
       cta.rel = 'noopener';
@@ -171,10 +174,11 @@
     return row;
   }
 
-  /* Today's date in Dubai as YYYY-MM-DD, the time zone the sessions run in.
-     A session is listed only until the day before it starts: once the first
-     day has begun nobody can join it, so it drops off by itself rather than
-     staying on the page with "Places open" after the fact. */
+  /* Today's date in Dubai as YYYY-MM-DD. A session is listed until the day
+     before it starts, or, when it has a `closes` date, up to and including
+     that day (registration deadline, or the last day late joiners are taken).
+     Either way it drops off by itself instead of staying on the page with
+     "Places open" after the fact. */
   function today() {
     try {
       var parts = new Intl.DateTimeFormat('en-GB', {
@@ -194,8 +198,8 @@
   function render() {
     var now = today();
     var usable = COURSES.filter(function (course) {
-      return course && (course.en || course.ar) && course.start &&
-        String(course.start) > now;
+      if (!(course && (course.en || course.ar) && course.start)) return false;
+      return course.closes ? String(course.closes) >= now : String(course.start) > now;
     });
 
     list.textContent = '';
