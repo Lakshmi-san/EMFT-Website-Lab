@@ -47,6 +47,13 @@ PAGES += [
     for path in sorted(ROOT.glob("program-*.html"))
 ]
 
+# Scheduled-course detail pages (the Know more links on virtual-courses.html)
+# sit under the Virtual Courses nav item.
+PAGES += [
+    (path.name, "virtual-courses")
+    for path in sorted(ROOT.glob("course-*.html"))
+]
+
 SOLUTIONS = [
     ("coaching.html", "Coaching &amp; Technical Mentoring", "navCoaching"),
     ("assessments.html", "Assessments", "navAssessments"),

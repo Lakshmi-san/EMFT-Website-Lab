@@ -39,6 +39,7 @@ LABEL = {
     'fee_on_request': 'Fee on request',
     'pay': 'Register and pay',
     'book': 'Book your place',
+    'more': 'Know more',
     'request': 'Request a place',
     'per': 'per participant',
 }
@@ -147,6 +148,9 @@ def row(course):
     else:
         out.append('              <a class="btn-outline" href="%s">%s</a>\n'
                    % (ENQUIRY, html.escape(LABEL['request'])))
+    if course.get('details'):
+        out.append('              <a class="session-more" href="%s">%s</a>\n'
+                   % (html.escape(str(course['details']), quote=True), html.escape(LABEL['more'])))
     out.append('            </div>\n')
     out.append('          </article>\n')
     return ''.join(out)

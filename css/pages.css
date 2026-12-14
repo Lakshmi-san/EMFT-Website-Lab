@@ -464,3 +464,88 @@ html[dir="rtl"] .session-seats { letter-spacing: 0; text-transform: none; }
   .session-act .btn-solid, .session-act .btn-outline { text-align: center; }
   .session-seats { justify-self: start; }
 }
+
+/* Course detail pages (course-*.html) -------------------------------------- */
+/* Built from the same parts as the program pages; these few additions cover
+   what a scheduled course has and a program outline does not: session dates,
+   a price, faculty and questions. */
+.course-awarded { margin-top: 22px; font-size: 14px; color: var(--muted); }
+.course-awarded strong { color: var(--navy); }
+.usecases-foot { margin-top: clamp(32px, 4vw, 48px); font-size: 15.5px; line-height: 1.7; color: var(--muted); max-width: 70ch; }
+.usecases-foot strong { color: var(--navy); }
+.usecases-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 980px) { .usecases-grid--3 { grid-template-columns: 1fr; } }
+.process-step .step-when {
+  display: block;
+  margin-top: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a5f16; /* darker gold: 4.5:1 on paper */
+  unicode-bidi: isolate;
+}
+.process-section--sand { background: var(--sand); }
+.process-section--sand .process-step { border-color: var(--line-sand); }
+
+.domain-panel > .fee-figure {
+  font-family: var(--serif);
+  font-size: clamp(34px, 2rem + 1.4vw, 48px);
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 8px;
+  unicode-bidi: isolate;
+}
+.domain-panel .btn-gold { margin-top: 32px; }
+.domain-list li strong { display: block; margin-bottom: 2px; }
+
+.faculty-group + .faculty-group { margin-top: clamp(40px, 5vw, 56px); }
+.faculty-group > h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.faculty-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+@media (max-width: 860px) { .faculty-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .faculty-grid { grid-template-columns: 1fr; } }
+
+.faq-section { padding-block: clamp(72px, 8vw, 112px); }
+.faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.faq-intro .eyebrow { display: block; margin-bottom: 20px; }
+.faq-intro p { font-size: 16px; line-height: 1.65; color: var(--muted); margin-top: 16px; }
+.faq-intro .link-underline { display: inline-block; margin-top: 20px; color: var(--navy); }
+.faq-list details { border-top: 1px solid var(--line); }
+.faq-list details:last-child { border-bottom: 1px solid var(--line); }
+.faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 4px;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; color: var(--gold); font-family: var(--sans); font-weight: 400; font-size: 24px; line-height: 1; }
+.faq-list details[open] summary::after { content: '\2212'; }
+.faq-list summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.faq-list details p { padding: 0 4px 24px; margin: 0; font-size: 15.5px; line-height: 1.7; color: var(--muted); max-width: 64ch; }
+@media (max-width: 860px) { .faq-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* "Know more" on each session card. */
+.session-more {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 2px;
+}
+.session-more:hover { color: #7a5f16; }
+@media (max-width: 620px) { .session-more { justify-self: start; } }

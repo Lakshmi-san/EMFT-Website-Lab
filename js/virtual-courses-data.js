@@ -32,6 +32,10 @@
              the contact form. For a Stripe Payment Link, create it in the
              Stripe dashboard under Payment links, one per session, and set
              its quantity limit to the seats you are willing to sell.
+     details optional. This site's page for the course, e.g.
+             "course-fintech.html". Adds a Know more link to the row. Build a
+             new one by copying an existing course-*.html page and its
+             js/i18n-course-*.js file.
      en/ar   tag, name, a one-line summary and the daily time in each
              language. Both are required: a session with no Arabic text would
              show English to an Arabic reader. Write the times as
@@ -62,6 +66,7 @@ window.EMFT_VIRTUAL_COURSES =
       "currency": "USD"
     },
     "pay": "https://emergingmarketft.com/virtual_training/login/?cid=9718&catid=fintech-saudi",
+    "details": "course-fintech.html",
     "en": {
       "tag": "FinTech",
       "name": "Introduction to FinTech Certificate Program",
@@ -83,6 +88,7 @@ window.EMFT_VIRTUAL_COURSES =
     "seats": "open",
     "fee": null,
     "pay": "https://emergingmarketft.com/virtual_training/register-now-5days/",
+    "details": "course-strategic-talent-leadership.html",
     "en": {
       "tag": "Leadership",
       "name": "Strategic Talent Leadership",

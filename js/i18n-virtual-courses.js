@@ -52,7 +52,8 @@
       vc38: 'Contact Us',
 
       vc39: 'Session schedule',
-      vc40: 'Book your place'
+      vc40: 'Book your place',
+      vc41: 'Know more'
     },
     ar: {
       vc1: 'الدورات الافتراضية',
@@ -100,7 +101,8 @@
       vc38: 'تواصل معنا',
 
       vc39: 'جدول الجلسات',
-      vc40: 'احجز مقعدك'
+      vc40: 'احجز مقعدك',
+      vc41: 'اعرف المزيد'
     }
   });
 })();
