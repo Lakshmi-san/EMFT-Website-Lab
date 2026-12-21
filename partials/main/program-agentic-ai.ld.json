@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Agentic AI for Professionals",
+  "description": "Hands-on agentic AI training for banks, regulators and corporates — put AI agents to work in real workflows, scoped, supervised and in policy.",
+  "url": "https://www.emergingmarketft.com/program-agentic-ai.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "Intermediate — no coding required",
+  "teaches": [
+    "Understand what an AI agent is, and how it differs from a chatbot",
+    "Break real tasks from your own desk into agent-ready workflows",
+    "Write instructions, guardrails and checkpoints that keep agents in policy",
+    "Review and quality-check agent output before it reaches a client or a regulator",
+    "Build a business case for your first supervised agent deployment"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

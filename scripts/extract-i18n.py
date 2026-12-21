@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# NOTE (redesign, Dec 2026): this script targets the OLD page markup. Do not run it on the
+# redesigned site; pages are now assembled with partials/build-page.sh (see REDESIGN.md).
 """Tag every translatable string in a page and emit a dictionary skeleton.
 
 Walks <main>, finds elements whose content is plain text (no element children),

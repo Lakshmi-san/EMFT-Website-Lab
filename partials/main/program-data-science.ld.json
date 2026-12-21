@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Data Science, Machine Learning & Analytics",
+  "description": "Data science and machine learning training for financial institutions — from analytics foundations to models in production, on banking data.",
+  "url": "https://www.emergingmarketft.com/program-data-science.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "Foundation to specialist cohorts",
+  "teaches": [
+    "Frame a business problem as an analytical one — the step most projects skip",
+    "Clean, explore and visualize data in Python with confidence",
+    "Build, validate and interpret supervised learning models",
+    "Know when a model is wrong, biased or drifting — and what to do",
+    "Present analytical findings so decision-makers act on them"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

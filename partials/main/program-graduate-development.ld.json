@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Graduate Development Program",
+  "description": "Graduate development programs for banks and institutions — screening, technical tracks, behavioral skills and certification, designed and delivered end to end.",
+  "url": "https://www.emergingmarketft.com/program-graduate-development.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "Fresh graduates and early-career hires",
+  "teaches": [
+    "Screen large applicant pools objectively with technical assessments",
+    "Run specialist tracks — cyber, data, credit, frontline — with labs and certifications",
+    "Blend technical depth with the behavioral skills institutions actually need",
+    "Track each graduate against a personal development plan",
+    "Hand managers cohort-level evidence of who is ready for what"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

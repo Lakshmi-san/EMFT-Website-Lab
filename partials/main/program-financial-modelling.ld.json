@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Financial Modelling in Excel, VBA & Power BI",
+  "description": "Practitioner-led financial modelling training — build Excel, VBA and Power BI models that survive review and drive decisions. Delivered across the Gulf.",
+  "url": "https://www.emergingmarketft.com/program-financial-modelling.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "Intermediate to advanced",
+  "teaches": [
+    "Structure models so an outsider can audit them in minutes, not days",
+    "Build integrated three-statement, valuation and scenario models",
+    "Automate the repetitive work with VBA without creating black boxes",
+    "Turn model output into Power BI dashboards management actually reads",
+    "Find the errors in a model you have never seen before"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

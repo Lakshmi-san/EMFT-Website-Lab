@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# NOTE (redesign, Dec 2026): this script targets the OLD page markup. Do not run it on the
+# redesigned site; pages are now assembled with partials/build-page.sh (see REDESIGN.md).
 """Regenerate the static program rows in programs.html from js/programs-data.js.
 
 The catalog ships pre-rendered in the HTML so it works without JavaScript and

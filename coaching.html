@@ -5,233 +5,199 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://client.crisp.chat; font-src 'self' https://fonts.gstatic.com https://client.crisp.chat; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://client.crisp.chat wss://client.relay.crisp.chat https://storage.crisp.chat https://image.crisp.chat; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Coaching &amp; Technical Mentoring — EMFT</title>
-  <meta name="description" content="Tailored professional development for leaders and senior executives — EMFT executive coaching and practitioner-led technical mentoring, one person at a time.">
+  <title>Coaching and technical mentoring — EMFT</title>
+  <meta name="description" content="One-to-one executive coaching and technical mentoring from practitioners, for leaders and specialists in financial institutions, in English or Arabic.">
   <link rel="canonical" href="https://www.emergingmarketft.com/coaching.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emerging Market Financial Training">
   <meta property="og:url" content="https://www.emergingmarketft.com/coaching.html">
-  <meta property="og:title" content="Coaching &amp; Technical Mentoring — EMFT">
-  <meta property="og:description" content="Tailored professional development for leaders and senior executives — EMFT executive coaching and practitioner-led technical mentoring, one person at a time.">
-  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/hero-towers.jpg">
+  <meta property="og:title" content="Coaching and technical mentoring — EMFT">
+  <meta property="og:description" content="One-to-one executive coaching and technical mentoring from practitioners, for leaders and specialists in financial institutions, in English or Arabic.">
+  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/stock/gulf-skyline.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
 
-<!-- CHROME:HEADER -->
   <header class="site-header">
     <div class="header-inner">
       <a class="logo" href="index.html" aria-label="EMFT — Emerging Market Financial Training, home" data-i18n-aria="logoHome">
         <img src="assets/img/emft-logo.png" alt="Emerging Market Financial Training" width="230" height="68">
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
-        <span class="visually-hidden">Menu</span>
+        <span class="visually-hidden" data-i18n="nMenu">Menu</span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav id="primary-nav" class="primary-nav" aria-label="Primary" data-i18n-aria="navPrimary">
         <ul>
-          <li class="nav-group">
-            <span class="nav-group-label" aria-hidden="true" data-i18n="navSolutions">Solutions</span>
-            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="solutions-menu">
-              <span data-i18n="navSolutions">Solutions</span>
-            </button>
-            <ul id="solutions-menu" class="nav-group-menu">
-              <li><a href="coaching.html" aria-current="page" data-i18n="navCoaching">Coaching &amp; Technical Mentoring</a></li>
-              <li><a href="assessments.html" data-i18n="navAssessments">Assessments</a></li>
-              <li><a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a></li>
-              <li><a href="elearning.html" data-i18n="navDigital">Digital Learning</a></li>
-              <li><a href="index.html#services" data-i18n="navServices">All Services</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-orgs"><span data-i18n="nOrgs">For organisations</span></button>
+            <ul id="menu-orgs" class="submenu">
+              <li><a href="corporate-training.html"><span data-i18n="nCorporate">Corporate training</span><small data-i18n="nCorporateD">Programs designed around your institution</small></a></li>
+              <li><a href="coaching.html" aria-current="page"><span data-i18n="nCoaching">Coaching and mentoring</span><small data-i18n="nCoachingD">One-to-one development for leaders and specialists</small></a></li>
+              <li><a href="assessments.html"><span data-i18n="nAssess">Assessments</span><small data-i18n="nAssessD">Find out where capability stands before you train</small></a></li>
+              <li><a href="speakers.html"><span data-i18n="nSpeakers">Keynote speakers</span><small data-i18n="nSpeakersD">Practitioners for conferences and leadership events</small></a></li>
+              <li><a href="case-studies.html"><span data-i18n="nCases">Case studies</span><small data-i18n="nCasesD">How we have worked with clients</small></a></li>
             </ul>
           </li>
-          <li><a href="programs.html" data-i18n="navPrograms">Programs</a></li>
-          <li><a href="case-studies.html" data-i18n="navCases">Case Studies</a></li>
-          <li><a href="about.html" data-i18n="navAbout">About</a></li>
-          <li><a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a></li>
-          <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a></li>
-          <li><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
-          <li><a class="nav-contact" href="contact.html" data-i18n="navContact">Contact</a></li>
+          <li><a href="programs.html" data-i18n="nCatalog">Program catalog</a></li>
+          <li><a href="qualifications.html" data-i18n="nQuals">Qualifications</a></li>
+          <li><a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-digital"><span data-i18n="nDigital">Digital learning</span></button>
+            <ul id="menu-digital" class="submenu">
+              <li><a href="digital-learning.html"><span data-i18n="nDigital">Digital learning</span><small data-i18n="nDigitalD">E-learning, learning platforms and live online delivery</small></a></li>
+              <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener"><span data-i18n="nPortal">Learning Portal</span><small data-i18n="nPortalD">Sign in to your courses</small></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html" data-i18n="nAbout">About EMFT</a></li>
+          <li class="li-lang"><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
+          <li><a class="nav-contact" href="contact.html" data-i18n="nContact">Talk to us</a></li>
         </ul>
       </nav>
     </div>
   </header>
-<!-- /CHROME:HEADER -->
 
   <main id="main" tabindex="-1">
 
-    <section class="section-pad page-hero" aria-labelledby="page-title">
-      <div class="container">
-        <span class="eyebrow" data-i18n="cg1">Coaching &amp; Technical Mentoring</span>
-        <h1 id="page-title" data-i18n="cg2">Tailored professional development for leaders and senior executives.</h1>
-        <p class="lede" data-i18n="cg3">Programs are built around your organization&rsquo;s specific needs &mdash; or a single area &mdash; so each participant reaches their potential without wasting time. Delivered as executive coaching or technical mentoring, one person at a time.</p>
+    <section class="hero hero--short" aria-labelledby="ch-title">
+      <div class="hero-media" aria-hidden="true"><img src="assets/img/stock/one-to-one.jpg" alt=""></div>
+      <div class="wrap">
+        <span class="label" data-i18n="ch_1">Coaching and technical mentoring</span>
+        <h1 id="ch-title" class="display" style="max-width: 16ch;" data-i18n="ch_2">Development for one person at a time.</h1>
+        <p class="lead" data-i18n="ch_3">Some needs are too specific, too senior or too personal for a classroom. Coaching and mentoring give one individual a practitioner's full attention on the goals that matter to them and to your organisation.</p>
       </div>
     </section>
 
-    <!-- Two offers -->
-    <section class="section-pad domains-section" aria-label="Coaching and mentoring">
-      <div class="container domains-grid">
-        <div class="domain-panel domain-panel--navy">
-          <span class="eyebrow" data-i18n="cg4">One-to-one</span>
-          <h2 data-i18n="cg5">Executive Coaching</h2>
-          <p data-i18n="cg6">For leaders, executives and high-potential staff stepping up — new mandates, bigger teams, harder decisions. Confidential, structured and focused entirely on the goals you set at the start.</p>
-          <ul class="domain-list">
-            <li data-i18n="cg7">First-time and newly promoted managers finding their footing</li>
-            <li data-i18n="cg8">Senior leaders preparing for a broader or unfamiliar mandate</li>
-            <li data-i18n="cg9">Executives navigating transformation, restructuring or merger</li>
-            <li data-i18n="cg10">High-potential talent identified for the next generation of leadership</li>
-            <li data-i18n="cg11">Team coaching where the challenge sits between people, not within one</li>
-          </ul>
-        </div>
-        <div class="domain-panel domain-panel--sand">
-          <span class="eyebrow" data-i18n="cg12">Practitioner-led</span>
-          <h2 data-i18n="cg13">Technical Mentoring</h2>
-          <p data-i18n="cg14">For specialists building depth. A mentor who works in the field guides the individual through real problems from their own desk — not a case study.</p>
-          <ul class="domain-list">
-            <li data-i18n="cg15">Credit, risk, treasury and investment analysts building judgment</li>
-            <li data-i18n="cg16">Cybersecurity and data specialists working toward certification</li>
-            <li data-i18n="cg17">Graduates moving from a training cohort into a live role</li>
-            <li data-i18n="cg18">Candidates preparing for CFA, CISI and other qualification exams</li>
-            <li data-i18n="cg19">Newly appointed supervisors and inspectors at regulators</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Our coaches -->
-    <section class="section-pad usecases-section" aria-labelledby="who-title">
-      <div class="container">
-        <div class="usecases-head">
-          <span class="eyebrow" data-i18n="cg20">Our coaches and mentors</span>
-          <h2 id="who-title" class="display-lg" data-i18n="cg21">People who have sat in the chair.</h2>
-        </div>
-        <div class="usecases-grid">
-          <div class="usecase">
-            <div class="usecase-num" aria-hidden="true">01</div>
-            <h3 data-i18n="cg22">Two Decades of Experience</h3>
-            <p data-i18n="cg23">Careers built in the industry itself, not in the training room — the judgment comes from having made the calls.</p>
+    <section class="sec" aria-labelledby="ch-two">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>01</b> <span data-i18n="ch_4">Two ways we work one to one</span></div>
+        <h2 id="ch-two" class="h2" style="max-width: 24ch; margin-bottom: clamp(40px, 5vw, 64px);" data-reveal data-i18n="ch_5">Coaching helps a person grow into a role. Mentoring helps them master a craft.</h2>
+        <div class="split split--top">
+          <div data-reveal>
+            <span class="label" data-i18n="ch_6">Executive coaching</span>
+            <h3 class="h3" style="margin: 14px 0 16px;" data-i18n="ch_7">For leaders stepping up to a bigger mandate.</h3>
+            <div class="prose"><p data-i18n="ch_8">Confidential, structured conversations focused entirely on goals agreed at the start: leading a larger team, making harder decisions, handling a restructuring, or preparing for a role the person has not held before.</p></div>
+            <ul class="ticks">
+              <li data-i18n="ch_9">First-time and newly promoted managers finding their footing</li>
+              <li data-i18n="ch_10">Senior leaders preparing for a broader or unfamiliar mandate</li>
+              <li data-i18n="ch_11">Executives leading a transformation, restructuring or merger</li>
+              <li data-i18n="ch_12">High-potential people identified as the next generation of leaders</li>
+              <li data-i18n="ch_13">Teams whose challenge lies between people rather than within one person</li>
+            </ul>
           </div>
-          <div class="usecase">
-            <div class="usecase-num" aria-hidden="true">02</div>
-            <h3 data-i18n="cg24">Held Leadership Roles</h3>
-            <p data-i18n="cg25">Coaches who have led teams, functions and institutions, and know what the step up actually asks of a person.</p>
-          </div>
-          <div class="usecase">
-            <div class="usecase-num" aria-hidden="true">03</div>
-            <h3 data-i18n="cg26">Real-World Scenarios</h3>
-            <p data-i18n="cg27">Sessions work on live decisions and live cases from the participant's own desk, so progress shows up in the job itself.</p>
-          </div>
-          <div class="usecase">
-            <div class="usecase-num" aria-hidden="true">04</div>
-            <h3 data-i18n="cg28">Multiple Languages</h3>
-            <p data-i18n="cg29">Coaching and mentoring delivered in English or Arabic, in person or online, wherever your people sit.</p>
-          </div>
-        </div>
-        <p style="margin-top: 40px; font-size: 14.5px; color: var(--muted); max-width: 640px;"><span data-i18n="cg46">Where an assessment has already been run, coaching starts from what it found — the gap is known before the first session.</span> <a href="assessments.html" data-i18n="cg30">About our assessments</a>.</p>
-      </div>
-    </section>
-
-    <!-- How it works -->
-    <section class="section-pad process-section" aria-labelledby="process-title">
-      <div class="container process-grid">
-        <div class="process-intro">
-          <span class="eyebrow" data-i18n="cg31">How it works</span>
-          <h2 id="process-title" class="display-lg" data-i18n="cg32">Four steps, then the work is theirs.</h2>
-          <p data-i18n="cg33">Engagements are usually run over three to six months, in person or online, in English or Arabic. Length and cadence are set with you.</p>
-        </div>
-        <div class="process-steps">
-          <div class="process-step">
-            <span class="num" aria-hidden="true">01</span>
-            <div>
-              <svg class="la-icon step-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" pathLength="1"/><circle cx="12" cy="12" r="6" pathLength="1"/><circle cx="12" cy="12" r="2" pathLength="1"/></svg>
-              <h3 data-i18n="cg34">Agree the Goal</h3>
-              <p data-i18n="cg35">A three-way conversation between the participant, their sponsor and us — so everyone is working toward the same outcome.</p>
-            </div>
-          </div>
-          <div class="process-step">
-            <span class="num" aria-hidden="true">02</span>
-            <div>
-              <svg class="la-icon step-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" pathLength="1"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" pathLength="1"/></svg>
-              <h3 data-i18n="cg36">Match</h3>
-              <p data-i18n="cg37">We propose a coach or mentor, and the participant meets them before anything is committed. The fit has to be right.</p>
-            </div>
-          </div>
-          <div class="process-step">
-            <span class="num" aria-hidden="true">03</span>
-            <div>
-              <svg class="la-icon step-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" pathLength="1"/></svg>
-              <h3 data-i18n="cg38">Work the Sessions</h3>
-              <p data-i18n="cg39">Regular one-to-one sessions on real material, with practice between them. What is said in the room stays in the room.</p>
-            </div>
-          </div>
-          <div class="process-step">
-            <span class="num" aria-hidden="true">04</span>
-            <div>
-              <svg class="la-icon step-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3v18h18" pathLength="1"/><path d="M18 17V9" pathLength="1"/><path d="M13 17V5" pathLength="1"/><path d="M8 17v-3" pathLength="1"/></svg>
-              <h3 data-i18n="cg40">Review</h3>
-              <p data-i18n="cg41">A close-out against the original goal, with a development plan the participant and their manager can keep using.</p>
-            </div>
+          <div data-reveal="2">
+            <span class="label" data-i18n="ch_14">Technical mentoring</span>
+            <h3 class="h3" style="margin: 14px 0 16px;" data-i18n="ch_15">For specialists building real depth.</h3>
+            <div class="prose"><p data-i18n="ch_16">A mentor who works in the same field guides the individual through problems from their own desk: the credit file in front of them, the model they are building, the inspection they are about to start. Learning happens on live work, not on a case study.</p></div>
+            <ul class="ticks">
+              <li data-i18n="ch_17">Credit, risk, treasury and investment analysts building judgement</li>
+              <li data-i18n="ch_18">Cybersecurity and data specialists working towards certification</li>
+              <li data-i18n="ch_19">Graduates moving from a training cohort into a live role</li>
+              <li data-i18n="ch_20">Candidates preparing for CFA, CISI and other qualification exams</li>
+              <li data-i18n="ch_21">Newly appointed supervisors and inspectors at regulators</li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section-pad cta-page" aria-labelledby="cta-title">
-      <div class="container">
-        <h2 id="cta-title" data-i18n="cg42">Who are you developing?</h2>
-        <p data-i18n="cg43">Tell us the person, the role and where you want them to be — we will propose the coach or mentor.</p>
-        <div class="cta-actions">
-          <a class="btn-gold" href="contact.html" data-i18n="cg44">Discuss Your Requirements</a>
-          <a class="link-underline" href="programs.html"><span data-i18n="cg45">See the full catalog</span> <span aria-hidden="true">&rarr;</span></a>
+    <section class="sec sec--dark" aria-labelledby="ch-who">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>02</b> <span data-i18n="ch_22">Our coaches and mentors</span></div>
+        <div class="opener-grid" style="margin-bottom: clamp(36px, 4vw, 56px);">
+          <h2 id="ch-who" class="h1" data-reveal data-i18n="ch_23">People who have sat in the chair.</h2>
+          <p class="lead" data-reveal="2" data-i18n="ch_24">The value of a coach or mentor comes from having made the same calls themselves. That is who we put in front of your people.</p>
+        </div>
+        <ul class="rows">
+          <li data-reveal><h3 data-i18n="ch_25">Around two decades in the industry</h3><p data-i18n="ch_26">Careers built in banks, regulators and investment firms rather than in the training room, so their judgement comes from experience.</p></li>
+          <li data-reveal><h3 data-i18n="ch_27">Leadership they have held themselves</h3><p data-i18n="ch_28">Coaches who have led teams, functions and institutions, and know what stepping up actually asks of a person.</p></li>
+          <li data-reveal><h3 data-i18n="ch_29">Real decisions, not role plays</h3><p data-i18n="ch_30">Sessions work on the participant's own live decisions and cases, so progress shows up in the job itself.</p></li>
+          <li data-reveal><h3 data-i18n="ch_31">English or Arabic, in person or online</h3><p data-i18n="ch_32">Wherever your people sit, in the language they think in.</p></li>
+        </ul>
+        <p class="content-flag" style="margin-top: 32px;" data-i18n="ch_flag">[Content needed: named coaches or mentor profiles EMFT would like to show]</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="ch-how">
+      <div class="wrap">
+        <div class="split split--top">
+          <div data-reveal>
+            <div class="ledger"><b>03</b> <span data-i18n="ch_33">How an engagement runs</span></div>
+            <h2 id="ch-how" class="h2" data-i18n="ch_34">Four steps, then the work belongs to the participant.</h2>
+            <div class="prose" style="margin-top: 24px;">
+              <p data-i18n="ch_35">Engagements usually run over three to six months, in person or online, in English or Arabic. The length and the rhythm of sessions are set with you.</p>
+              <p data-i18n="ch_36">Where an assessment has already been run, coaching starts from what it found, so the gap is known before the first session.</p>
+            </div>
+            <p style="margin-top: 20px;"><a class="link" href="assessments.html" data-i18n="ch_37">About our assessments</a></p>
+          </div>
+          <ol class="steps" data-reveal="2">
+            <li><h3 data-i18n="ch_38">Agree the goal</h3><p data-i18n="ch_39">A three-way conversation between the participant, their sponsor and us, so everyone is working towards the same outcome.</p></li>
+            <li><h3 data-i18n="ch_40">Find the right match</h3><p data-i18n="ch_41">We propose a coach or mentor, and the participant meets them before anything is committed. The fit has to be right.</p></li>
+            <li><h3 data-i18n="ch_42">Work the sessions</h3><p data-i18n="ch_43">Regular one-to-one sessions on real material, with practice in between. What is said in the room stays in the room.</p></li>
+            <li><h3 data-i18n="ch_44">Review</h3><p data-i18n="ch_45">A close-out against the original goal, with a development plan the participant and their manager can keep using.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="endcap" aria-labelledby="ch-end">
+      <div class="wrap endcap-grid">
+        <div>
+          <h2 id="ch-end" class="h1" data-reveal data-i18n="ch_46">Who are you hoping to develop?</h2>
+          <p class="lead" data-reveal="2" data-i18n="ch_47">Tell us about the person, the role and where you would like them to be. We will suggest a coach or mentor and how the engagement could work.</p>
+          <div class="btn-row"><a class="btn btn--gold" href="contact.html?interest=Coaching%20and%20Mentoring" data-i18n="ch_48">Talk to us about coaching</a></div>
+        </div>
+        <div class="contacts" data-reveal="3">
+          <a href="corporate-training.html" data-i18n="ch_49">Group programs for your organisation</a>
+          <a href="programs.html#g-leadership" data-i18n="ch_50">Leadership programs in the catalog</a>
         </div>
       </div>
     </section>
 
   </main>
 
-<!-- CHROME:FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+    <div class="wrap">
+      <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-name">Emerging Market Financial Training</div>
-          <p data-i18n="footBlurb">Practitioner-led training, assessment and coaching for financial institutions, government entities and corporates.</p>
+          <p data-i18n="fBlurb">EMFT designs and delivers learning for banks, central banks, regulators, sovereign wealth funds and the wider financial sector. Every program starts with a conversation about what your people need to do differently.</p>
         </div>
-        <nav class="footer-col" aria-label="Footer — solutions" data-i18n-aria="footNavSolutions">
-          <h2 class="footer-heading" data-i18n="navSolutions">Solutions</h2>
-          <a href="index.html#services" data-i18n="navServices">Services</a>
-          <a href="programs.html" data-i18n="navPrograms">Programs</a>
-          <a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a>
-          <a href="coaching.html" data-i18n="navCoaching">Coaching &amp; Mentoring</a>
-          <a href="assessments.html" data-i18n="navAssessments">Assessments</a>
-          <a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a>
+        <nav class="footer-col" aria-label="Footer — for organisations" data-i18n-aria="fOrgs">
+          <h2 class="footer-heading" data-i18n="fOrgs">For organisations</h2>
+          <a href="corporate-training.html" data-i18n="nCorporate">Corporate training</a>
+          <a href="coaching.html" data-i18n="nCoaching">Coaching and mentoring</a>
+          <a href="assessments.html" data-i18n="nAssess">Assessments</a>
+          <a href="speakers.html" data-i18n="nSpeakers">Keynote speakers</a>
+          <a href="digital-learning.html" data-i18n="nDigital">Digital learning</a>
+          <a href="case-studies.html" data-i18n="nCases">Case studies</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — company" data-i18n-aria="footNavCompany">
-          <h2 class="footer-heading" data-i18n="footCompany">Company</h2>
-          <a href="about.html" data-i18n="navAbout">About</a>
-          <a href="case-studies.html" data-i18n="navCases">Case Studies</a>
-          <a href="contact.html" data-i18n="navContact">Contact</a>
-          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a>
+        <nav class="footer-col" aria-label="Footer — for professionals" data-i18n-aria="fPros">
+          <h2 class="footer-heading" data-i18n="fPros">For professionals</h2>
+          <a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a>
+          <a href="qualifications.html" data-i18n="nQuals">Qualifications</a>
+          <a href="programs.html" data-i18n="nCatalog">Program catalog</a>
+          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" data-i18n="nPortal">Learning Portal</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — contact" data-i18n-aria="footNavContact">
-          <h2 class="footer-heading" data-i18n="navContact">Contact</h2>
-          <!-- dir="ltr": a Latin address or a phone number reverses visually
-               inside an RTL paragraph without it. -->
+        <nav class="footer-col" aria-label="Footer — EMFT" data-i18n-aria="fCompany">
+          <h2 class="footer-heading" data-i18n="fCompany">EMFT</h2>
+          <a href="about.html" data-i18n="nAbout">About EMFT</a>
+          <a href="contact.html" data-i18n="fContactUs">Contact us</a>
           <a href="mailto:info@emergingmarketft.com" dir="ltr">info@emergingmarketft.com</a>
           <a href="tel:+97142509783" dir="ltr">+971 4 250 9783</a>
           <a href="https://www.linkedin.com/company/emergingmarketft" target="_blank" rel="noopener">LinkedIn</a>
         </nav>
         <div class="footer-col">
-          <h2 class="footer-heading" data-i18n="footOffices">Offices</h2>
+          <h2 class="footer-heading" data-i18n="fOffices">Offices</h2>
           <span data-i18n="footLondon">London, United Kingdom</span>
           <span data-i18n="footDubai">Dubai, United Arab Emirates</span>
           <span data-i18n="footAbuDhabi">Abu Dhabi, United Arab Emirates</span>
@@ -242,13 +208,13 @@
       <div class="footer-legal">
         <span>EMFT &copy; <span id="year">2026</span>. <span data-i18n="footRights">All rights reserved.</span></span>
         <span class="footer-legal-links">
+          <a href="booking-terms.html" data-i18n="fRegTerms">Course booking terms</a>
           <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a>
           <a href="terms.html" data-i18n="footTerms">Terms of Use</a>
         </span>
       </div>
     </div>
   </footer>
-
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Privacy notice" data-i18n-aria="cookieRegion" hidden>
     <div class="cookie-inner">
       <!-- No data-i18n here: the string wraps a link, and the translator swaps
@@ -276,11 +242,9 @@
       <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
     </div>
   </div>
-<!-- /CHROME:FOOTER -->
-
   <script src="js/i18n.js" defer></script>
   <script src="js/i18n-coaching.js" defer></script>
-  <script src="js/home.js" defer></script>
+  <script src="js/ui.js" defer></script>
   <script src="js/site.js" defer></script>
   <script src="js/chat.js" defer></script>
 </body>

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Customer Experience & Journey Design",
+  "description": "Customer experience and journey mapping training — design the journeys your customers value, fix the moments that lose them, and measure what changed.",
+  "url": "https://www.emergingmarketft.com/program-customer-experience.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "All levels — mixed teams work best",
+  "teaches": [
+    "Map a real customer journey with its moments of truth and pain points",
+    "Use voice-of-customer data instead of internal assumptions",
+    "Redesign a broken moment and prototype the fix cheaply",
+    "Choose metrics — NPS, CES, CSAT — that match what you are fixing",
+    "Build the internal case for journey ownership across silos"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

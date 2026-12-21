@@ -113,6 +113,14 @@
     var wanted = new URLSearchParams(window.location.search).get('interest');
     var interest = document.getElementById('f-interest');
     if (wanted && interest) interest.value = wanted;
+    // Catalog and program pages also pass the program's name, so the message
+    // starts with it (only if the visitor has not typed anything yet).
+    var program = new URLSearchParams(window.location.search).get('program');
+    var message = document.getElementById('f-message') || form.querySelector('textarea[name="message"]');
+    if (program && message && !message.value) {
+      var ar = window.EMFT_I18N && window.EMFT_I18N.lang === 'ar';
+      message.value = (ar ? 'أودّ معرفة المزيد عن: ' : "I'd like to know more about: ") + program.slice(0, 200);
+    }
   } catch (e) { /* very old browser — the visitor just picks it manually */ }
 
   var success = document.getElementById('form-success');

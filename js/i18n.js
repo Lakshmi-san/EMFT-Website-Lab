@@ -28,7 +28,20 @@
       cookieOk: 'Got it', cookieMore: 'Read more',
       chatLaunch: 'Chat with us', chatTitle: 'Start a live chat?',
       chatBody: 'Chat is provided by Crisp. Starting it loads Crisp\u2019s software and stores a small cookie so the conversation can continue if you move between pages. Nothing loads until you choose to.',
-      chatStart: 'Start chat', chatLater: 'Not now'
+      chatStart: 'Start chat', chatLater: 'Not now',
+      // Redesign (site.css pages) — header and footer.
+      nOrgs: 'For organisations', nCorporate: 'Corporate training', nCorporateD: 'Programs designed around your institution',
+      nCoaching: 'Coaching and mentoring', nCoachingD: 'One-to-one development for leaders and specialists',
+      nAssess: 'Assessments', nAssessD: 'Find out where capability stands before you train',
+      nSpeakers: 'Keynote speakers', nSpeakersD: 'Practitioners for conferences and leadership events',
+      nCases: 'Case studies', nCasesD: 'How we have worked with clients',
+      nCatalog: 'Program catalog', nQuals: 'Qualifications', nVirtual: 'Virtual training',
+      nDigital: 'Digital learning', nDigitalD: 'E-learning, learning platforms and live online delivery',
+      nPortal: 'Learning Portal', nPortalD: 'Sign in to your courses',
+      nAbout: 'About EMFT', nContact: 'Talk to us', nMenu: 'Menu',
+      fBlurb: 'EMFT designs and delivers learning for banks, central banks, regulators, sovereign wealth funds and the wider financial sector. Every program starts with a conversation about what your people need to do differently.',
+      fOrgs: 'For organisations', fPros: 'For professionals', fCompany: 'EMFT', fOffices: 'Offices',
+      fRegTerms: 'Course booking terms', fContactUs: 'Contact us'
     },
     ar: {
       dir: 'rtl', lang: 'ar', langLabel: 'English',
@@ -46,7 +59,19 @@
       cookieOk: 'حسناً', cookieMore: 'اقرأ المزيد',
       chatLaunch: 'تحدث معنا', chatTitle: 'هل تريد بدء محادثة مباشرة؟',
       chatBody: 'تُقدَّم المحادثة عبر خدمة Crisp. وبدؤها يحمّل برنامج Crisp ويخزّن ملف تعريف ارتباط صغيراً لتستمر المحادثة عند تنقّلك بين الصفحات. ولا يُحمَّل أي شيء حتى تختار ذلك.',
-      chatStart: 'ابدأ المحادثة', chatLater: 'ليس الآن'
+      chatStart: 'ابدأ المحادثة', chatLater: 'ليس الآن',
+      nOrgs: 'للمؤسسات', nCorporate: 'التدريب المؤسسي', nCorporateD: 'برامج مصمَّمة حول مؤسستك',
+      nCoaching: 'الإرشاد والتوجيه', nCoachingD: 'تطوير فردي للقادة والمتخصصين',
+      nAssess: 'التقييمات', nAssessD: 'اعرف مستوى القدرات قبل أن تبدأ التدريب',
+      nSpeakers: 'المتحدثون الرئيسيون', nSpeakersD: 'ممارسون للمؤتمرات وفعاليات القيادة',
+      nCases: 'دراسات الحالة', nCasesD: 'كيف عملنا مع عملائنا',
+      nCatalog: 'دليل البرامج', nQuals: 'الشهادات المهنية', nVirtual: 'التدريب الافتراضي',
+      nDigital: 'التعلّم الرقمي', nDigitalD: 'التعلّم الإلكتروني ومنصات التعلّم والتدريب المباشر عبر الإنترنت',
+      nPortal: 'منصة التعلّم', nPortalD: 'سجّل الدخول إلى دوراتك',
+      nAbout: 'عن EMFT', nContact: 'تحدّث إلينا', nMenu: 'القائمة',
+      fBlurb: 'تصمّم EMFT برامج التعلّم وتقدّمها للمصارف والبنوك المركزية والجهات الرقابية وصناديق الثروة السيادية والقطاع المالي عموماً. ويبدأ كل برنامج بحوار حول ما يحتاج موظفوك إلى فعله بشكل مختلف.',
+      fOrgs: 'للمؤسسات', fPros: 'للمهنيين', fCompany: 'EMFT', fOffices: 'المكاتب',
+      fRegTerms: 'شروط حجز الدورات', fContactUs: 'تواصل معنا'
     }
   };
 
@@ -98,6 +123,19 @@
   window.EMFT_I18N = {
     get lang() { return lang; },
     register: function (dict) { dicts.push(dict); apply(); },
+    // Pages give only their Arabic; the English of each key is read from the
+    // page's own markup first, so it is written once, in the HTML.
+    registerArabic: function (AR) {
+      var EN = {};
+      document.querySelectorAll('[data-i18n], [data-i18n-aria]').forEach(function (el) {
+        var k = el.getAttribute('data-i18n');
+        if (k && AR[k] && !(k in EN)) EN[k] = el.textContent;
+        var a = el.getAttribute('data-i18n-aria');
+        if (a && AR[a] && !(a in EN)) EN[a] = el.getAttribute('aria-label') || '';
+      });
+      dicts.push({ en: EN, ar: AR });
+      apply();
+    },
     apply: apply,
     // For page scripts that build elements from data rather than from markup,
     // so a label they insert is translated the same way a [data-i18n] one is.

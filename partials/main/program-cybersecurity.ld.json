@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Cybersecurity — Defensive & Offensive Tracks",
+  "description": "Cybersecurity training for financial institutions: blue-team defense to Security+, ISO 27001 and CCD, and penetration testing to eCPPT. Lab-based.",
+  "url": "https://www.emergingmarketft.com/program-cybersecurity.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "Foundation to certification",
+  "teaches": [
+    "Defend: monitor, detect and respond to incidents in a live lab environment",
+    "Attack: run structured penetration tests and report findings professionally",
+    "Pass the certification each track targets — our cohorts train to the exam",
+    "Apply banking-specific threat scenarios, not generic IT examples",
+    "Screen and select candidates objectively when building a cohort"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

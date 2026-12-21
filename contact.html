@@ -5,81 +5,94 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://client.crisp.chat; font-src 'self' https://fonts.gstatic.com https://client.crisp.chat; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://client.crisp.chat wss://client.relay.crisp.chat https://storage.crisp.chat https://image.crisp.chat; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Contact — EMFT</title>
-  <meta name="description" content="Tell EMFT what you are trying to achieve — a team, a graduate journey, an assessment or a transformation. Offices in London, Dubai, Abu Dhabi and Riyadh.">
+  <title>Talk to us — EMFT</title>
+  <meta name="description" content="Tell EMFT what you are trying to achieve. Your enquiry goes straight to our team, and we reply within one working day.">
   <link rel="canonical" href="https://www.emergingmarketft.com/contact.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emerging Market Financial Training">
   <meta property="og:url" content="https://www.emergingmarketft.com/contact.html">
-  <meta property="og:title" content="Contact — EMFT">
-  <meta property="og:description" content="Tell EMFT what you are trying to achieve — a team, a graduate journey, an assessment or an organization-wide transformation.">
-  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/hero-towers.jpg">
+  <meta property="og:title" content="Talk to us — EMFT">
+  <meta property="og:description" content="Tell EMFT what you are trying to achieve. Your enquiry goes straight to our team, and we reply within one working day.">
+  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/stock/gulf-skyline.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
 
-  <!-- CHROME:HEADER -->
   <header class="site-header">
     <div class="header-inner">
       <a class="logo" href="index.html" aria-label="EMFT — Emerging Market Financial Training, home" data-i18n-aria="logoHome">
         <img src="assets/img/emft-logo.png" alt="Emerging Market Financial Training" width="230" height="68">
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
-        <span class="visually-hidden">Menu</span>
+        <span class="visually-hidden" data-i18n="nMenu">Menu</span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav id="primary-nav" class="primary-nav" aria-label="Primary" data-i18n-aria="navPrimary">
         <ul>
-          <li class="nav-group">
-            <span class="nav-group-label" aria-hidden="true" data-i18n="navSolutions">Solutions</span>
-            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="solutions-menu">
-              <span data-i18n="navSolutions">Solutions</span>
-            </button>
-            <ul id="solutions-menu" class="nav-group-menu">
-              <li><a href="coaching.html" data-i18n="navCoaching">Coaching &amp; Technical Mentoring</a></li>
-              <li><a href="assessments.html" data-i18n="navAssessments">Assessments</a></li>
-              <li><a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a></li>
-              <li><a href="elearning.html" data-i18n="navDigital">Digital Learning</a></li>
-              <li><a href="index.html#services" data-i18n="navServices">All Services</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-orgs"><span data-i18n="nOrgs">For organisations</span></button>
+            <ul id="menu-orgs" class="submenu">
+              <li><a href="corporate-training.html"><span data-i18n="nCorporate">Corporate training</span><small data-i18n="nCorporateD">Programs designed around your institution</small></a></li>
+              <li><a href="coaching.html"><span data-i18n="nCoaching">Coaching and mentoring</span><small data-i18n="nCoachingD">One-to-one development for leaders and specialists</small></a></li>
+              <li><a href="assessments.html"><span data-i18n="nAssess">Assessments</span><small data-i18n="nAssessD">Find out where capability stands before you train</small></a></li>
+              <li><a href="speakers.html"><span data-i18n="nSpeakers">Keynote speakers</span><small data-i18n="nSpeakersD">Practitioners for conferences and leadership events</small></a></li>
+              <li><a href="case-studies.html"><span data-i18n="nCases">Case studies</span><small data-i18n="nCasesD">How we have worked with clients</small></a></li>
             </ul>
           </li>
-          <li><a href="programs.html" data-i18n="navPrograms">Programs</a></li>
-          <li><a href="case-studies.html" data-i18n="navCases">Case Studies</a></li>
-          <li><a href="about.html" data-i18n="navAbout">About</a></li>
-          <li><a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a></li>
-          <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a></li>
-          <li><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
-          <li><a class="nav-contact" href="contact.html" aria-current="page" data-i18n="navContact">Contact</a></li>
+          <li><a href="programs.html" data-i18n="nCatalog">Program catalog</a></li>
+          <li><a href="qualifications.html" data-i18n="nQuals">Qualifications</a></li>
+          <li><a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-digital"><span data-i18n="nDigital">Digital learning</span></button>
+            <ul id="menu-digital" class="submenu">
+              <li><a href="digital-learning.html"><span data-i18n="nDigital">Digital learning</span><small data-i18n="nDigitalD">E-learning, learning platforms and live online delivery</small></a></li>
+              <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener"><span data-i18n="nPortal">Learning Portal</span><small data-i18n="nPortalD">Sign in to your courses</small></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html" data-i18n="nAbout">About EMFT</a></li>
+          <li class="li-lang"><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
+          <li><a class="nav-contact" href="contact.html" aria-current="page" data-i18n="nContact">Talk to us</a></li>
         </ul>
       </nav>
     </div>
   </header>
-<!-- /CHROME:HEADER -->
 
   <main id="main" tabindex="-1">
 
-    <section class="section-pad page-hero" aria-labelledby="page-title">
-      <div class="container">
-        <span class="eyebrow" data-i18n="co1">Contact</span>
-        <h1 id="page-title" data-i18n="co2">Let&rsquo;s discuss your capability requirements.</h1>
-        <p class="lede" data-i18n="co3">Whether you are developing a specific team, launching a graduate journey, assessing existing capability or designing an organization-wide transformation, tell us what you are trying to achieve.</p>
+    <section class="opener" aria-labelledby="page-title">
+      <div class="wrap">
+        <span class="label" data-reveal data-i18n="ct_1">Talk to us</span>
+        <div class="opener-grid">
+          <h1 id="page-title" class="h1" data-reveal data-i18n="ct_2">Tell us what you are trying to achieve.</h1>
+          <p class="lead" data-reveal="2" data-i18n="ct_3">Whether you are developing a team, launching a graduate intake, assessing capability or planning a wider change, the first step is a conversation. You do not need a finished brief.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad" aria-labelledby="form-title">
-      <div class="container contact-layout">
+    <section class="sec--tight sec--stone" aria-labelledby="ct-next">
+      <div class="wrap">
+        <h2 id="ct-next" class="label" style="display: block; margin-bottom: 28px;" data-reveal data-i18n="ct_4">What happens after you write</h2>
+        <ol class="steps" style="margin-top: 0;">
+          <li data-reveal><h3 data-i18n="ct_5">Your enquiry reaches our team</h3><p data-i18n="ct_6">It goes straight to the EMFT team at info@emergingmarketft.com, not to a call centre.</p></li>
+          <li data-reveal><h3 data-i18n="ct_7">We reply within one working day</h3><p data-i18n="ct_8">A member of the team comes back to you, usually with a few questions about the people involved, what prompted the request and what should be different afterwards.</p></li>
+          <li data-reveal><h3 data-i18n="ct_9">Then a proposal, not before</h3><p data-i18n="ct_10">Only once we understand the scope and the audience do we put anything in writing, so the proposal you receive is built for your organisation.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="form-title">
+      <div class="wrap contact-layout">
         <div>
-          <h2 id="form-title" class="display-lg" style="margin-bottom: 28px;" data-i18n="co4">Send us an enquiry</h2>
+          <h2 id="form-title" class="h2" style="margin-bottom: 32px;" data-i18n="co4">Send us an enquiry</h2>
 
           <form id="enquiry-form" class="enquiry-form" novalidate>
             <div class="field">
@@ -198,7 +211,7 @@
           </div>
         </div>
 
-        <aside class="contact-aside" aria-label="Contact details">
+        <aside class="contact-aside" aria-label="Contact details" data-i18n-aria="ct_aside">
           <div class="aside-block">
             <h2 data-i18n="co51">General enquiries</h2>
             <a href="mailto:info@emergingmarketft.com" dir="ltr">info@emergingmarketft.com</a>
@@ -207,84 +220,65 @@
             <h2 data-i18n="co52">Telephone</h2>
             <a href="tel:+97142509783" dir="ltr">+971 4 250 9783</a>
           </div>
+          <div class="aside-block">
+            <h2 data-i18n="ct_11">Booking a course for yourself?</h2>
+            <p data-i18n="ct_12">You do not need to send an enquiry. Scheduled virtual courses and e-learning can be booked and paid for online from each course page.</p>
+            <p><a class="link" href="virtual-training.html" data-i18n="ct_13">Virtual training</a></p>
+            <p><a class="link" href="qualifications.html" data-i18n="ct_14">Professional qualifications</a></p>
+          </div>
         </aside>
       </div>
     </section>
 
-    <section class="section-pad band" aria-labelledby="offices-title">
-      <div class="container">
-        <span class="eyebrow" data-i18n="co57">Where we are</span>
-        <h2 id="offices-title" class="display-lg" style="margin-bottom: 40px;" data-i18n="co58">Four offices, a fifth opening soon &mdash; one delivery standard.</h2>
-        <div class="office-grid">
-          <div class="office">
-            <svg class="la-icon place-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" pathLength="1"/><circle cx="12" cy="10" r="3" pathLength="1"/></svg>
-            <h3 data-i18n="co59">London</h3>
-            <span class="country" data-i18n="co60">United Kingdom</span>
-            <p data-i18n="co61">110 Carlton Avenue East</p>
-          </div>
-          <div class="office">
-            <svg class="la-icon place-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" pathLength="1"/><circle cx="12" cy="10" r="3" pathLength="1"/></svg>
-            <h3 data-i18n="co62">Dubai</h3>
-            <span class="country" data-i18n="co63">United Arab Emirates</span>
-            <p data-i18n="co64">Dubai Silicon Oasis</p>
-          </div>
-          <div class="office">
-            <svg class="la-icon place-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" pathLength="1"/><circle cx="12" cy="10" r="3" pathLength="1"/></svg>
-            <h3 data-i18n="co65">Abu Dhabi</h3>
-            <span class="country" data-i18n="co66">United Arab Emirates</span>
-            <p data-i18n="co67">Enquiries via the Dubai office</p>
-          </div>
-          <div class="office">
-            <svg class="la-icon place-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" pathLength="1"/><circle cx="12" cy="10" r="3" pathLength="1"/></svg>
-            <h3 data-i18n="co68">Riyadh</h3>
-            <span class="country" data-i18n="co69">Saudi Arabia</span>
-            <p data-i18n="co70">King Abdullah Financial District</p>
-          </div>
-          <div class="office">
-            <svg class="la-icon place-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" pathLength="1"/><circle cx="12" cy="10" r="3" pathLength="1"/></svg>
-            <h3 data-i18n="co79">Singapore</h3>
-            <p class="soon-tag" data-i18n="co80">Opening soon</p>
-          </div>
-        </div>
+    <section class="sec sec--dark" aria-labelledby="offices-title">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>—</b> <span data-i18n="co57">Where we are</span></div>
+        <h2 id="offices-title" class="h1" style="max-width: 18ch; margin-bottom: clamp(40px, 5vw, 64px);" data-reveal data-i18n="ct_15">Four offices, with a fifth opening soon.</h2>
+        <dl class="facts" style="--n: 5;" data-reveal>
+          <div><dt><span data-i18n="co59">London</span> · <span data-i18n="co60">United Kingdom</span></dt><dd data-i18n="co61">110 Carlton Avenue East</dd></div>
+          <div><dt><span data-i18n="co62">Dubai</span> · <span data-i18n="co63">United Arab Emirates</span></dt><dd data-i18n="co64">Dubai Silicon Oasis</dd></div>
+          <div><dt><span data-i18n="co65">Abu Dhabi</span> · <span data-i18n="co66">United Arab Emirates</span></dt><dd data-i18n="co67">Enquiries via the Dubai office</dd></div>
+          <div><dt><span data-i18n="co68">Riyadh</span> · <span data-i18n="co69">Saudi Arabia</span></dt><dd data-i18n="co70">King Abdullah Financial District</dd></div>
+          <div><dt data-i18n="co79">Singapore</dt><dd data-i18n="co80">Opening soon</dd></div>
+        </dl>
       </div>
     </section>
 
   </main>
 
-  <!-- CHROME:FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+    <div class="wrap">
+      <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-name">Emerging Market Financial Training</div>
-          <p data-i18n="footBlurb">Practitioner-led training, assessment and coaching for financial institutions, government entities and corporates.</p>
+          <p data-i18n="fBlurb">EMFT designs and delivers learning for banks, central banks, regulators, sovereign wealth funds and the wider financial sector. Every program starts with a conversation about what your people need to do differently.</p>
         </div>
-        <nav class="footer-col" aria-label="Footer — solutions" data-i18n-aria="footNavSolutions">
-          <h2 class="footer-heading" data-i18n="navSolutions">Solutions</h2>
-          <a href="index.html#services" data-i18n="navServices">Services</a>
-          <a href="programs.html" data-i18n="navPrograms">Programs</a>
-          <a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a>
-          <a href="coaching.html" data-i18n="navCoaching">Coaching &amp; Mentoring</a>
-          <a href="assessments.html" data-i18n="navAssessments">Assessments</a>
-          <a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a>
+        <nav class="footer-col" aria-label="Footer — for organisations" data-i18n-aria="fOrgs">
+          <h2 class="footer-heading" data-i18n="fOrgs">For organisations</h2>
+          <a href="corporate-training.html" data-i18n="nCorporate">Corporate training</a>
+          <a href="coaching.html" data-i18n="nCoaching">Coaching and mentoring</a>
+          <a href="assessments.html" data-i18n="nAssess">Assessments</a>
+          <a href="speakers.html" data-i18n="nSpeakers">Keynote speakers</a>
+          <a href="digital-learning.html" data-i18n="nDigital">Digital learning</a>
+          <a href="case-studies.html" data-i18n="nCases">Case studies</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — company" data-i18n-aria="footNavCompany">
-          <h2 class="footer-heading" data-i18n="footCompany">Company</h2>
-          <a href="about.html" data-i18n="navAbout">About</a>
-          <a href="case-studies.html" data-i18n="navCases">Case Studies</a>
-          <a href="contact.html" data-i18n="navContact">Contact</a>
-          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a>
+        <nav class="footer-col" aria-label="Footer — for professionals" data-i18n-aria="fPros">
+          <h2 class="footer-heading" data-i18n="fPros">For professionals</h2>
+          <a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a>
+          <a href="qualifications.html" data-i18n="nQuals">Qualifications</a>
+          <a href="programs.html" data-i18n="nCatalog">Program catalog</a>
+          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" data-i18n="nPortal">Learning Portal</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — contact" data-i18n-aria="footNavContact">
-          <h2 class="footer-heading" data-i18n="navContact">Contact</h2>
-          <!-- dir="ltr": a Latin address or a phone number reverses visually
-               inside an RTL paragraph without it. -->
+        <nav class="footer-col" aria-label="Footer — EMFT" data-i18n-aria="fCompany">
+          <h2 class="footer-heading" data-i18n="fCompany">EMFT</h2>
+          <a href="about.html" data-i18n="nAbout">About EMFT</a>
+          <a href="contact.html" data-i18n="fContactUs">Contact us</a>
           <a href="mailto:info@emergingmarketft.com" dir="ltr">info@emergingmarketft.com</a>
           <a href="tel:+97142509783" dir="ltr">+971 4 250 9783</a>
           <a href="https://www.linkedin.com/company/emergingmarketft" target="_blank" rel="noopener">LinkedIn</a>
         </nav>
         <div class="footer-col">
-          <h2 class="footer-heading" data-i18n="footOffices">Offices</h2>
+          <h2 class="footer-heading" data-i18n="fOffices">Offices</h2>
           <span data-i18n="footLondon">London, United Kingdom</span>
           <span data-i18n="footDubai">Dubai, United Arab Emirates</span>
           <span data-i18n="footAbuDhabi">Abu Dhabi, United Arab Emirates</span>
@@ -295,13 +289,13 @@
       <div class="footer-legal">
         <span>EMFT &copy; <span id="year">2026</span>. <span data-i18n="footRights">All rights reserved.</span></span>
         <span class="footer-legal-links">
+          <a href="booking-terms.html" data-i18n="fRegTerms">Course booking terms</a>
           <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a>
           <a href="terms.html" data-i18n="footTerms">Terms of Use</a>
         </span>
       </div>
     </div>
   </footer>
-
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Privacy notice" data-i18n-aria="cookieRegion" hidden>
     <div class="cookie-inner">
       <!-- No data-i18n here: the string wraps a link, and the translator swaps
@@ -329,11 +323,9 @@
       <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
     </div>
   </div>
-<!-- /CHROME:FOOTER -->
-
   <script src="js/i18n.js" defer></script>
   <script src="js/i18n-contact.js" defer></script>
-  <script src="js/home.js" defer></script>
+  <script src="js/ui.js" defer></script>
   <script src="js/site.js" defer></script>
   <script src="js/chat.js" defer></script>
 </body>

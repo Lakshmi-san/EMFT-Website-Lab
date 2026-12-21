@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# NOTE (redesign, Dec 2026): this script targets the OLD page markup. Do not run it on the
+# redesigned site; pages are now assembled with partials/build-page.sh (see REDESIGN.md).
 """Generate the flagship program detail pages, in both languages.
 
 Each entry in PROGRAMS produces program-<slug>.html plus its translation

@@ -34,6 +34,8 @@ jobs:
             --exclude '.claude' \
             --exclude 'scripts' \
             --exclude 'README.md' \
+            --exclude 'REDESIGN.md' \
+            --exclude 'partials' \
             --exclude '.htaccess' \
             --exclude '*.php' \
             --exclude 'css/styles.css' \
@@ -49,7 +51,7 @@ jobs:
         run: |
           v="${GITHUB_SHA::8}"
           find _site -name '*.html' -exec sed -i -E "s#((css|js)/[A-Za-z0-9._-]+\.(css|js))\"#\1?v=${v}\"#g" {} +
-          grep -c "home.css?v=${v}" _site/index.html
+          grep -c "site.css?v=${v}" _site/index.html
 
       # This is a preview host, not the production domain. Keep it out of
       # search results so it cannot outrank emergingmarketft.com later.

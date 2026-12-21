@@ -5,7 +5,7 @@
    change wording, edit the HTML for English and the line below for Arabic. */
 (function () {
   'use strict';
-  if (!window.EMFT_I18N) return;
+  if (!window.EMFT_I18N || !window.EMFT_I18N.registerArabic) return;
 
   var AR = {
     cfE1: 'دورة افتراضية',
@@ -157,16 +157,13 @@
     cfA6: 'راسلنا على info@emergingmarketft.com أو استخدم نموذج الاستفسار. ويقدّم فريق EMFT الدعم التقني والأكاديمي طوال الدورة.',
 
     cfCtaT: 'هل أنت مستعد لدخول مستقبل التمويل؟',
-    cfCtaP: 'المقاعد محدودة وتُخصَّص حسب أسبقية التسجيل.'
+    cfCtaP: 'المقاعد محدودة وتُخصَّص حسب أسبقية التسجيل.',
+    cfRegPay: 'سجّل وادفع',
+    cfFlagLate: '[محتوى مطلوب: بدأت مجموعة ديسمبر 2026 في 9 ديسمبر. يرجى تأكيد ما إذا كان التسجيل المتأخر لا يزال متاحاً، ومواعيد الدفعة القادمة.]',
+    cfTeam: 'تحجز لفريق؟ اسأل عن أسعار المجموعات والفواتير',
+    cfPayNote: 'يفتح زر «سجّل وادفع» موقع الحجز لدى EMFT في نافذة جديدة، وتُحصَّل الرسوم عبر صفحة دفع آمنة يستضيفها Paymennt.',
+    cfTerms: 'شروط حجز الدورات'
   };
 
-  var EN = {};
-  document.querySelectorAll('[data-i18n], [data-i18n-aria]').forEach(function (el) {
-    var key = el.getAttribute('data-i18n');
-    if (key && AR[key] && !(key in EN)) EN[key] = el.textContent;
-    var aria = el.getAttribute('data-i18n-aria');
-    if (aria && AR[aria] && !(aria in EN)) EN[aria] = el.getAttribute('aria-label') || '';
-  });
-
-  window.EMFT_I18N.register({ en: EN, ar: AR });
+  window.EMFT_I18N.registerArabic(AR);
 })();

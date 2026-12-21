@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# NOTE (redesign, Dec 2026): this script targets the OLD page markup. Do not run it on the
+# redesigned site; pages are now assembled with partials/build-page.sh (see REDESIGN.md).
 """Write the shared header, footer and consent banner into every page.
 
 The site has no build step and no templating, so the chrome is kept identical

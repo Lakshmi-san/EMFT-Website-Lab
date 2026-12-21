@@ -5,329 +5,232 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://client.crisp.chat; font-src 'self' https://fonts.gstatic.com https://client.crisp.chat; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://client.crisp.chat wss://client.relay.crisp.chat https://storage.crisp.chat https://image.crisp.chat; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Case Studies — EMFT</title>
-  <meta name="description" content="Real EMFT engagements across the Gulf: graduate journeys, country-wide frontline transformation, supervisory capability and executive investment programs.">
+  <title>Case studies — EMFT</title>
+  <meta name="description" content="Real EMFT engagements with Gulf banks, central banks, regulators and sovereign investors, showing how each program was shaped around the client.">
   <link rel="canonical" href="https://www.emergingmarketft.com/case-studies.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emerging Market Financial Training">
   <meta property="og:url" content="https://www.emergingmarketft.com/case-studies.html">
-  <meta property="og:title" content="Case Studies — EMFT">
-  <meta property="og:description" content="Real EMFT engagements across the Gulf: graduate journeys, country-wide frontline transformation, supervisory capability and executive investment programs.">
-  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/hero-towers.jpg">
+  <meta property="og:title" content="Case studies — EMFT">
+  <meta property="og:description" content="Real EMFT engagements with Gulf banks, central banks, regulators and sovereign investors, showing how each program was shaped around the client.">
+  <meta property="og:image" content="https://www.emergingmarketft.com/assets/img/stock/gulf-skyline.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
 
-<!-- CHROME:HEADER -->
   <header class="site-header">
     <div class="header-inner">
       <a class="logo" href="index.html" aria-label="EMFT — Emerging Market Financial Training, home" data-i18n-aria="logoHome">
         <img src="assets/img/emft-logo.png" alt="Emerging Market Financial Training" width="230" height="68">
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
-        <span class="visually-hidden">Menu</span>
+        <span class="visually-hidden" data-i18n="nMenu">Menu</span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav id="primary-nav" class="primary-nav" aria-label="Primary" data-i18n-aria="navPrimary">
         <ul>
-          <li class="nav-group">
-            <span class="nav-group-label" aria-hidden="true" data-i18n="navSolutions">Solutions</span>
-            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="solutions-menu">
-              <span data-i18n="navSolutions">Solutions</span>
-            </button>
-            <ul id="solutions-menu" class="nav-group-menu">
-              <li><a href="coaching.html" data-i18n="navCoaching">Coaching &amp; Technical Mentoring</a></li>
-              <li><a href="assessments.html" data-i18n="navAssessments">Assessments</a></li>
-              <li><a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a></li>
-              <li><a href="elearning.html" data-i18n="navDigital">Digital Learning</a></li>
-              <li><a href="index.html#services" data-i18n="navServices">All Services</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-orgs"><span data-i18n="nOrgs">For organisations</span></button>
+            <ul id="menu-orgs" class="submenu">
+              <li><a href="corporate-training.html"><span data-i18n="nCorporate">Corporate training</span><small data-i18n="nCorporateD">Programs designed around your institution</small></a></li>
+              <li><a href="coaching.html"><span data-i18n="nCoaching">Coaching and mentoring</span><small data-i18n="nCoachingD">One-to-one development for leaders and specialists</small></a></li>
+              <li><a href="assessments.html"><span data-i18n="nAssess">Assessments</span><small data-i18n="nAssessD">Find out where capability stands before you train</small></a></li>
+              <li><a href="speakers.html"><span data-i18n="nSpeakers">Keynote speakers</span><small data-i18n="nSpeakersD">Practitioners for conferences and leadership events</small></a></li>
+              <li><a href="case-studies.html" aria-current="page"><span data-i18n="nCases">Case studies</span><small data-i18n="nCasesD">How we have worked with clients</small></a></li>
             </ul>
           </li>
-          <li><a href="programs.html" data-i18n="navPrograms">Programs</a></li>
-          <li><a href="case-studies.html" aria-current="page" data-i18n="navCases">Case Studies</a></li>
-          <li><a href="about.html" data-i18n="navAbout">About</a></li>
-          <li><a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a></li>
-          <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a></li>
-          <li><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
-          <li><a class="nav-contact" href="contact.html" data-i18n="navContact">Contact</a></li>
+          <li><a href="programs.html" data-i18n="nCatalog">Program catalog</a></li>
+          <li><a href="qualifications.html" data-i18n="nQuals">Qualifications</a></li>
+          <li><a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a></li>
+          <li class="has-menu">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-digital"><span data-i18n="nDigital">Digital learning</span></button>
+            <ul id="menu-digital" class="submenu">
+              <li><a href="digital-learning.html"><span data-i18n="nDigital">Digital learning</span><small data-i18n="nDigitalD">E-learning, learning platforms and live online delivery</small></a></li>
+              <li><a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener"><span data-i18n="nPortal">Learning Portal</span><small data-i18n="nPortalD">Sign in to your courses</small></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html" data-i18n="nAbout">About EMFT</a></li>
+          <li class="li-lang"><button type="button" class="lang-toggle" id="lang-toggle">العربية</button></li>
+          <li><a class="nav-contact" href="contact.html" data-i18n="nContact">Talk to us</a></li>
         </ul>
       </nav>
     </div>
   </header>
-<!-- /CHROME:HEADER -->
 
   <main id="main" tabindex="-1">
 
-    <section class="section-pad page-title-band" aria-labelledby="page-title">
-      <div class="container">
-        <span class="eyebrow" data-i18n="cs1">Proven in the field</span>
-        <h1 id="page-title" data-i18n="cs2">Case Studies</h1>
-        <p data-i18n="cs3">Real engagements with banks, central banks, regulators, sovereign investors and major corporates across the Gulf. Client names withheld for confidentiality.</p>
-      </div>
-    </section>
-
-    <!-- Case 1 — Graduate program -->
-    <section class="section-pad case-section" aria-labelledby="case-1-title">
-      <div class="container">
-        <div class="case-tags">
-          <span class="tag-navy" data-i18n="cs4">Banking &middot; KSA</span>
-          <span class="tag-sand" data-i18n="cs5">Talent Development</span>
-        </div>
-        <div class="case-grid">
-          <div class="case-body">
-            <h2 id="case-1-title" data-i18n="cs6">A leading Saudi bank builds cybersecurity and Data &amp; AI specialists from scratch over a one-year graduate journey</h2>
-            <p class="case-meta"><span><strong data-i18n="cs70">Sector:</strong> <span data-i18n="cs73">Banking</span></span> <span><strong data-i18n="cs71">Program:</strong> <span data-i18n="cs74">1-year Graduate Cohorts (2025&ndash;26)</span></span></p>
-            <div class="case-lists">
-              <div>
-                <div class="case-list-label" data-i18n="cs7">Challenges</div>
-                <ul>
-                  <li data-i18n="cs8">Build job-ready cybersecurity and Data/AI talent from fresh graduates</li>
-                  <li data-i18n="cs9">Screen large applicant pools objectively for two technical tracks</li>
-                  <li data-i18n="cs10">Combine technical depth with the behavioral skills banks require</li>
-                </ul>
-              </div>
-              <div>
-                <div class="case-list-label" data-i18n="cs11">Solution</div>
-                <ul>
-                  <li data-i18n="cs12">1-year Graduate Program across two cohorts: Cybersecurity and Data &amp; AI</li>
-                  <li data-i18n="cs13">Technical screening assessments to select each cohort</li>
-                  <li data-i18n="cs14">Specialized learning paths with labs, certifications, and technical and behavioral training</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="case-aside">
-            <img src="assets/img/case-cohorts-tech.jpg" alt="A graduate cohort working together during a training session" loading="lazy">
-            <div class="case-results">
-              <span class="case-results-label" data-i18n="cs15">Results</span>
-              <div><div class="case-result-value" data-i18n="cs201">1 Year</div><div class="case-result-desc" data-i18n="cs16">End-to-end journey, from screening through to certification</div></div>
-              <div><div class="case-result-value" data-i18n="cs202">2 Cohorts</div><div class="case-result-desc" data-i18n="cs17">Cybersecurity and Data/AI specialist tracks delivered</div></div>
-              <div><div class="case-result-value" data-i18n="cs203">200+ Screened</div><div class="case-result-desc" data-i18n="cs18">Candidates assessed to select the two cohorts</div></div>
-            </div>
-          </div>
+    <section class="opener" aria-labelledby="cs-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html" data-i18n="cs_c1">Home</a> / <a href="corporate-training.html" data-i18n="cs_c2">For organisations</a></p>
+        <span class="label" data-i18n="cs_1">Case studies</span>
+        <div class="opener-grid">
+          <h1 id="cs-title" class="display" data-i18n="cs_2">What personalised training looks like in practice.</h1>
+          <p class="lead" data-i18n="cs_3">These are real engagements with banks, central banks, regulators and sovereign investors in the Gulf. Each began with a different problem, so each ended up as a different program. Our clients' names are withheld for confidentiality.</p>
         </div>
       </div>
     </section>
 
-    <!-- Case 2 — Central bank -->
-    <section class="section-pad case-section case-section--alt" aria-labelledby="case-2-title">
-      <div class="container">
-        <div class="case-tags">
-          <span class="tag-navy" data-i18n="cs19">Central Banking &middot; GCC</span>
-          <span class="tag-sand" data-i18n="cs20">Supervisory Capability</span>
+    <section class="sec" id="case-graduates" aria-labelledby="cs-a">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>01</b> <span data-i18n="cs_4">Banking · Saudi Arabia · 2025–26</span></div>
+        <div class="split split--top">
+          <div data-reveal>
+            <h2 id="cs-a" class="h2" data-i18n="cs_5">A leading Saudi bank grows its own cybersecurity and data specialists from new graduates.</h2>
+            <div class="prose" style="margin-top: 24px;">
+              <p data-i18n="cs_6">The bank needed people who could do specialist technical work, and it wanted to develop them from fresh graduates rather than hire them in. That meant choosing the right candidates from a large applicant pool, then giving them both technical depth and the behavioural skills a bank expects.</p>
+              <p data-i18n="cs_7">We designed a one-year graduate journey with two tracks, Cybersecurity and Data and AI. Technical screening assessments selected each cohort. Each track then followed its own learning path with labs, professional certifications, and technical and behavioural training.</p>
+            </div>
+          </div>
+          <figure class="split-media split-media--land" data-reveal="2">
+            <img src="assets/img/case-cohorts-tech.jpg" alt="Graduate participants working together during a training session" loading="lazy">
+          </figure>
         </div>
-        <div class="case-grid case-grid--flip">
-          <div class="case-aside">
-            <img src="assets/img/case-meeting.jpg" alt="Two professionals in a working meeting" loading="lazy">
-            <div class="case-results">
-              <span class="case-results-label" data-i18n="cs21">Results</span>
-              <div><div class="case-result-value" data-i18n="cs204">2 Programs</div><div class="case-result-desc" data-i18n="cs22">Custom-built for the central bank</div></div>
-              <div><div class="case-result-value" data-i18n="cs205">3 Phases</div><div class="case-result-desc" data-i18n="cs23">Structured, progressive delivery per program</div></div>
-              <div><div class="case-result-value" data-i18n="cs206">40+ Staff</div><div class="case-result-desc" data-i18n="cs24">Trained across inspection, supervision and analysis</div></div>
-            </div>
+        <dl class="facts" style="--n: 3; margin-top: clamp(40px, 5vw, 64px);" data-reveal>
+          <div><dt data-i18n="cs_8">Candidates screened</dt><dd>200+</dd></div>
+          <div><dt data-i18n="cs_9">Specialist cohorts</dt><dd data-i18n="cs_10">2: Cybersecurity and Data and AI</dd></div>
+          <div><dt data-i18n="cs_11">Duration</dt><dd data-i18n="cs_12">1 year, from screening to certification</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sec sec--dark" aria-labelledby="cs-b">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>02</b> <span data-i18n="cs_13">Central banking · GCC · 2025</span></div>
+        <h2 id="cs-b" class="h1" style="max-width: 20ch;" data-reveal data-i18n="cs_14">A Gulf central bank builds inspection and supervision capability in phases.</h2>
+        <div class="split split--top" style="margin-top: clamp(32px, 4vw, 48px);">
+          <div class="prose" data-reveal>
+            <p data-i18n="cs_15">The central bank wanted its inspection and supervision team to work to one consistent framework, and it wanted financial analysis skills to reach staff in every department, not only supervisors. Any program also had to fit around a regulator's calendar.</p>
+            <p data-i18n="cs_16">We built two programs, each delivered in three phases: a Bank Inspector Program customised for the inspection and supervision team, and a Financial Analysis Program for staff across all departments. Both were led by practitioners and grounded in real supervisory casework.</p>
           </div>
-          <div class="case-body">
-            <h2 id="case-2-title" data-i18n="cs25">A Gulf central bank builds its inspection and supervision capability with two phased programs</h2>
-            <p class="case-meta"><span><strong data-i18n="cs70">Sector:</strong> <span data-i18n="cs75">Central Banking</span></span> <span><strong data-i18n="cs72">Programs:</strong> <span data-i18n="cs76">Inspector + Financial Analysis (2025)</span></span></p>
-            <div class="case-lists">
-              <div>
-                <div class="case-list-label" data-i18n="cs26">Challenges</div>
-                <ul>
-                  <li data-i18n="cs27">Upskill the inspection and supervision team on a consistent framework</li>
-                  <li data-i18n="cs28">Extend financial analysis capability across all departments</li>
-                  <li data-i18n="cs29">Deliver in structured phases that fit regulator schedules</li>
-                </ul>
-              </div>
-              <div>
-                <div class="case-list-label" data-i18n="cs30">Solution</div>
-                <ul>
-                  <li data-i18n="cs31">3-phased Bank Inspector Program customized for the inspection and supervision team</li>
-                  <li data-i18n="cs32">3-phased Financial Analysis Program customized for staff across all departments</li>
-                  <li data-i18n="cs33">Practitioner-led delivery grounded in real supervisory casework</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+          <dl class="facts" style="--n: 1;" data-reveal="2">
+            <div><dt data-i18n="cs_17">Programs</dt><dd data-i18n="cs_18">2, custom-built for the central bank</dd></div>
+            <div><dt data-i18n="cs_19">Structure</dt><dd data-i18n="cs_20">3 progressive phases per program</dd></div>
+            <div><dt data-i18n="cs_21">Staff trained</dt><dd data-i18n="cs_22">40+ across inspection, supervision and analysis</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- Case 3 — Frontline transformation -->
-    <section class="section-pad case-section" aria-labelledby="case-3-title">
-      <div class="container">
-        <div class="case-tags">
-          <span class="tag-navy" data-i18n="cs34">Banking &middot; KSA</span>
-          <span class="tag-sand" data-i18n="cs35">L&amp;D / Talent Development</span>
-        </div>
-        <div class="case-grid">
-          <div class="case-body">
-            <h2 id="case-3-title" data-i18n="cs36">A major Saudi bank transforms frontline capability country-wide across 500+ employees</h2>
-            <p class="case-meta"><span><strong data-i18n="cs70">Sector:</strong> <span data-i18n="cs77">Banking</span></span> <span><strong data-i18n="cs71">Program:</strong> <span data-i18n="cs78">Bank Transformation (2025&ndash;27)</span></span></p>
-            <div class="case-lists">
-              <div>
-                <div class="case-list-label" data-i18n="cs37">Challenges</div>
-                <ul>
-                  <li data-i18n="cs38">Lift customer service, sales and product knowledge across the whole network</li>
-                  <li data-i18n="cs39">Serve very different seniority levels with one coherent program</li>
-                  <li data-i18n="cs40">Sustain momentum over a multi-year transformation</li>
-                </ul>
-              </div>
-              <div>
-                <div class="case-list-label" data-i18n="cs41">Solution</div>
-                <ul>
-                  <li data-i18n="cs42">Country-wide skills training in customer service, sales, wealth management and banking products</li>
-                  <li data-i18n="cs43">Content customized for different levels, from frontline to management</li>
-                  <li data-i18n="cs44">Multi-year rollout (2025&ndash;2027) with phased delivery</li>
-                </ul>
-              </div>
+    <section class="sec" aria-labelledby="cs-c">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>03</b> <span data-i18n="cs_23">Banking · Saudi Arabia · 2025–27</span></div>
+        <div class="split split--reverse">
+          <div data-reveal>
+            <h2 id="cs-c" class="h2" data-i18n="cs_24">A major Saudi bank lifts frontline capability across its whole country network.</h2>
+            <div class="prose" style="margin-top: 24px;">
+              <p data-i18n="cs_25">More than 500 employees across the country needed stronger customer service, sales and product knowledge. They ranged from frontline staff to managers, so one program had to serve very different levels, and the effort had to be sustained over several years.</p>
+              <p data-i18n="cs_26">The program covers four skill areas: customer service, sales, wealth management and banking products. Content is adjusted for each level, and delivery is phased across a multi-year rollout from 2025 to 2027.</p>
             </div>
+            <dl class="facts" style="--n: 2; margin-top: 32px;">
+              <div><dt data-i18n="cs_27">People in scope</dt><dd data-i18n="cs_28">500+, country-wide</dd></div>
+              <div><dt data-i18n="cs_29">Skill areas</dt><dd>4</dd></div>
+            </dl>
           </div>
-          <div class="case-aside">
-            <img src="assets/img/case-workstation.jpg" alt="A professional working at a laptop" loading="lazy">
-            <div class="case-results">
-              <span class="case-results-label" data-i18n="cs45">Results</span>
-              <div><div class="case-result-value" data-i18n="cs207">500+ People</div><div class="case-result-desc" data-i18n="cs46">Employees in scope, country-wide</div></div>
-              <div><div class="case-result-value" data-i18n="cs208">4 Skill Areas</div><div class="case-result-desc" data-i18n="cs47">Customer service, sales, wealth management &amp; banking products</div></div>
-              <div><div class="case-result-value" data-i18n="cs209">2025&ndash;27</div><div class="case-result-desc" data-i18n="cs48">Sustained multi-year engagement</div></div>
-            </div>
-          </div>
+          <figure class="split-media" data-reveal="2">
+            <img src="assets/img/case-meeting.jpg" alt="Bank staff in a training workshop" loading="lazy">
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Case 4 — Equity simulation -->
-    <section class="section-pad case-section case-section--alt" aria-labelledby="case-4-title">
-      <div class="container">
-        <div class="case-tags">
-          <span class="tag-navy" data-i18n="cs49">Sovereign Wealth &middot; UAE</span>
-          <span class="tag-sand" data-i18n="cs50">Executive Program</span>
-        </div>
-        <div class="case-grid case-grid--flip">
-          <div class="case-aside">
-            <img src="assets/img/case-markets-analysis.jpg" alt="An investment analysis session with market dashboards" loading="lazy">
-            <div class="case-results">
-              <span class="case-results-label" data-i18n="cs51">Results</span>
-              <div><div class="case-result-value" data-i18n="cs210">2 Markets</div><div class="case-result-desc" data-i18n="cs52">China and Japan, covered in depth</div></div>
-              <div><div class="case-result-value" data-i18n="cs211">Full Cycle</div><div class="case-result-desc" data-i18n="cs53">Analysis, portfolio construction, valuation, market outlook</div></div>
-              <div><div class="case-result-value" data-i18n="cs212">Executive</div><div class="case-result-desc" data-i18n="cs54">Cohort of senior investment professionals</div></div>
-            </div>
-          </div>
-          <div class="case-body">
-            <h2 id="case-4-title" data-i18n="cs55">A sovereign wealth fund sharpens senior investors on China and Japan through an executive equity simulation</h2>
-            <p class="case-meta"><span><strong data-i18n="cs70">Sector:</strong> <span data-i18n="cs79">Sovereign Wealth Fund</span></span> <span><strong data-i18n="cs71">Program:</strong> <span data-i18n="cs80">Equity Investment Simulation (2026)</span></span></p>
-            <div class="case-lists">
-              <div>
-                <div class="case-list-label" data-i18n="cs56">Challenges</div>
-                <ul>
-                  <li data-i18n="cs57">Deepen senior-level conviction on Asian equity markets</li>
-                  <li data-i18n="cs58">Cover the full investment process, not isolated topics</li>
-                  <li data-i18n="cs59">Learn by doing — simulation, not lectures</li>
-                </ul>
-              </div>
-              <div>
-                <div class="case-list-label" data-i18n="cs60">Solution</div>
-                <ul>
-                  <li data-i18n="cs61">Executive-level equity investment simulation focused on Chinese and Japanese markets</li>
-                  <li data-i18n="cs62">End-to-end coverage: investment analysis, portfolio construction and valuation</li>
-                  <li data-i18n="cs63">Market outlook sessions tailored for senior investment professionals</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+    <section class="band" aria-labelledby="cs-d">
+      <div class="band-media" aria-hidden="true"><img src="assets/img/case-markets-analysis.jpg" alt="" loading="lazy"></div>
+      <div class="wrap">
+        <div class="label" style="margin-bottom: 20px;" data-i18n="cs_30">04 · Sovereign wealth · UAE · 2026</div>
+        <h2 id="cs-d" class="h2" data-reveal data-i18n="cs_31">A sovereign wealth fund sharpens its senior investors on China and Japan through an equity simulation.</h2>
+        <div class="prose" style="margin-top: 24px; max-width: 60ch;" data-reveal="2">
+          <p data-i18n="cs_32">The fund wanted deeper conviction among its senior investment professionals on Asian equity markets, covering the whole investment process rather than isolated topics, and learned by doing rather than by listening.</p>
+          <p data-i18n="cs_33">We designed an executive equity investment simulation focused on the Chinese and Japanese markets, taking the cohort through investment analysis, portfolio construction and valuation, with market outlook sessions tailored to senior investors.</p>
         </div>
       </div>
     </section>
 
-    <!-- Track record -->
-    <section class="section-pad track-section" aria-labelledby="track-title">
-      <div class="container">
-        <div class="track-head">
-          <span class="eyebrow" data-i18n="cs64">The depth behind the headlines</span>
-          <h2 id="track-title" data-i18n="cs65">Track Record 2023&ndash;24</h2>
-          <p data-i18n="cs66">A selection of engagements delivered across banks, regulators, sovereign investors, government entities and corporate groups in energy, industry and consumer sectors.</p>
+    <section class="sec sec--stone" aria-labelledby="cs-track">
+      <div class="wrap">
+        <div class="ledger" data-reveal><b>05</b> <span data-i18n="cs_34">Track record 2023–24</span></div>
+        <div class="opener-grid" style="margin-bottom: clamp(36px, 4vw, 56px);">
+          <h2 id="cs-track" class="h2" data-reveal data-i18n="cs_35">A selection of other recent engagements.</h2>
+          <p class="lead" data-reveal="2" data-i18n="cs_36">Delivered for banks, regulators, sovereign investors, government entities and corporate groups in the energy, industrial and consumer sectors.</p>
         </div>
-        <div class="track-grid">
-          <div>
-            <div class="track-year">2024</div>
-            <div class="track-list">
-              <div><strong data-i18n="cs213">A Qatari Islamic bank</strong> <span data-i18n="cs214">— AML/CFT Program, 50+ participants across retail, corporate, remittance, operations and senior management</span></div>
-              <div><strong><span data-i18n="cs81">A Gulf financial regulator</span></strong> <span data-i18n="cs82">— 3-phased Financial Services Risk and Accounting Program for regulators</span></div>
-              <div><strong><span data-i18n="cs83">A leading Saudi bank</span></strong> <span data-i18n="cs84">— 5-day Customer Care Development Program: products, communication, sales, complaints</span></div>
-              <div><strong><span data-i18n="cs85">A UAE environmental services group</span></strong> <span data-i18n="cs86">— 3-phased Production Planning &amp; Control Program with cases built on the client's own facilities</span></div>
-              <div><strong><span data-i18n="cs87">A sovereign wealth fund</span></strong> <span data-i18n="cs88">— Internship Program with gamified simulations across SWFs, portfolio, equity and fixed income</span></div>
-              <div><strong><span data-i18n="cs89">A UAE government finance department</span></strong> <span data-i18n="cs90">— GenAI, chatbot creation and prompt engineering workshops</span></div>
-            </div>
-          </div>
-          <div>
-            <div class="track-year">2023</div>
-            <div class="track-list">
-              <div><strong data-i18n="cs215">A sovereign holding company</strong> <span data-i18n="cs216">— 6-month CFA Level 1 &amp; 2 Program for 20+ participants</span></div>
-              <div><strong><span data-i18n="cs91">A leading Saudi bank</span></strong> <span data-i18n="cs92">— 1-month Retail Mid-Management Program: project management, data analytics, digital banking, leadership</span></div>
-              <div><strong><span data-i18n="cs93">A leading Kuwaiti bank</span></strong> <span data-i18n="cs94">— Digital Transformation Graduate Program, 15+ participants</span></div>
-              <div><strong><span data-i18n="cs95">A UAE commercial bank</span></strong> <span data-i18n="cs96">— Graduate Program with personalized development plans for 20+</span></div>
-              <div><strong><span data-i18n="cs97">A major UAE bank</span></strong> <span data-i18n="cs98">— CISI exam training (IISI, ICWIM, UAE FRR), 100+ participants across the year</span></div>
-              <div><strong><span data-i18n="cs99">Gulf regulators &amp; academies</span></strong> <span data-i18n="cs100">— Digital Assets Awareness cohorts and the CFA ESG Investing module</span></div>
-            </div>
-          </div>
-        </div>
+        <h3 class="h3" style="margin-bottom: 8px;" data-reveal>2024</h3>
+        <ul class="rows" style="margin-bottom: clamp(40px, 5vw, 64px);">
+          <li data-reveal><h3 data-i18n="cs_37">A Qatari Islamic bank</h3><p data-i18n="cs_38">AML/CFT program for more than 50 participants across retail, corporate, remittance, operations and senior management.</p></li>
+          <li data-reveal><h3 data-i18n="cs_39">A Gulf financial regulator</h3><p data-i18n="cs_40">A three-phase Financial Services Risk and Accounting Program for regulators.</p></li>
+          <li data-reveal><h3 data-i18n="cs_41">A leading Saudi bank</h3><p data-i18n="cs_42">A five-day Customer Care Development Program covering products, communication, sales and complaints.</p></li>
+          <li data-reveal><h3 data-i18n="cs_43">A UAE environmental services group</h3><p data-i18n="cs_44">A three-phase Production Planning and Control Program, with cases built on the client's own facilities.</p></li>
+          <li data-reveal><h3 data-i18n="cs_45">A sovereign wealth fund</h3><p data-i18n="cs_46">An internship program with gamified simulations covering sovereign funds, portfolios, equity and fixed income.</p></li>
+          <li data-reveal><h3 data-i18n="cs_47">A UAE government finance department</h3><p data-i18n="cs_48">Workshops on generative AI, chatbot creation and prompt engineering.</p></li>
+        </ul>
+        <h3 class="h3" style="margin-bottom: 8px;" data-reveal>2023</h3>
+        <ul class="rows">
+          <li data-reveal><h3 data-i18n="cs_49">A sovereign holding company</h3><p data-i18n="cs_50">A six-month CFA Level 1 and 2 program for more than 20 participants.</p></li>
+          <li data-reveal><h3 data-i18n="cs_51">A leading Saudi bank</h3><p data-i18n="cs_52">A one-month Retail Mid-Management Program in project management, data analytics, digital banking and leadership.</p></li>
+          <li data-reveal><h3 data-i18n="cs_53">A leading Kuwaiti bank</h3><p data-i18n="cs_54">A Digital Transformation Graduate Program for more than 15 participants.</p></li>
+          <li data-reveal><h3 data-i18n="cs_55">A UAE commercial bank</h3><p data-i18n="cs_56">A graduate program with personalised development plans for more than 20 graduates.</p></li>
+          <li data-reveal><h3 data-i18n="cs_57">A major UAE bank</h3><p data-i18n="cs_58">CISI exam training (IISI, ICWIM, UAE FRR) for more than 100 participants over the year.</p></li>
+          <li data-reveal><h3 data-i18n="cs_59">Gulf regulators and academies</h3><p data-i18n="cs_60">Digital assets awareness cohorts and the CFA ESG Investing module.</p></li>
+        </ul>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section-pad cta-compact" aria-labelledby="cta-title">
-      <div class="container">
-        <h2 id="cta-title" data-i18n="cs67">Ready to build your program?</h2>
-        <p data-i18n="cs68">Every engagement above started with a conversation about your goals.</p>
-        <a class="btn-gold" href="index.html#contact" data-i18n="cs69">Contact Us</a>
+    <section class="endcap" aria-labelledby="cs-end">
+      <div class="wrap endcap-grid">
+        <div>
+          <h2 id="cs-end" class="h1" data-reveal data-i18n="cs_61">Every one of these began with a conversation.</h2>
+          <p class="lead" data-reveal="2" data-i18n="cs_62">Tell us what you are trying to change in your organisation, and we will tell you how we would approach it.</p>
+          <div class="btn-row"><a class="btn btn--gold" href="contact.html?interest=Technical%20Training" data-i18n="cs_63">Start a conversation</a></div>
+        </div>
+        <div class="contacts" data-reveal="3">
+          <a href="corporate-training.html" data-i18n="cs_64">How we build corporate programs</a>
+          <a href="programs.html" data-i18n="cs_65">Browse the program catalog</a>
+        </div>
       </div>
     </section>
 
   </main>
 
-<!-- CHROME:FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+    <div class="wrap">
+      <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-name">Emerging Market Financial Training</div>
-          <p data-i18n="footBlurb">Practitioner-led training, assessment and coaching for financial institutions, government entities and corporates.</p>
+          <p data-i18n="fBlurb">EMFT designs and delivers learning for banks, central banks, regulators, sovereign wealth funds and the wider financial sector. Every program starts with a conversation about what your people need to do differently.</p>
         </div>
-        <nav class="footer-col" aria-label="Footer — solutions" data-i18n-aria="footNavSolutions">
-          <h2 class="footer-heading" data-i18n="navSolutions">Solutions</h2>
-          <a href="index.html#services" data-i18n="navServices">Services</a>
-          <a href="programs.html" data-i18n="navPrograms">Programs</a>
-          <a href="virtual-courses.html" data-i18n="navVirtual">Virtual Courses</a>
-          <a href="coaching.html" data-i18n="navCoaching">Coaching &amp; Mentoring</a>
-          <a href="assessments.html" data-i18n="navAssessments">Assessments</a>
-          <a href="speakers.html" data-i18n="navSpeakers">Keynote Speakers</a>
+        <nav class="footer-col" aria-label="Footer — for organisations" data-i18n-aria="fOrgs">
+          <h2 class="footer-heading" data-i18n="fOrgs">For organisations</h2>
+          <a href="corporate-training.html" data-i18n="nCorporate">Corporate training</a>
+          <a href="coaching.html" data-i18n="nCoaching">Coaching and mentoring</a>
+          <a href="assessments.html" data-i18n="nAssess">Assessments</a>
+          <a href="speakers.html" data-i18n="nSpeakers">Keynote speakers</a>
+          <a href="digital-learning.html" data-i18n="nDigital">Digital learning</a>
+          <a href="case-studies.html" data-i18n="nCases">Case studies</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — company" data-i18n-aria="footNavCompany">
-          <h2 class="footer-heading" data-i18n="footCompany">Company</h2>
-          <a href="about.html" data-i18n="navAbout">About</a>
-          <a href="case-studies.html" data-i18n="navCases">Case Studies</a>
-          <a href="contact.html" data-i18n="navContact">Contact</a>
-          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" class="nav-external" data-i18n="navPortal">Learning Portal</a>
+        <nav class="footer-col" aria-label="Footer — for professionals" data-i18n-aria="fPros">
+          <h2 class="footer-heading" data-i18n="fPros">For professionals</h2>
+          <a href="virtual-training.html" data-i18n="nVirtual">Virtual training</a>
+          <a href="qualifications.html" data-i18n="nQuals">Qualifications</a>
+          <a href="programs.html" data-i18n="nCatalog">Program catalog</a>
+          <a href="https://emergingmarketft.com/elearning/" target="_blank" rel="noopener" data-i18n="nPortal">Learning Portal</a>
         </nav>
-        <nav class="footer-col" aria-label="Footer — contact" data-i18n-aria="footNavContact">
-          <h2 class="footer-heading" data-i18n="navContact">Contact</h2>
-          <!-- dir="ltr": a Latin address or a phone number reverses visually
-               inside an RTL paragraph without it. -->
+        <nav class="footer-col" aria-label="Footer — EMFT" data-i18n-aria="fCompany">
+          <h2 class="footer-heading" data-i18n="fCompany">EMFT</h2>
+          <a href="about.html" data-i18n="nAbout">About EMFT</a>
+          <a href="contact.html" data-i18n="fContactUs">Contact us</a>
           <a href="mailto:info@emergingmarketft.com" dir="ltr">info@emergingmarketft.com</a>
           <a href="tel:+97142509783" dir="ltr">+971 4 250 9783</a>
           <a href="https://www.linkedin.com/company/emergingmarketft" target="_blank" rel="noopener">LinkedIn</a>
         </nav>
         <div class="footer-col">
-          <h2 class="footer-heading" data-i18n="footOffices">Offices</h2>
+          <h2 class="footer-heading" data-i18n="fOffices">Offices</h2>
           <span data-i18n="footLondon">London, United Kingdom</span>
           <span data-i18n="footDubai">Dubai, United Arab Emirates</span>
           <span data-i18n="footAbuDhabi">Abu Dhabi, United Arab Emirates</span>
@@ -338,13 +241,13 @@
       <div class="footer-legal">
         <span>EMFT &copy; <span id="year">2026</span>. <span data-i18n="footRights">All rights reserved.</span></span>
         <span class="footer-legal-links">
+          <a href="booking-terms.html" data-i18n="fRegTerms">Course booking terms</a>
           <a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a>
           <a href="terms.html" data-i18n="footTerms">Terms of Use</a>
         </span>
       </div>
     </div>
   </footer>
-
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Privacy notice" data-i18n-aria="cookieRegion" hidden>
     <div class="cookie-inner">
       <!-- No data-i18n here: the string wraps a link, and the translator swaps
@@ -372,11 +275,9 @@
       <button type="button" class="ghost" id="chat-later" data-i18n="chatLater">Not now</button>
     </div>
   </div>
-<!-- /CHROME:FOOTER -->
-
   <script src="js/i18n.js" defer></script>
   <script src="js/i18n-case-studies.js" defer></script>
-  <script src="js/home.js" defer></script>
+  <script src="js/ui.js" defer></script>
   <script src="js/site.js" defer></script>
   <script src="js/chat.js" defer></script>
 </body>

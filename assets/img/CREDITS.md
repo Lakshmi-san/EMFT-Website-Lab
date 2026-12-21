@@ -50,3 +50,29 @@ Still unresolved: `program-cyber.jpg` shows an operations floor with world maps
 and aircraft tracks, which reads as air-traffic or geospatial monitoring rather
 than a security operations centre. Nothing in the CC0 pool reachable from this
 environment is a better fit, so it stands for now.
+
+## Redesign media (downloaded 21 December 2026, for the design lab)
+
+Placeholders until EMFT supplies photography and footage of its own sessions.
+
+### Photos — Unsplash License (https://unsplash.com/license): free for commercial use, attribution not required
+
+| File | Source | Photographer |
+|---|---|---|
+| `stock/gulf-skyline.jpg` | https://unsplash.com/photos/MAPTe538-vA (Riyadh) | Datingscout |
+| `stock/table-discussion.jpg` | https://unsplash.com/photos/KdeqA3aTnBY | Dylan Gillis |
+| `stock/one-to-one.jpg` | https://unsplash.com/photos/W3Jl3jREpDY | LinkedIn Sales Solutions |
+| `stock/professional-laptop.jpg` | https://unsplash.com/photos/OEdkPaxYMXU | Priscilla Du Preez |
+| `stock/online-class.jpg` | https://unsplash.com/photos/wnaNPxM6bn8 | Content Pixie |
+| `stock/boardroom.jpg` | https://unsplash.com/photos/Q80LYxv_Tbs | Christina @ wocintechchat.com |
+| `stock/exam-study.jpg` | https://unsplash.com/photos/LNnmSumlwO4 | Jakub Żerdzicki |
+| `stock/professional-desk.jpg` | https://unsplash.com/photos/yfzRnYRHYLw | Amina Atar |
+
+### Video — Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree): free for commercial use, attribution not required
+
+| File | Source | Creator |
+|---|---|---|
+| `../video/gulf-skyline.mp4` | https://mixkit.co/free-stock-video/aerial-view-of-dubai-downtown-30991/ | Yan Mednis |
+| `../video/workshop-table.mp4` | https://mixkit.co/free-stock-video/brainstorming-over-the-meeting-table-46680/ | olegbadak |
+| `../video/markets-analyst.mp4` | https://mixkit.co/free-stock-video/man-analyzing-the-stock-market-in-real-time-47214/ | olegbadak |
+| `../video/online-class.mp4` | https://mixkit.co/free-stock-video/teacher-in-online-class-10443/ | edgarfernandez |

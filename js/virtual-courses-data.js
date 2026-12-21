@@ -1,57 +1,34 @@
-/* EMFT virtual course schedule — the open sessions listed on
-   virtual-courses.html. The body below must stay valid JSON: it is parsed by
+/* EMFT virtual training — every course listed on virtual-training.html.
+   The body below must stay valid JSON: it is parsed by
    scripts/build-virtual-courses.py and read by the browser.
 
-   TO ADD A REAL SESSION, copy one of the entries below and fill it in.
-   An empty list is a valid state: the page then invites people to ask what
-   is running next.
-
-   `pay` can be any registration page that takes payment, not only a Stripe
-   Payment Link: the FinTech program uses EMFT's own virtual_training
-   registration, which handles details and payment.
+   Source of truth: the live course pages under
+   https://emergingmarketft.com/virtual_training/courses/ (checked 21 Dec 2026).
+   Nothing here is invented: where the live site gives no fee or dates, the
+   field is null and the page says "on request" and flags it for EMFT.
 
    Field by field:
-     id      a short unique slug. It becomes the row's anchor, so a session can
-             be linked to directly.
-     start   first day, as YYYY-MM-DD. The page formats it for each language.
-     end     last day. Use the same value as start for a one-day session.
-     closes  optional. The last day the session is listed, YYYY-MM-DD: a
-             registration deadline, or the last day late joiners are taken.
-             Without it, a session is listed until the day before it starts.
-     time    the daily window, written out, including the time zone. Put it
-             inside en and ar (see below) so each language gets its own; a
-             top-level `time` is only a fallback and shows as-is in both.
-     seats   "open", "filling", "waitlist" or "full". Anything else reads as
-             open. "full" and "waitlist" replace the payment button with the
-             enquiry form, whatever `pay` says.
-     fee     {"amount": <number>, "currency": "USD"} — or null, which shows
-             "Fee on request" instead of a price.
-     pay     a registration or payment page for this session, or null. With a
-             link the row offers Register and pay (Book your place when the fee
-             is on request); without one it offers Request a place, which opens
-             the contact form. For a Stripe Payment Link, create it in the
-             Stripe dashboard under Payment links, one per session, and set
-             its quantity limit to the seats you are willing to sell.
-     details optional. This site's page for the course, e.g.
-             "course-fintech.html". Adds a Know more link to the row. Build a
-             new one by copying an existing course-*.html page and its
-             js/i18n-course-*.js file.
-     en/ar   tag, name, a one-line summary and the daily time in each
-             language. Both are required: a session with no Arabic text would
-             show English to an Arabic reader. Write the times as
-               en: "09:00–13:00 Gulf Standard Time"
-               ar: "من 09:00 إلى 13:00 بتوقيت الخليج"
-             The Arabic uses words rather than a dash, because a dash between
-             two times flips the range when it sits in right-to-left text.
+     id         short unique slug; becomes the row's anchor.
+     start/end  YYYY-MM-DD for a scheduled cohort. Omit both for a course that
+                is self-paced or whose dates are not yet announced.
+     closes     optional, YYYY-MM-DD: last day the cohort is listed
+                (registration deadline, or last day late joiners are taken).
+                Without it a scheduled cohort is listed until the day before
+                it starts. Self-paced and undated courses are always listed.
+     selfpaced  true for e-learning that can be started at any time.
+     seats      "open", "filling", "waitlist" or "full" (scheduled cohorts).
+     fee        {"amount": n, "currency": "USD"} or null ("Fee on request").
+     vat        "plus" (fee + VAT), "incl" (VAT included) or null — exactly as
+                the live course page words it.
+     pay        the course's registration link on EMFT's booking site
+                (https://emergingmarketft.com/virtual_training/login/?cid=…).
+                It forwards to EMFT's hosted checkout (Paymennt); card details
+                never reach this website. null shows "Ask about dates".
+     details    this site's page for the course.
+     en/ar      tag, name, one-line summary and time/format line per language.
 
-   Sessions drop off the page by themselves (Dubai time) from the day they
-   start, or after their `closes` date, so past dates never need deleting
-   just to hide them.
-
-   AFTER EDITING, re-render the page so the schedule works without JavaScript:
-
+   AFTER EDITING, keep the pre-rendered lists in virtual-training.html in step:
        python3 scripts/build-virtual-courses.py
-       python3 scripts/build-chrome.py
 */
 window.EMFT_VIRTUAL_COURSES =
 [
@@ -61,22 +38,20 @@ window.EMFT_VIRTUAL_COURSES =
     "end": "2027-01-20",
     "closes": "2027-01-20",
     "seats": "open",
-    "fee": {
-      "amount": 1250,
-      "currency": "USD"
-    },
+    "fee": {"amount": 1250, "currency": "USD"},
+    "vat": "plus",
     "pay": "https://emergingmarketft.com/virtual_training/login/?cid=9718&catid=fintech-saudi",
     "details": "course-fintech.html",
     "en": {
-      "tag": "FinTech",
+      "tag": "FinTech · with Hong Kong University",
       "name": "Introduction to FinTech Certificate Program",
-      "summary": "Seven weeks with Hong Kong University: e-learning plus a weekly live Zoom session, ending with a pitch of your own FinTech solution. In English; fee excludes VAT.",
+      "summary": "Seven weeks of Hong Kong University e-learning and weekly live Zoom sessions with EMFT, ending with a pitch of your own FinTech solution. Taught in English.",
       "time": "One evening a week, 18:00–21:00 KSA time (Tuesday or Wednesday cohort)"
     },
     "ar": {
-      "tag": "التقنية المالية",
+      "tag": "التقنية المالية · مع جامعة هونغ كونغ",
       "name": "برنامج شهادة مقدمة في التقنية المالية",
-      "summary": "سبعة أسابيع مع جامعة هونغ كونغ: تعلّم إلكتروني وجلسة مباشرة أسبوعية عبر Zoom، تُختتم بعرض حل تقني مالي من تصميمك. يُقدَّم باللغة الإنجليزية، والرسوم لا تشمل ضريبة القيمة المضافة.",
+      "summary": "سبعة أسابيع من التعلّم الإلكتروني لجامعة هونغ كونغ وجلسات مباشرة أسبوعية عبر Zoom مع EMFT، تُختتم بعرض حل تقني مالي من تصميمك. يُقدَّم باللغة الإنجليزية.",
       "time": "مساء يوم واحد أسبوعياً، من 18:00 إلى 21:00 بتوقيت السعودية (مجموعة الثلاثاء أو الأربعاء)"
     }
   },
@@ -87,19 +62,167 @@ window.EMFT_VIRTUAL_COURSES =
     "closes": "2026-12-18",
     "seats": "open",
     "fee": null,
+    "vat": null,
     "pay": "https://emergingmarketft.com/virtual_training/register-now-5days/",
     "details": "course-strategic-talent-leadership.html",
     "en": {
-      "tag": "Leadership",
+      "tag": "Leadership · in person",
       "name": "Strategic Talent Leadership",
-      "summary": "Five days for talent and HR leaders on designing, leading and measuring graduate and early-careers programs in financial institutions. Registration closes 18 December.",
+      "summary": "Five days for talent and HR leaders on designing, leading and measuring graduate and early-careers programs in financial institutions.",
       "time": "In person in London, five days (Monday to Friday)"
     },
     "ar": {
-      "tag": "القيادة",
+      "tag": "القيادة · حضورياً",
       "name": "القيادة الاستراتيجية للمواهب",
-      "summary": "خمسة أيام لقادة المواهب والموارد البشرية حول تصميم برامج الخريجين وبدايات المسار المهني في المؤسسات المالية وقيادتها وقياس أثرها. يُغلق التسجيل في 18 ديسمبر.",
+      "summary": "خمسة أيام لقادة المواهب والموارد البشرية حول تصميم برامج الخريجين وبدايات المسار المهني في المؤسسات المالية وقيادتها وقياس أثرها.",
       "time": "حضورياً في لندن، خمسة أيام (من الاثنين إلى الجمعة)"
+    }
+  },
+  {
+    "id": "cisi-uae-rules",
+    "selfpaced": true,
+    "fee": {"amount": 375, "currency": "USD"},
+    "vat": "incl",
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=8399&catid=exam-prep",
+    "details": "course-cisi-uae-rules.html",
+    "en": {
+      "tag": "CISI exam preparation",
+      "name": "CISI UAE Financial Rules and Regulations",
+      "summary": "E-learning for the CISI exam that the UAE Securities and Commodities Authority requires for many licensed roles: SCA regulation, licensed bodies, funds, markets and AML.",
+      "time": "Self-paced e-learning, in English"
+    },
+    "ar": {
+      "tag": "التحضير لامتحانات CISI",
+      "name": "قواعد ولوائح القطاع المالي في الإمارات (CISI)",
+      "summary": "تعلّم إلكتروني لامتحان CISI الذي تشترطه هيئة الأوراق المالية والسلع في الإمارات لكثير من الوظائف المرخّصة: تنظيم الهيئة والجهات المرخّصة والصناديق والأسواق ومكافحة غسل الأموال.",
+      "time": "تعلّم إلكتروني ذاتي الإيقاع، باللغة الإنجليزية"
+    }
+  },
+  {
+    "id": "cisi-iisi",
+    "selfpaced": true,
+    "fee": {"amount": 376, "currency": "USD"},
+    "vat": "incl",
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=7931&catid=exam-prep",
+    "details": "course-cisi-iisi.html",
+    "en": {
+      "tag": "CISI exam preparation",
+      "name": "CISI International Introduction to Securities and Investment",
+      "summary": "E-learning for the foundation CISI exam: financial markets, equities, bonds, derivatives, funds and regulation from an international perspective. 50 questions, one hour, 70% to pass.",
+      "time": "Self-paced e-learning, in English"
+    },
+    "ar": {
+      "tag": "التحضير لامتحانات CISI",
+      "name": "مقدمة دولية في الأوراق المالية والاستثمار (CISI)",
+      "summary": "تعلّم إلكتروني للامتحان التأسيسي لـ CISI: الأسواق المالية والأسهم والسندات والمشتقات والصناديق والتنظيم من منظور دولي. 50 سؤالاً في ساعة واحدة، ودرجة النجاح 70%.",
+      "time": "تعلّم إلكتروني ذاتي الإيقاع، باللغة الإنجليزية"
+    }
+  },
+  {
+    "id": "cisi-icwim",
+    "selfpaced": true,
+    "fee": {"amount": 475, "currency": "USD"},
+    "vat": "incl",
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=7930&catid=exam-prep",
+    "details": "course-cisi-icwim.html",
+    "en": {
+      "tag": "CISI exam preparation",
+      "name": "CISI International Certificate in Wealth and Investment Management",
+      "summary": "E-learning for the entry-level CISI qualification in private banking and wealth management: asset classes, funds, fiduciary duties, investment analysis and financial planning.",
+      "time": "Self-paced e-learning, in English"
+    },
+    "ar": {
+      "tag": "التحضير لامتحانات CISI",
+      "name": "الشهادة الدولية في إدارة الثروات والاستثمار (CISI)",
+      "summary": "تعلّم إلكتروني للمؤهل التأسيسي من CISI في الخدمات المصرفية الخاصة وإدارة الثروات: فئات الأصول والصناديق والواجبات الائتمانية والتحليل الاستثماري والتخطيط المالي.",
+      "time": "تعلّم إلكتروني ذاتي الإيقاع، باللغة الإنجليزية"
+    }
+  },
+  {
+    "id": "cisi-kuwait-cma",
+    "fee": {"amount": 750, "currency": "USD"},
+    "vat": "plus",
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=8403&catid=exam-prep",
+    "details": "course-cisi-kuwait-cma.html",
+    "en": {
+      "tag": "CISI exam preparation",
+      "name": "CISI Kuwait CMA Rules and Regulations",
+      "summary": "Preparation, with practice questions and mock exams, for the mandatory CISI exam for registered positions under Kuwait's Capital Markets Authority. 75 questions, 90 minutes, 70% to pass.",
+      "time": "Exam preparation, in English"
+    },
+    "ar": {
+      "tag": "التحضير لامتحانات CISI",
+      "name": "قواعد ولوائح هيئة أسواق المال الكويتية (CISI)",
+      "summary": "تحضير، مع أسئلة تدريبية وامتحانات تجريبية، لامتحان CISI الإلزامي للوظائف المسجّلة لدى هيئة أسواق المال في الكويت. 75 سؤالاً في 90 دقيقة، ودرجة النجاح 70%.",
+      "time": "تحضير للامتحان، باللغة الإنجليزية"
+    }
+  },
+  {
+    "id": "ai-chatgpt",
+    "fee": null,
+    "vat": null,
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10463&catid=digital-transformation",
+    "details": "course-ai-chatgpt.html",
+    "en": {
+      "tag": "Digital transformation",
+      "name": "AI and ChatGPT for Professionals",
+      "summary": "Practical use of ChatGPT and other AI tools at work: prompt engineering, analysis and reporting, customer service, workflow automation, and the ethics and limits of AI."
+    },
+    "ar": {
+      "tag": "التحول الرقمي",
+      "name": "الذكاء الاصطناعي وChatGPT للمهنيين",
+      "summary": "الاستخدام العملي لـ ChatGPT وأدوات الذكاء الاصطناعي الأخرى في العمل: هندسة الأوامر، والتحليل وإعداد التقارير، وخدمة العملاء، وأتمتة سير العمل، وأخلاقيات الذكاء الاصطناعي وحدوده."
+    }
+  },
+  {
+    "id": "esg-awareness",
+    "fee": null,
+    "vat": null,
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10471&catid=esg",
+    "details": "course-esg-awareness.html",
+    "en": {
+      "tag": "ESG",
+      "name": "ESG Awareness",
+      "summary": "What environmental, social and governance principles mean for a financial institution: opportunities in the Middle East, green and sustainable bonds, ESG ratings and ESG risk."
+    },
+    "ar": {
+      "tag": "الحوكمة البيئية والاجتماعية",
+      "name": "التوعية بمعايير الحوكمة البيئية والاجتماعية والمؤسسية",
+      "summary": "ما تعنيه مبادئ الحوكمة البيئية والاجتماعية والمؤسسية لمؤسسة مالية: الفرص في الشرق الأوسط، والسندات الخضراء والمستدامة، وتصنيفات ESG، ومخاطرها."
+    }
+  },
+  {
+    "id": "negotiation",
+    "fee": null,
+    "vat": null,
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10475&catid=professional-leadership-skills",
+    "details": "course-negotiation.html",
+    "en": {
+      "tag": "Professional skills",
+      "name": "Advanced Negotiation Skills",
+      "summary": "The stages of a negotiation, adapting your style, planning with a clear BATNA, sixteen tested strategies, ethics, and a full negotiation case study."
+    },
+    "ar": {
+      "tag": "المهارات المهنية",
+      "name": "مهارات التفاوض المتقدمة",
+      "summary": "مراحل التفاوض، وتكييف أسلوبك، والتخطيط مع بديل واضح لأفضل اتفاق ممكن، وست عشرة استراتيجية مجرّبة، وأخلاقيات التفاوض، ودراسة حالة تفاوضية كاملة."
+    }
+  },
+  {
+    "id": "data-analysis",
+    "fee": null,
+    "vat": null,
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10482&catid=data-analysis-and-visualization",
+    "details": "course-data-analysis.html",
+    "en": {
+      "tag": "Data",
+      "name": "Data Analysis and Visualization in Excel",
+      "summary": "Cleaning, analysing and presenting data in Microsoft Excel, and building a dashboard that answers a real business question, worked through one case from start to finish."
+    },
+    "ar": {
+      "tag": "البيانات",
+      "name": "تحليل البيانات وعرضها مرئياً في Excel",
+      "summary": "تنظيف البيانات وتحليلها وعرضها في Microsoft Excel، وبناء لوحة معلومات تجيب عن سؤال عمل حقيقي، من خلال حالة واحدة من البداية إلى النهاية."
     }
   }
 ]

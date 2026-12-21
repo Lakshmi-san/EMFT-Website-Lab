@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bank Inspection & Supervision",
+  "description": "Bank inspection and supervision training for central banks and regulators — phased, practitioner-led programs grounded in real supervisory casework.",
+  "url": "https://www.emergingmarketft.com/program-bank-inspection.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "New inspectors to senior supervisors",
+  "teaches": [
+    "Plan and scope a risk-based examination",
+    "Analyze a bank's financials, asset quality and capital the way an examiner must",
+    "Assess governance, controls and risk management on site",
+    "Write findings that stand up to pushback from a bank's board",
+    "Escalate proportionately — from observation to enforcement"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}

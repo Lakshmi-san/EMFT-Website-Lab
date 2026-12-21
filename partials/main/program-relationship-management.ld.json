@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Relationship Management Excellence",
+  "description": "Relationship management training for retail and corporate bankers — trusted-advisor conversations, portfolio growth and credit judgment, on your own products.",
+  "url": "https://www.emergingmarketft.com/program-relationship-management.html",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Emerging Market Financial Training",
+    "url": "https://www.emergingmarketft.com/"
+  },
+  "availableLanguage": [
+    "English",
+    "Arabic"
+  ],
+  "educationalLevel": "All RM levels — content split by segment",
+  "teaches": [
+    "Run a structured client conversation that uncovers needs before products",
+    "Read financials well enough to talk credit with a corporate client",
+    "Plan a portfolio: who to grow, who to hold, who to hand over",
+    "Handle objections and pricing conversations without giving margin away",
+    "Protect the relationship through complaints and difficult moments"
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": [
+        "Onsite",
+        "Online",
+        "Blended"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Gulf region and worldwide"
+      }
+    }
+  ]
+}
