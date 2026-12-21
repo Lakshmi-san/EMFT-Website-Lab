@@ -1,3 +1,11 @@
+# EMFT Website — DESIGN LAB
+
+> A copy of the EMFT website for trying new designs and content. Nothing
+> here touches the main preview (Ouroborros/EMFT-Website) or the real site.
+> Changes pushed to `main` publish to this repository's own GitHub Pages
+> link, with a "Design lab" strip on every page. To adopt an idea, copy the
+> finished files across to EMFT-Website.
+
 # EMFT Website
 
 Static marketing website for EMFT (Emerging Market Financial Training) — a

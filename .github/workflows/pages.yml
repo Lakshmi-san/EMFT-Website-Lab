@@ -1,9 +1,12 @@
-name: Deploy site to GitHub Pages
+name: Deploy design lab to GitHub Pages
 
+# This repository is the DESIGN LAB: a copy of the EMFT website for trying
+# new designs and content. Nothing here reaches the main preview or the real
+# site; finished ideas are copied across to the EMFT-Website repository.
 on:
   push:
     branches:
-      - claude/fable-5-agent-orchestration-cnm9pb
+      - main
   workflow_dispatch:
 
 permissions:
@@ -53,6 +56,15 @@ jobs:
       - name: Mark the preview as noindex
         run: |
           printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+
+      # A thin strip at the top of every page, added only when publishing, so
+      # nobody mistakes the lab for the real site. The source files stay clean,
+      # so a page can be copied back to EMFT-Website as it is.
+      - name: Label every page as the design lab
+        run: |
+          strip='<div style="background:#b8912e;color:#091829;font:600 12px/1.6 Arial,sans-serif;letter-spacing:.08em;text-align:center;padding:4px 12px;position:relative;z-index:9999">DESIGN LAB · TEST COPY OF THE EMFT WEBSITE · NOT THE LIVE SITE</div>'
+          find _site -name '*.html' -exec sed -i "s|<body>|<body>\n  ${strip}|" {} +
+          grep -c 'DESIGN LAB' _site/index.html
 
       - uses: actions/upload-pages-artifact@v3
         with:
