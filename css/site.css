@@ -845,3 +845,7 @@ html[dir="rtl"] .hero--light::before { background: linear-gradient(270deg, rgba(
   .hero--light .wrap { padding-block: 36px 52px; }
   .hero--light .media-pause { top: 16px; bottom: auto; }
 }
+
+/* Video frames fill their column */
+.split-media.frame { margin: 0; }
+.split-media.frame video { width: 100%; height: auto; display: block; }
