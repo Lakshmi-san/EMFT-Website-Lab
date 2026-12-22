@@ -115,8 +115,14 @@
 
     <section class="band" aria-labelledby="as-band">
       <div class="band-media" aria-hidden="true">
-        <img src="assets/img/assessments-dashboards.jpg" alt="" loading="lazy">
+        <video data-bg autoplay muted loop playsinline preload="metadata" poster="assets/img/stock/explaining-charts.jpg">
+          <source src="assets/video/explaining-charts.mp4" type="video/mp4">
+        </video>
       </div>
+      <button type="button" class="media-pause" aria-pressed="false" aria-label="Pause background video" data-i18n-aria="as_pause">
+        <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
+        <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z"/></svg>
+      </button>
       <div class="wrap">
         <div class="label" style="margin-bottom: 24px;" data-i18n="as_22">Built for you</div>
         <h2 id="as-band" class="h1" data-reveal data-i18n="as_23">We do not sell a fixed test.</h2>

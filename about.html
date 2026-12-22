@@ -107,8 +107,14 @@
 
     <section class="band" aria-labelledby="ab-band">
       <div class="band-media" aria-hidden="true">
-        <img src="assets/img/stock/table-discussion.jpg" alt="" loading="lazy">
+        <video data-bg autoplay muted loop playsinline preload="metadata" poster="assets/img/stock/team-presentation.jpg">
+          <source src="assets/video/team-presentation.mp4" type="video/mp4">
+        </video>
       </div>
+      <button type="button" class="media-pause" aria-pressed="false" aria-label="Pause background video" data-i18n-aria="ab_pause">
+        <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
+        <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z"/></svg>
+      </button>
       <div class="wrap">
         <div class="label" style="margin-bottom: 24px;" data-i18n="ab_13">Our facilitators</div>
         <h2 id="ab-band" class="h1" data-reveal data-i18n="ab_14">Careers built in the industry, not in the training room.</h2>
