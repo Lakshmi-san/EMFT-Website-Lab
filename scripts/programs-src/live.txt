@@ -142,27 +142,27 @@ FILL|Leadership Development|-|-
 FILL|First-Time Managers|-|-
 FILL|Change Leadership & Transformation|-|-
 FILL|Sales Coaching for Frontline Teams|-|-
-CONFIRM|Strategic Workforce Planning
-CONFIRM|Business English for Financial Professionals
-CONFIRM|Creative Problem Solving & Critical Thinking
-CONFIRM|Innovation & Design Thinking
-CONFIRM|Operational Excellence & Process Efficiency
-CONFIRM|IFRS in Practice
-CONFIRM|Budgeting & Forecasting
-CONFIRM|Commercial Finance & Decision Support
-CONFIRM|Bank Inspection & Supervision
-CONFIRM|Risk & Accounting for Regulators
-CONFIRM|Digital Assets & Virtual Asset Regulation
-CONFIRM|Board & Senior Leadership Governance
-CONFIRM|Corporate Banking Governance
-CONFIRM|Agentic AI for Professionals
-CONFIRM|AI for Internal Audit
-CONFIRM|AI Officer & AI Champion Track
-CONFIRM|Cybersecurity — Offensive Track (Penetration Testing)
-CONFIRM|Product Lifecycle & Cross-Functional Execution
-CONFIRM|Scrum Product Owner
-CONFIRM|CompTIA Security+ Exam Training
-CONFIRM|Certified CyberDefender (CCD) — Level 1
-CONFIRM|ISO/IEC 27001 Information Security Certification
-CONFIRM|eCPPT Penetration Testing Certification (INE)
-CONFIRM|Lean Six Sigma Certification
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Strategic Workforce Planning
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Business English for Financial Professionals
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Creative Problem Solving & Critical Thinking
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Innovation & Design Thinking
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Operational Excellence & Process Efficiency
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|IFRS in Practice
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Budgeting & Forecasting
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Commercial Finance & Decision Support
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Bank Inspection & Supervision
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Risk & Accounting for Regulators
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Digital Assets & Virtual Asset Regulation
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Board & Senior Leadership Governance
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Corporate Banking Governance
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Agentic AI for Professionals
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|AI for Internal Audit
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|AI Officer & AI Champion Track
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Cybersecurity — Offensive Track (Penetration Testing)
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Product Lifecycle & Cross-Functional Execution
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Scrum Product Owner
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|CompTIA Security+ Exam Training
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Certified CyberDefender (CCD) — Level 1
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|ISO/IEC 27001 Information Security Certification
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|eCPPT Penetration Testing Certification (INE)
+# KEPT (not on the live site; EMFT confirmed 22 Dec 2026)|Lean Six Sigma Certification

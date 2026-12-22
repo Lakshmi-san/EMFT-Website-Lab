@@ -151,7 +151,7 @@ Keys are prefixed per page. Shared header/footer strings live in `js/i18n.js`.
 - The catalog merges both sources: `scripts/programs-src/programs-base.js` (the
   original 75) and `scripts/programs-src/live.txt` (programs and descriptions
   from the current website). Edit those, then run `bash scripts/build-programs.sh`.
-  Programs that are not on the current website are flagged for confirmation.
+  24 programs are not on the current website; EMFT confirmed they stay (22 Dec 2026).
 - Figures are the current website's "At a Glance" numbers. Earlier figures
   (10,000+, 13 cities, 2,400+ days) had no source and are gone.
 - Checkout confirmed in a browser for five courses (cid 9718, 8236, 8399, 7931,
