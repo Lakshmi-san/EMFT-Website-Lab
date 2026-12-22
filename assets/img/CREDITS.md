@@ -72,9 +72,6 @@ Placeholders until EMFT supplies photography and footage of its own sessions.
 
 | File | Source | Creator |
 |---|---|---|
-| `../video/gulf-skyline.mp4` | https://mixkit.co/free-stock-video/aerial-view-of-dubai-downtown-30991/ | Yan Mednis |
-| `../video/workshop-table.mp4` | https://mixkit.co/free-stock-video/brainstorming-over-the-meeting-table-46680/ | olegbadak |
-| `../video/markets-analyst.mp4` | https://mixkit.co/free-stock-video/man-analyzing-the-stock-market-in-real-time-47214/ | olegbadak |
 | `../video/online-class.mp4` | https://mixkit.co/free-stock-video/teacher-in-online-class-10443/ | edgarfernandez |
 
 ### Photos added 22 December 2026 — Unsplash License

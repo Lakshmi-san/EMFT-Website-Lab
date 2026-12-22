@@ -825,3 +825,23 @@ html[dir="rtl"] .opener-photo { -webkit-mask-image: linear-gradient(270deg, tran
 .ticks li { padding-inline-start: 38px; }
 .ticks li::before { content: '\2713'; top: 15px; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: #fff; font: 700 13px/24px var(--sans); text-align: center; }
 .sec--dark .ticks li::before, .sec--ink .ticks li::before { background: var(--gold); color: var(--ink); }
+
+/* Light homepage opening ---------------------------------------------------- */
+.hero--light { background: var(--paper); color: var(--text); min-height: min(80vh, 760px); align-items: center; }
+.hero--light::before { background: linear-gradient(90deg, rgba(251,250,247,.97) 0%, rgba(251,250,247,.95) 40%, rgba(251,250,247,.7) 53%, rgba(251,250,247,0) 74%); }
+html[dir="rtl"] .hero--light::before { background: linear-gradient(270deg, rgba(251,250,247,.97) 0%, rgba(251,250,247,.95) 40%, rgba(251,250,247,.7) 53%, rgba(251,250,247,0) 74%); }
+.hero--light .hero-media img, .hero--light .hero-media video { object-position: 50% 62%; filter: brightness(1.1); animation: none; }
+.hero--light .wrap { padding-block: clamp(64px, 8vw, 112px); }
+.hero--light .display { color: var(--navy); font-size: clamp(36px, 1.6rem + 2.4vw, 62px); max-width: 15ch; }
+.hero--light .lead { color: var(--text); font-size: clamp(17px, 1rem + .25vw, 20px); max-width: 41ch; margin-top: 22px; }
+.hero--light .label { color: var(--gold-text); margin-bottom: 20px; }
+.hero--light .label, .hero--light .display, .hero--light .lead { text-shadow: none; }
+.hero--light .btn--line { color: var(--navy); border-color: var(--navy); background: rgba(255,255,255,.7); }
+.hero--light .btn--line:hover { background: var(--navy); color: #fff; }
+@media (max-width: 860px) {
+  .hero--light { display: block; min-height: 0; }
+  .hero--light::before { display: none; }
+  .hero--light .hero-media { position: relative; inset: auto; z-index: 0; height: clamp(220px, 58vw, 420px); }
+  .hero--light .wrap { padding-block: 36px 52px; }
+  .hero--light .media-pause { top: 16px; bottom: auto; }
+}
