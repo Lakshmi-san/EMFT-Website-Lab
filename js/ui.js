@@ -86,7 +86,9 @@
       if (btn) btn.setAttribute('aria-pressed', 'true');
     } else {
       var p = v.play();
-      if (p && p.catch) p.catch(function () { if (btn) btn.setAttribute('aria-pressed', 'true'); });
+      if (p && p.catch) p.catch(function (e) { // AbortError = paused by us while off-screen, not blocked
+        if (btn && e && e.name === 'NotAllowedError') btn.setAttribute('aria-pressed', 'true');
+      });
     }
     if (btn) {
       btn.addEventListener('click', function () {

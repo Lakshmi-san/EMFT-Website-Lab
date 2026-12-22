@@ -76,7 +76,6 @@ Placeholders until EMFT supplies photography and footage of its own sessions.
 | `../video/team-presentation.mp4` (still: `stock/team-presentation.jpg`) | https://mixkit.co/free-stock-video/presentation-during-a-work-team-meeting-42666/ | Mixkit |
 | `../video/explaining-charts.mp4` (still: `stock/explaining-charts.jpg`) | https://mixkit.co/free-stock-video/business-man-exposing-graphs-42648/ | Mixkit |
 | `../video/career-study.mp4` (still: `stock/career-study.jpg`) | https://mixkit.co/free-stock-video/professional-woman-working-in-an-office-42664/ | Mixkit |
-| `../video/online-class.mp4` | https://mixkit.co/free-stock-video/teacher-in-online-class-10443/ | edgarfernandez |
 
 ### Photos added 22 December 2026 — Unsplash License
 
