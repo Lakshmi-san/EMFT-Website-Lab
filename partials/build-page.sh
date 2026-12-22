@@ -17,4 +17,5 @@ esc() { printf '%s' "$1" | sed -e 's/[&|\\]/\\&/g'; }
   cat partials/footer.html
   sed -e "s|{{PAGE}}|$page|g" partials/scripts.html
 } > "$file"
+perl partials/decorate.pl "$file"
 echo "built $file"

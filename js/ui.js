@@ -122,6 +122,28 @@
     move();
   }
 
+  /* Count-up on headline figures. The real number is in the HTML; it only
+     animates once it scrolls into view, and never with reduced motion. */
+  if ("IntersectionObserver" in window && !reduce) {
+    var counter = new IntersectionObserver(function (en) {
+      en.forEach(function (x) {
+        if (!x.isIntersecting) return;
+        counter.unobserve(x.target);
+        var el = x.target, full = el.textContent, m = full.match(/^(\d+)(.*)$/);
+        if (!m) return;
+        var end = +m[1], t0 = null;
+        var tick = function (t) {
+          if (t0 === null) t0 = t;
+          var k = Math.min((t - t0) / 1200, 1);
+          el.textContent = k < 1 ? Math.round(end * (1 - Math.pow(1 - k, 3))) + m[2] : full;
+          if (k < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll(".figures b").forEach(function (b) { counter.observe(b); });
+  }
+
   /* Footer year ------------------------------------------------------------ */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

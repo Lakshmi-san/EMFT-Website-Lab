@@ -158,3 +158,11 @@ Keys are prefixed per page. Shared header/footer strings live in `js/i18n.js`.
   7930): each forwards to its own Paymennt product, priced in AED. Kuwait CMA and
   the four courses without fees have no checkout, so they lead to the enquiry form.
 - Still open: see the "[Content needed]" notes on the pages.
+
+## 8. Visual layer (22 December 2026)
+Feedback: the first version was too blank. `partials/decorate.pl` now runs at the
+end of every page build and adds icons (`assets/icons.svg`, chosen from the English
+heading), photo headers, connected step diagrams, exam charts, coloured figures and
+catalog picture tiles. Change a page's header photo in `%PHOTO`, an icon in `@RULES`.
+Rebuild with `bash partials/rebuild-all.sh` and `bash scripts/build-programs.sh`.
+Movement stops for visitors who ask their device for reduced motion.

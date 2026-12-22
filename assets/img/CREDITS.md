@@ -76,3 +76,28 @@ Placeholders until EMFT supplies photography and footage of its own sessions.
 | `../video/workshop-table.mp4` | https://mixkit.co/free-stock-video/brainstorming-over-the-meeting-table-46680/ | olegbadak |
 | `../video/markets-analyst.mp4` | https://mixkit.co/free-stock-video/man-analyzing-the-stock-market-in-real-time-47214/ | olegbadak |
 | `../video/online-class.mp4` | https://mixkit.co/free-stock-video/teacher-in-online-class-10443/ | edgarfernandez |
+
+### Photos added 22 December 2026 — Unsplash License
+
+| File | Source image |
+|---|---|
+| `stock/training-room.jpg` | https://images.unsplash.com/photo-1524178232363-1fb2b075b655 |
+| `stock/group-laptops.jpg` | https://images.unsplash.com/photo-1573164574572-cb89e39749b4 |
+| `stock/two-talking.jpg` | https://images.unsplash.com/photo-1573497620053-ea5300f94f21 |
+| `stock/abudhabi-skyline.jpg` | https://images.unsplash.com/photo-1603565095944-2a6f33bb517c |
+| `stock/presenting.jpg` | https://images.unsplash.com/photo-1758691736493-aa6d22c0f8a6 |
+| `stock/candlestick.jpg` | https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3 |
+| `stock/dashboard.jpg` | https://images.unsplash.com/photo-1551288049-bebda4e38f71 |
+| `stock/charts-meeting.jpg` | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 |
+| `stock/market-chart.jpg` | https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f |
+| `stock/cyber.jpg` | https://images.unsplash.com/photo-1550751827-4bd374c3f58b |
+| `stock/workshop-wall.jpg` | https://images.unsplash.com/photo-1552664730-d307ca884978 |
+| `stock/study-group.jpg` | https://images.unsplash.com/photo-1523240795612-9a054b0db644 |
+| `stock/graduation.jpg` | https://images.unsplash.com/photo-1541339907198-e08756dedf3f |
+| `stock/dubai-day.jpg` | https://images.unsplash.com/photo-1512453979798-5ea266f8880c |
+| `stock/towers.jpg` | https://images.unsplash.com/photo-1486406146926-c627a92ad1ab |
+| `stock/speaker-stage.jpg` | https://images.unsplash.com/photo-1475721027785-f74eccf877e2 |
+| `stock/conference.jpg` | https://images.unsplash.com/photo-1540575467063-178a50c2df87 |
+| `stock/wind.jpg` | https://images.unsplash.com/photo-1466611653911-95081537e5b7 |
+| `stock/accounting.jpg` | https://images.unsplash.com/photo-1554224155-6726b3ff858f |
+| `stock/mentoring.jpg` | https://images.unsplash.com/photo-1531482615713-2afd69097998 |

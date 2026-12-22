@@ -41,6 +41,7 @@
       nAbout: 'About EMFT', nContact: 'Talk to us', nMenu: 'Menu',
       fBlurb: 'EMFT designs and delivers learning for banks, central banks, regulators, sovereign wealth funds and the wider financial sector. Every program starts with a conversation about what your people need to do differently.',
       fOrgs: 'For organisations', fPros: 'For professionals', fCompany: 'EMFT', fOffices: 'Offices',
+      mp_ny: 'New York', mp_ld: 'London', mp_ca: 'Cairo', mp_gulf: 'The Gulf', mp_in: 'Mumbai · Pune', mp_sh: 'Shanghai', mp_sg: 'Singapore', mp_gl: 'Riyadh · Jeddah · Kuwait · Manama · Doha · Abu Dhabi · Dubai · Muscat', ex_q: 'questions', ex_m: 'minutes', ex_p: 'to pass', tk_a: 'Subjects we teach', tk_1: 'Credit and lending', tk_2: 'Capital markets', tk_3: 'Risk and compliance', tk_4: 'AI and data', tk_5: 'Islamic finance', tk_6: 'FinTech', tk_7: 'CFA and CISI exams', tk_8: 'Asset and wealth management', tk_9: 'Leadership', tk_10: 'Cybersecurity', tk_11: 'Graduate programs', tk_12: 'ESG', 
       fRegTerms: 'Course booking terms', fContactUs: 'Contact us'
     },
     ar: {
@@ -71,6 +72,7 @@
       nAbout: 'عن EMFT', nContact: 'تحدّث إلينا', nMenu: 'القائمة',
       fBlurb: 'تصمّم EMFT برامج التعلّم وتقدّمها للمصارف والبنوك المركزية والجهات الرقابية وصناديق الثروة السيادية والقطاع المالي عموماً. ويبدأ كل برنامج بحوار حول ما يحتاج موظفوك إلى فعله بشكل مختلف.',
       fOrgs: 'للمؤسسات', fPros: 'للمهنيين', fCompany: 'EMFT', fOffices: 'المكاتب',
+      mp_ny: 'نيويورك', mp_ld: 'لندن', mp_ca: 'القاهرة', mp_gulf: 'الخليج', mp_in: 'مومباي · بونه', mp_sh: 'شنغهاي', mp_sg: 'سنغافورة', mp_gl: 'الرياض · جدة · الكويت · المنامة · الدوحة · أبوظبي · دبي · مسقط', ex_q: 'سؤالاً', ex_m: 'دقيقة', ex_p: 'للنجاح', tk_a: 'مواضيع ندرّسها', tk_1: 'الائتمان والإقراض', tk_2: 'أسواق رأس المال', tk_3: 'المخاطر والامتثال', tk_4: 'الذكاء الاصطناعي والبيانات', tk_5: 'التمويل الإسلامي', tk_6: 'التقنية المالية', tk_7: 'امتحانات CFA وCISI', tk_8: 'إدارة الأصول والثروات', tk_9: 'القيادة', tk_10: 'الأمن السيبراني', tk_11: 'برامج الخريجين', tk_12: 'الاستدامة', 
       fRegTerms: 'شروط حجز الدورات', fContactUs: 'تواصل معنا'
     }
   };

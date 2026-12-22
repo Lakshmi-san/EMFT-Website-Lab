@@ -68,7 +68,8 @@
 
   <main id="main" tabindex="-1">
 
-    <section class="opener" aria-labelledby="page-title">
+    <section class="opener opener--photo" aria-labelledby="page-title">
+      <div class="opener-photo" aria-hidden="true"><img src="assets/img/stock/towers.jpg" alt=""></div>
       <div class="wrap">
         <p class="crumbs"><a href="virtual-training.html" data-i18n="cc_back">All virtual training courses</a></p>
         <span class="label" data-i18n="cc_cisi">CISI exam preparation</span>
@@ -86,11 +87,11 @@
     <section class="sec--tight" aria-label="Course facts">
       <div class="wrap">
         <dl class="facts" style="--n: 5;" data-reveal>
-          <div><dt data-i18n="cc_dates">Dates</dt><dd data-i18n="cc_tba">To be announced</dd></div>
-          <div><dt data-i18n="cc_exam">Exam</dt><dd data-i18n="cr_kw_ex">75 multiple-choice questions, 90 minutes</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#calendar"></use></svg><span data-i18n="cc_dates">Dates</span></dt><dd data-i18n="cc_tba">To be announced</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#award"></use></svg><span data-i18n="cc_exam">Exam</span></dt><dd data-i18n="cr_kw_ex">75 multiple-choice questions, 90 minutes</dd></div>
           <div><dt data-i18n="cc_pass">Pass mark</dt><dd>70%</dd></div>
-          <div><dt data-i18n="cc_lang">Language</dt><dd data-i18n="cc_english">English</dd></div>
-          <div><dt data-i18n="cc_fee">Fee</dt><dd>USD 750 <small style="display:block; font-family: var(--sans); font-size: 13px; color: var(--muted);" data-i18n="cc_plus">per participant, plus VAT</small></dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#language"></use></svg><span data-i18n="cc_lang">Language</span></dt><dd data-i18n="cc_english">English</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#tag"></use></svg><span data-i18n="cc_fee">Fee</span></dt><dd>USD 750 <small style="display:block; font-family: var(--sans); font-size: 13px; color: var(--muted);" data-i18n="cc_plus">per participant, plus VAT</small></dd></div>
         </dl>
         <p class="content-flag" style="margin-top: 20px;" data-i18n="cr_kw_flag">[Content needed: the live site lists this course's dates only as "2024". Please give the next dates, the delivery format (live online, in person or e-learning) and whether the fee includes the CISI exam.]</p>
       </div>
@@ -132,20 +133,7 @@
           <h2 id="exam-title" class="h2" data-reveal data-i18n="cr_kw_6">Seventy-five questions across twelve areas.</h2>
           <p class="lead" data-reveal="2" data-i18n="cr_kw_7">The exam lasts an hour and a half and the pass mark is 70%. This is how the questions are divided.</p>
         </div>
-        <dl class="facts" data-reveal>
-          <div><dt data-i18n="cr_kw_e1">Regulatory structure</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_kw_e2">Securities exchanges and clearing agencies</dt><dd>4</dd></div>
-          <div><dt data-i18n="cr_kw_e3">Licensed and registered persons</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_kw_e4">Client funds and client assets</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_kw_e5">Conduct of business</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_kw_e6">Mergers and acquisitions</dt><dd>3</dd></div>
-          <div><dt data-i18n="cr_kw_e7">Disclosure and transparency</dt><dd>6</dd></div>
-          <div><dt data-i18n="cr_kw_e8">Dealing in securities</dt><dd>5</dd></div>
-          <div><dt data-i18n="cr_kw_e9">Listing rules</dt><dd>6</dd></div>
-          <div><dt data-i18n="cr_kw_e10">Collective investment schemes</dt><dd>5</dd></div>
-          <div><dt data-i18n="cr_kw_e11">Market integrity</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_kw_e12">Corporate governance</dt><dd>6</dd></div>
-        </dl>
+        <div class="exam"><div class="rings" data-reveal><div class="ring" style="--p: 100;"><b>75</b><span data-i18n="ex_q">questions</span></div><div class="ring ring--2" style="--p: 100;"><b>90</b><span data-i18n="ex_m">minutes</span></div><div class="ring ring--3" style="--p: 70;"><b>70%</b><span data-i18n="ex_p">to pass</span></div></div><div class="bars" data-reveal="2"><div class="bar"><span data-i18n="cr_kw_e1">Regulatory structure</span><i style="--w: 100%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_kw_e2">Securities exchanges and clearing agencies</span><i style="--w: 50%;"></i><b>4</b></div><div class="bar"><span data-i18n="cr_kw_e3">Licensed and registered persons</span><i style="--w: 100%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_kw_e4">Client funds and client assets</span><i style="--w: 100%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_kw_e5">Conduct of business</span><i style="--w: 100%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_kw_e6">Mergers and acquisitions</span><i style="--w: 37%;"></i><b>3</b></div><div class="bar"><span data-i18n="cr_kw_e7">Disclosure and transparency</span><i style="--w: 75%;"></i><b>6</b></div><div class="bar"><span data-i18n="cr_kw_e8">Dealing in securities</span><i style="--w: 62%;"></i><b>5</b></div><div class="bar"><span data-i18n="cr_kw_e9">Listing rules</span><i style="--w: 75%;"></i><b>6</b></div><div class="bar"><span data-i18n="cr_kw_e10">Collective investment schemes</span><i style="--w: 62%;"></i><b>5</b></div><div class="bar"><span data-i18n="cr_kw_e11">Market integrity</span><i style="--w: 100%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_kw_e12">Corporate governance</span><i style="--w: 75%;"></i><b>6</b></div></div></div>
       </div>
     </section>
 

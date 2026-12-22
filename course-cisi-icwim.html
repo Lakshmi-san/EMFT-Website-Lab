@@ -68,7 +68,8 @@
 
   <main id="main" tabindex="-1">
 
-    <section class="opener" aria-labelledby="page-title">
+    <section class="opener opener--photo" aria-labelledby="page-title">
+      <div class="opener-photo" aria-hidden="true"><img src="assets/img/stock/two-talking.jpg" alt=""></div>
       <div class="wrap">
         <p class="crumbs"><a href="virtual-training.html" data-i18n="cc_back">All virtual training courses</a></p>
         <span class="label" data-i18n="cc_cisi">CISI exam preparation</span>
@@ -86,11 +87,11 @@
     <section class="sec--tight" aria-label="Course facts">
       <div class="wrap">
         <dl class="facts" style="--n: 5;" data-reveal>
-          <div><dt data-i18n="cc_format">Format</dt><dd data-i18n="cc_selfpaced">Self-paced e-learning</dd></div>
-          <div><dt data-i18n="cc_exam">Exam</dt><dd data-i18n="cr_iisi_ex">50 questions, 1 hour</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#laptop"></use></svg><span data-i18n="cc_format">Format</span></dt><dd data-i18n="cc_selfpaced">Self-paced e-learning</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#award"></use></svg><span data-i18n="cc_exam">Exam</span></dt><dd data-i18n="cr_iisi_ex">50 questions, 1 hour</dd></div>
           <div><dt data-i18n="cc_pass">Pass mark</dt><dd>70%</dd></div>
-          <div><dt data-i18n="cc_lang">Language</dt><dd data-i18n="cc_english">English</dd></div>
-          <div><dt data-i18n="cc_fee">Fee</dt><dd>USD 475 <small style="display:block; font-family: var(--sans); font-size: 13px; color: var(--muted);" data-i18n="cc_incl">per participant, VAT included</small></dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#language"></use></svg><span data-i18n="cc_lang">Language</span></dt><dd data-i18n="cc_english">English</dd></div>
+          <div><dt class="hi-s"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#tag"></use></svg><span data-i18n="cc_fee">Fee</span></dt><dd>USD 475 <small style="display:block; font-family: var(--sans); font-size: 13px; color: var(--muted);" data-i18n="cc_incl">per participant, VAT included</small></dd></div>
         </dl>
         <p class="content-flag" style="margin-top: 20px;" data-i18n="cc_flagExam">[Content needed: whether the fee includes the CISI exam and CISI registration, and how long e-learning access lasts]</p>
       </div>
@@ -131,16 +132,7 @@
           <h2 id="exam-title" class="h2" data-reveal data-i18n="cr_icwim_6">What the exam covers.</h2>
           <p class="lead" data-reveal="2" data-i18n="cr_icwim_7">50 questions in one hour, with a pass mark of 70%. CISI reports a pass rate of 36% for this exam, so preparation matters. The syllabus is weighted across these areas.</p>
         </div>
-        <dl class="facts" data-reveal>
-          <div><dt data-i18n="cr_icwim_e1">The financial services sector</dt><dd>10</dd></div>
-          <div><dt data-i18n="cr_icwim_e2">Industry regulation</dt><dd>6</dd></div>
-          <div><dt data-i18n="cr_icwim_e3">Asset classes</dt><dd>9</dd></div>
-          <div><dt data-i18n="cr_icwim_e4">Collective investments</dt><dd>8</dd></div>
-          <div><dt data-i18n="cr_icwim_e5">Fiduciary relationships</dt><dd>19</dd></div>
-          <div><dt data-i18n="cr_icwim_e6">Economics and investment analysis</dt><dd>15</dd></div>
-          <div><dt data-i18n="cr_icwim_e7">Investment management</dt><dd>18</dd></div>
-          <div><dt data-i18n="cr_icwim_e8">Lifetime financial provision</dt><dd>15</dd></div>
-        </dl>
+        <div class="exam"><div class="rings" data-reveal><div class="ring" style="--p: 100;"><b>50</b><span data-i18n="ex_q">questions</span></div><div class="ring ring--2" style="--p: 100;"><b>60</b><span data-i18n="ex_m">minutes</span></div><div class="ring ring--3" style="--p: 70;"><b>70%</b><span data-i18n="ex_p">to pass</span></div></div><div class="bars" data-reveal="2"><div class="bar"><span data-i18n="cr_icwim_e1">The financial services sector</span><i style="--w: 52%;"></i><b>10</b></div><div class="bar"><span data-i18n="cr_icwim_e2">Industry regulation</span><i style="--w: 31%;"></i><b>6</b></div><div class="bar"><span data-i18n="cr_icwim_e3">Asset classes</span><i style="--w: 47%;"></i><b>9</b></div><div class="bar"><span data-i18n="cr_icwim_e4">Collective investments</span><i style="--w: 42%;"></i><b>8</b></div><div class="bar"><span data-i18n="cr_icwim_e5">Fiduciary relationships</span><i style="--w: 100%;"></i><b>19</b></div><div class="bar"><span data-i18n="cr_icwim_e6">Economics and investment analysis</span><i style="--w: 78%;"></i><b>15</b></div><div class="bar"><span data-i18n="cr_icwim_e7">Investment management</span><i style="--w: 94%;"></i><b>18</b></div><div class="bar"><span data-i18n="cr_icwim_e8">Lifetime financial provision</span><i style="--w: 78%;"></i><b>15</b></div></div></div>
         <p class="content-flag" style="margin-top: 20px;" data-i18n="cr_icwim_flag">[Content needed: the live page lists these weightings, which add up to 100 rather than 50; please confirm the figures with CISI's current syllabus]</p>
       </div>
     </section>
