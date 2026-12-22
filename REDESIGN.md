@@ -144,3 +144,17 @@ Keys are prefixed per page. Shared header/footer strings live in `js/i18n.js`.
    programs that have only a name and a one-line summary.
 6. Real photographs/video of EMFT sessions to replace the licensed stock.
 7. Any client names, testimonials or statistics EMFT is permitted to publish.
+
+---
+
+## 7. Update, 22 December 2026: content taken from emergingmarketft.com
+- The catalog merges both sources: `scripts/programs-src/programs-base.js` (the
+  original 75) and `scripts/programs-src/live.txt` (programs and descriptions
+  from the current website). Edit those, then run `bash scripts/build-programs.sh`.
+  Programs that are not on the current website are flagged for confirmation.
+- Figures are the current website's "At a Glance" numbers. Earlier figures
+  (10,000+, 13 cities, 2,400+ days) had no source and are gone.
+- Checkout confirmed in a browser for five courses (cid 9718, 8236, 8399, 7931,
+  7930): each forwards to its own Paymennt product, priced in AED. Kuwait CMA and
+  the four courses without fees have no checkout, so they lead to the enquiry form.
+- Still open: see the "[Content needed]" notes on the pages.

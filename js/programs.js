@@ -23,7 +23,10 @@
 
   rows.forEach(function (r) {
     var p = P[+r.getAttribute('data-i')];
-    var parts = [r.textContent];
+    // Name, summary and what is taught. Audience lists are left out: they repeat
+    // across a whole category, so they would match unrelated programs.
+    var taught = r.querySelector('.prog-body > div');
+    var parts = [r.querySelector('summary').textContent, taught ? taught.textContent : ''];
     if (p) {
       ['en', 'ar'].forEach(function (l) { if (p[l]) parts.push(p[l].name, p[l].outcome, p[l].tag); });
     }

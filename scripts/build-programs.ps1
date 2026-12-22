@@ -4,7 +4,8 @@
 #   then: bash scripts/build-programs.sh   (assembles pages with partials/build-page.sh)
 #
 # Sources (never edited by this script):
-#   js/programs-data.js            75 programs: group, domain, audiences, EN/AR name and outcome
+#   scripts/programs-src/programs-base.js  the original 75 programs (group, domain, audiences, EN/AR name, outcome)
+#   scripts/programs-src/live.txt          programs and descriptions from emergingmarketft.com (merged in)
 #   scripts/programs-src/*.js      the original per-program translation files (all program facts, EN + AR)
 #   scripts/programs-src/*.html    the original program pages (structure: who / outcomes / outline / certs / JSON-LD)
 # Outputs:
@@ -68,22 +69,54 @@ $GROUPS = @(
  @{ k='leadership'; en='Leadership and management'; ar='القيادة والإدارة'; den='For managers and leaders at every level: stepping into a first management role, leading teams through change, and the commercial and strategic decisions that sit with senior management.'; dar='للمديرين والقادة في كل المستويات: من تولّي أول دور إداري، إلى قيادة الفرق خلال التغيير، وصولاً إلى القرارات التجارية والاستراتيجية التي تقع على عاتق الإدارة العليا.' }
  @{ k='skills'; en='Professional skills'; ar='المهارات المهنية'; den='The skills that make technical people effective with colleagues and clients: negotiating, influencing, presenting, writing, solving problems and running projects.'; dar='المهارات التي تجعل المتخصصين أكثر فاعلية مع زملائهم وعملائهم: التفاوض والتأثير والعرض والكتابة وحل المشكلات وإدارة المشاريع.' }
  @{ k='frontline'; en='Retail and frontline banking'; ar='الخدمات المصرفية للأفراد والخطوط الأمامية'; den='For branch, sales and relationship teams: the banking fundamentals, service and advice that customers experience directly.'; dar='لفرق الفروع والمبيعات والعلاقات: أساسيات العمل المصرفي والخدمة والمشورة التي يلمسها العملاء مباشرة.' }
- @{ k='credit'; en='Credit and corporate banking'; ar='الائتمان والخدمات المصرفية للشركات'; den='Analysing borrowers, structuring facilities, trade and contract finance, and managing credit risk across the portfolio.'; dar='تحليل المقترضين وهيكلة التسهيلات وتمويل التجارة والعقود وإدارة مخاطر الائتمان على مستوى المحفظة.' }
+ @{ k='credit'; en='Credit and corporate banking'; ar='الائتمان والخدمات المصرفية للشركات'; den='Analysing borrowers, structuring facilities, trade, asset and contract finance, Islamic finance, and managing credit risk across the portfolio.'; dar='تحليل المقترضين وهيكلة التسهيلات وتمويل التجارة والأصول والعقود والتمويل الإسلامي وإدارة مخاطر الائتمان على مستوى المحفظة.' }
  @{ k='finance'; en='Finance, accounting and reporting'; ar='المالية والمحاسبة والتقارير'; den='Reading and building financial information: accounting principles, IFRS, financial statement analysis, budgeting, modelling and the economics behind them.'; dar='قراءة المعلومات المالية وإعدادها: مبادئ المحاسبة والمعايير الدولية لإعداد التقارير المالية وتحليل القوائم المالية والموازنات والنمذجة والاقتصاد الذي يقف وراءها.' }
  @{ k='risk'; en='Risk, regulation and compliance'; ar='المخاطر والتنظيم والامتثال'; den='Governance, compliance, financial crime, supervision and inspection, treasury and ALM, and newer areas such as virtual assets and ESG.'; dar='الحوكمة والامتثال والجرائم المالية والإشراف والتفتيش والخزينة وإدارة الأصول والخصوم، ومجالات أحدث مثل الأصول الافتراضية والاستدامة.' }
- @{ k='investment'; en='Investment and markets'; ar='الاستثمار والأسواق'; den='Managing investments and portfolios through their full lifecycle.'; dar='إدارة الاستثمارات والمحافظ عبر دورة حياتها الكاملة.' }
+ @{ k='markets'; en='Capital markets and treasury'; ar='أسواق رأس المال والخزينة'; den='How markets and their instruments work, from fixed income, equity and foreign exchange to derivatives, structured products and treasury. Programs are pitched at different levels of seniority and given a front, middle or back office perspective.'; dar='كيف تعمل الأسواق وأدواتها، من الدخل الثابت والأسهم والصرف الأجنبي إلى المشتقات والمنتجات المهيكلة والخزينة. تُقدَّم البرامج وفق مستويات وظيفية مختلفة ومن منظور المكاتب الأمامية أو الوسطى أو الخلفية.' }
+ @{ k='investment'; en='Asset, wealth and investment management'; ar='إدارة الأصول والثروات والاستثمار'; den='For asset managers, sovereign wealth funds and wealth teams: choosing, valuing and combining investments, and measuring how they perform. Trainers have first-hand asset management experience.'; dar='لمديري الأصول وصناديق الثروة السيادية وفرق الثروات: اختيار الاستثمارات وتقييمها والجمع بينها وقياس أدائها. ويتمتع المدرّبون بخبرة مباشرة في إدارة الأصول.' }
  @{ k='tech'; en='Data, AI and technology'; ar='البيانات والذكاء الاصطناعي والتقنية'; den='Practical AI, data science, analytics, cloud and cybersecurity for people who work in and around financial institutions.'; dar='الذكاء الاصطناعي التطبيقي وعلم البيانات والتحليلات والحوسبة السحابية والأمن السيبراني للعاملين في المؤسسات المالية ومن حولها.' }
  @{ k='digital'; en='Digital banking and FinTech'; ar='الخدمات المصرفية الرقمية والتقنية المالية'; den='Digital transformation, open banking, blockchain and the product disciplines behind new digital services.'; dar='التحول الرقمي والمصرفية المفتوحة والبلوك تشين وأساليب إدارة المنتجات التي تقف وراء الخدمات الرقمية الجديدة.' }
  @{ k='qualifications'; en='Qualifications and exam training'; ar='الشهادات المهنية والتدريب على الامتحانات'; den='Preparation for recognised professional qualifications in investment, securities, information security and process improvement.'; dar='التحضير لشهادات مهنية معترف بها في الاستثمار والأوراق المالية وأمن المعلومات وتحسين العمليات.' }
  @{ k='talent'; en='Talent and graduates'; ar='المواهب والخريجون'; den='Complete programs for graduate intakes, nationalisation targets and high-potential employees, often running for several months.'; dar='برامج متكاملة لدفعات الخريجين وأهداف التوطين والموظفين ذوي الإمكانات العالية، وكثيراً ما تمتد لعدة أشهر.' }
 )
-$INTEREST = @{ leadership='Leadership and Professional Skills'; skills='Leadership and Professional Skills'; frontline='Technical Training'; credit='Technical Training'; finance='Technical Training'; risk='Technical Training'; investment='Technical Training'; tech='AI, Data and Cybersecurity'; digital='Technical Training'; qualifications='Professional Qualifications'; talent='Graduate Development' }
+$INTEREST = @{ leadership='Leadership and Professional Skills'; skills='Leadership and Professional Skills'; frontline='Technical Training'; credit='Technical Training'; finance='Technical Training'; risk='Technical Training'; investment='Technical Training'; markets='Technical Training'; tech='AI, Data and Cybersecurity'; digital='Technical Training'; qualifications='Professional Qualifications'; talent='Graduate Development' }
 $AUD = [ordered]@{ banks=@('Banks','المصارف'); cb=@('Central banks and regulators','البنوك المركزية والجهات الرقابية'); swf=@('Sovereign wealth and investment','الثروة السيادية والاستثمار'); grad=@('Graduate and early-career','الخريجون وبدايات المسار المهني'); exec=@('Senior executives','القيادات العليا') }
 $DOM = [ordered]@{ fin=@('Financial','مالي'); tech=@('Emerging technology','التقنيات الناشئة'); skills=@('Professional skills','المهارات المهنية') }
 
 # --- Load catalog data -------------------------------------------------------
-$dataTxt = Read-Text (Join-Path $root 'js/programs-data.js')
+$dataTxt = Read-Text (Join-Path $src 'programs-base.js')
 $programs = $dataTxt.Substring($dataTxt.IndexOf('['), $dataTxt.LastIndexOf(']') - $dataTxt.IndexOf('[') + 1) | ConvertFrom-Json
+
+# --- Merge in the programs and descriptions from emergingmarketft.com --------
+$programs = @($programs)
+$WHO = @{}; $LEARN = @{}; $DUR = @{}; $CONFIRM = @{}
+$added = New-Object System.Collections.ArrayList
+foreach ($line in [IO.File]::ReadAllLines((Join-Path $src 'live.txt'), [Text.Encoding]::UTF8)) {
+  if ($line -match '^\s*(#|$)') { continue }
+  $c = $line.Split('|')
+  switch ($c[0]) {
+    'WHO'     { $WHO[$c[1]] = @($c[2], $c[3]) }
+    'DUR'     { $DUR[$c[1]] = @($c[2], $c[3]) }
+    'CONFIRM' { $CONFIRM[$c[1]] = 1 }
+    'FILL'    { $LEARN[$c[1]] = @($c[2], $c[3]) }
+    'ADD'     {
+      if ($c.Count -ne 10) { throw "live.txt: expected 10 fields: $line" }
+      $LEARN[$c[4]] = @($c[6], $c[9])
+      $ge = $GROUPS | Where-Object { $_.k -eq $c[1] }
+      if (-not $ge) { throw "live.txt: unknown group in: $line" }
+      [void]$added.Add([pscustomobject][ordered]@{ g = $c[1]; d = $c[2]; w = $c[3]
+        en = [pscustomobject][ordered]@{ tag = $ge.en; name = $c[4]; outcome = $c[5] }
+        ar = [pscustomobject][ordered]@{ tag = $ge.ar; name = $c[7]; outcome = $c[8] } })
+    }
+  }
+}
+$baseNames = @($programs | ForEach-Object { $_.en.name })
+foreach ($n in @($CONFIRM.Keys)) { if ($baseNames -notcontains $n) { throw "live.txt CONFIRM: no such program: $n" } }
+foreach ($a in $added) { if ($baseNames -contains $a.en.name) { throw "live.txt ADD duplicates: $($a.en.name)" } }
+$programs = @($programs) + @($added)
+foreach ($n in @($LEARN.Keys) + @($DUR.Keys)) { if (-not ($programs | Where-Object { $_.en.name -eq $n })) { throw "live.txt: no such program: $n" } }
+$json = ($programs | ForEach-Object { '  ' + ($_ | ConvertTo-Json -Depth 6 -Compress) }) -join ",`n"
+Write-Text (Join-Path $root 'js/programs-data.js') "/* EMFT program catalog. GENERATED by scripts/build-programs.ps1: edit`n   scripts/programs-src/programs-base.js or live.txt instead. Read by`n   js/programs.js for names, summaries and search in both languages. */`nwindow.EMFT_PROGRAMS =`n[`n$json`n];`n"
 
 # --- Load the 9 flagship programs -------------------------------------------
 $FLAG = @{}
@@ -132,6 +165,13 @@ $AR['pg_area'] = 'المجال'
 $AR['pg_format'] = 'المدة والصيغة'
 $AR['pg_flag'] = '[محتوى مطلوب: المدة والصيغة والمخطط التفصيلي]'
 $AR['pg_flagD'] = '[محتوى مطلوب: وصف أوفى لما يتعلّمه المشاركون]'
+$AR['pg_flagX'] = '[محتوى مطلوب: يعرض الموقع الحالي هنا وصف دورة أخرى بالخطأ. يُرجى تزويدنا بالوصف الصحيح]'
+$AR['pg_flagC'] = '[للتأكيد: هذا البرنامج غير مدرج في موقع EMFT الحالي. هل يُدرج في الدليل؟]'
+$AR['pg_flagT'] = '[محتوى مطلوب: المواضيع التي يغطيها البرنامج]'
+$AR['pg_ws'] = 'يُقدَّم من خلال ورش عمل تفاعلية ودراسات حالة عملية وبإرشاد من خبراء، ويُحدَّد المحتوى بالاتفاق معك.'
+$AR['pg_durSet'] = 'تُحدَّد معك عند تصميم البرنامج'
+$AR['pg_delAny'] = 'حضورياً أو افتراضياً أو مدمجاً'
+foreach ($k in $WHO.Keys) { $AR["pg_w_$k"] = $WHO[$k][1] }
 $AR['pg_details'] = 'تفاصيل البرنامج كاملة'
 $AR['pg_enquire'] = 'استفسر عن هذا البرنامج'
 $AR['pg_none'] = 'لا توجد برامج تطابق بحثك. جرّب كلمة أخرى، أو أخبرنا بما تحتاجه وسنقترح البرنامج المناسب.'
@@ -205,16 +245,26 @@ foreach ($g in $GROUPS) {
     $fl = if ($slug) { $FLAG[$slug] } else { $null }
     $intVal = if ($slug -eq 'relationship-management') { 'Relationship Management' } else { $INTEREST[$k] }
     $enq = "contact.html?interest=$(EscU $intVal)&amp;program=$(EscU $p.en.name)"
-    $audHtml = ($p.a | ForEach-Object { "<span data-i18n=""pg_aud_$_"">$(EscH $AUD["$_"][0])</span>" }) -join ' · '
+    $audHtml = if ($p.w) { "<span data-i18n=""pg_w_$($p.w)"">$(EscH $WHO[$p.w][0])</span>" } else { ($p.a | ForEach-Object { "<span data-i18n=""pg_aud_$_"">$(EscH $AUD["$_"][0])</span>" }) -join ' · ' }
+    $L = $LEARN[$p.en.name]
     Add-A "          <details class=""prog"" data-i=""$n"" data-d=""$($p.d)"">`n"
     Add-A "            <summary><span class=""prog-name"">$(EscH $p.en.name)</span><span class=""prog-sum"">$(EscH $p.en.outcome)</span></summary>`n"
     Add-A "            <div class=""prog-body"">`n              <div>`n                <p class=""label"" style=""margin-bottom: 8px;"" data-i18n=""pg_learn"">What participants learn</p>`n"
     if ($fl) {
       $AR["pg_l_$slug"] = $LEDE[$slug][1]
       Add-A "                <p style=""color: var(--text);"" data-i18n=""pg_l_$slug"">$(EscH $LEDE[$slug][0])</p>`n"
+    } elseif ($L -and $L[0] -eq '-') {
+      Add-A "                <p style=""color: var(--text);"" data-i18n=""pg_ws"">Taught through interactive workshops and practical case studies, with expert guidance. The content is agreed with you.</p>`n"
+      Add-A "                <p><span class=""content-flag"" data-i18n=""pg_flagT"">[Content needed: the topics this program covers]</span></p>`n"
+    } elseif ($L -and $L[0] -eq '!') {
+      Add-A "                <p><span class=""content-flag"" data-i18n=""pg_flagX"">[Content needed: the current website shows another course's description here by mistake. Please supply the right one]</span></p>`n"
+    } elseif ($L) {
+      $AR["pg_t_$n"] = $L[1]
+      Add-A "                <p style=""color: var(--text);"" data-i18n=""pg_t_$n"">$(EscH $L[0])</p>`n"
     } else {
       Add-A "                <p><span class=""content-flag"" data-i18n=""pg_flagD"">[Content needed: a fuller description of what participants learn]</span></p>`n"
     }
+    if ($CONFIRM[$p.en.name]) { Add-A "                <p><span class=""content-flag"" data-i18n=""pg_flagC"">[To confirm: this program is not listed on EMFT's current website. Should it be in the catalog?]</span></p>`n" }
     Add-A "              </div>`n              <dl>`n"
     Add-A "                <div><dt data-i18n=""pg_who"">Who it is for</dt><dd>$audHtml</dd></div>`n"
     Add-A "                <div><dt data-i18n=""pg_area"">Subject area</dt><dd data-i18n=""pg_dom_$($p.d)"">$(EscH $DOM["$($p.d)"][0])</dd></div>`n"
@@ -222,7 +272,9 @@ foreach ($g in $GROUPS) {
       $AR["pg_dur_$slug"] = $fl.d.ar['pd4']; $AR["pg_del_$slug"] = $fl.d.ar['pdDeliveryVal']
       Add-A "                <div><dt data-i18n=""pg_format"">Duration and format</dt><dd><span data-i18n=""pg_dur_$slug"">$(EscH $fl.d.en['pd4'])</span> · <span data-i18n=""pg_del_$slug"">$(EscH $fl.d.en['pdDeliveryVal'])</span></dd></div>`n"
     } else {
-      Add-A "                <div><dt data-i18n=""pg_format"">Duration and format</dt><dd><span class=""content-flag"" data-i18n=""pg_flag"">[Content needed: duration, format and outline]</span></dd></div>`n"
+      if ($DUR[$p.en.name]) { $AR["pg_dur_$n"] = $DUR[$p.en.name][1]; $durHtml = "<span data-i18n=""pg_dur_$n"">$(EscH $DUR[$p.en.name][0])</span>" }
+      else { $durHtml = '<span data-i18n="pg_durSet">Agreed with you when we scope the program</span>' }
+      Add-A "                <div><dt data-i18n=""pg_format"">Duration and format</dt><dd>$durHtml · <span data-i18n=""pg_delAny"">in person, live online or blended</span></dd></div>`n"
     }
     Add-A "              </dl>`n              <div class=""btn-row"" style=""grid-column: 1 / -1; margin-top: 4px;"">`n"
     if ($p.url) { Add-A "                <a class=""btn"" href=""$($p.url)"" data-i18n=""pg_details"">Full program details</a>`n" }

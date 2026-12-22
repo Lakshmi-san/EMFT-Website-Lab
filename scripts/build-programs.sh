@@ -17,7 +17,7 @@ ps1=scripts/build-programs.ps1
 if [ "$(head -c3 "$ps1" | od -An -tx1 | tr -d ' ')" != "efbbbf" ]; then printf '\xEF\xBB\xBF' | cat - "$ps1" > "$ps1.tmp" && mv "$ps1.tmp" "$ps1"; fi
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$ps1")"
 
-bash partials/build-page.sh programs.html "Program catalog" "EMFT's catalog of 75 financial services training programs, grouped by subject, with what participants learn, who each program is for and how it is adapted to your institution." programs partials/main/programs.html programs.html
+bash partials/build-page.sh programs.html "Program catalog" "EMFT's catalog of financial services training programs, grouped by subject, with what participants learn, who each program is for and how it is adapted to your institution." programs partials/main/programs.html programs.html
 # The catalog also needs its data and its search/filter script.
 sed -i 's|  <script src="js/ui.js" defer></script>|  <script src="js/programs-data.js" defer></script>\n  <script src="js/programs.js" defer></script>\n  <script src="js/ui.js" defer></script>|' programs.html
 

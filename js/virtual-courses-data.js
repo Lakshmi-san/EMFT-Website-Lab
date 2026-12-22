@@ -139,10 +139,30 @@ window.EMFT_VIRTUAL_COURSES =
     }
   },
   {
+    "id": "cisi-risk",
+    "selfpaced": true,
+    "fee": {"amount": 475, "currency": "USD"},
+    "vat": "incl",
+    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=8236&catid=exam-prep",
+    "details": "course-cisi-risk.html",
+    "en": {
+      "tag": "CISI exam preparation",
+      "name": "CISI Risk in Financial Services",
+      "summary": "E-learning on the main risks a financial firm faces and how they are managed: operational, credit, market, liquidity, investment and model risk, with oversight and governance.",
+      "time": "Self-paced e-learning, in English"
+    },
+    "ar": {
+      "tag": "التحضير لامتحانات CISI",
+      "name": "المخاطر في الخدمات المالية (CISI)",
+      "summary": "تعلّم إلكتروني في المخاطر الرئيسية التي تواجهها المؤسسة المالية وكيفية إدارتها: المخاطر التشغيلية والائتمانية والسوقية ومخاطر السيولة والاستثمار والنماذج، مع الرقابة والحوكمة.",
+      "time": "تعلّم إلكتروني ذاتي الإيقاع، باللغة الإنجليزية"
+    }
+  },
+  {
     "id": "cisi-kuwait-cma",
     "fee": {"amount": 750, "currency": "USD"},
     "vat": "plus",
-    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=8403&catid=exam-prep",
+    "pay": null,
     "details": "course-cisi-kuwait-cma.html",
     "en": {
       "tag": "CISI exam preparation",
@@ -161,7 +181,7 @@ window.EMFT_VIRTUAL_COURSES =
     "id": "ai-chatgpt",
     "fee": null,
     "vat": null,
-    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10463&catid=digital-transformation",
+    "pay": null,
     "details": "course-ai-chatgpt.html",
     "en": {
       "tag": "Digital transformation",
@@ -178,7 +198,7 @@ window.EMFT_VIRTUAL_COURSES =
     "id": "esg-awareness",
     "fee": null,
     "vat": null,
-    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10471&catid=esg",
+    "pay": null,
     "details": "course-esg-awareness.html",
     "en": {
       "tag": "ESG",
@@ -195,7 +215,7 @@ window.EMFT_VIRTUAL_COURSES =
     "id": "negotiation",
     "fee": null,
     "vat": null,
-    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10475&catid=professional-leadership-skills",
+    "pay": null,
     "details": "course-negotiation.html",
     "en": {
       "tag": "Professional skills",
@@ -212,7 +232,7 @@ window.EMFT_VIRTUAL_COURSES =
     "id": "data-analysis",
     "fee": null,
     "vat": null,
-    "pay": "https://emergingmarketft.com/virtual_training/login/?cid=10482&catid=data-analysis-and-visualization",
+    "pay": null,
     "details": "course-data-analysis.html",
     "en": {
       "tag": "Data",
